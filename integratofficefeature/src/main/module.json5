@@ -1,0 +1,38 @@
+{
+  "module": {
+    "name": "integratofficefeature",
+    "type": "feature",
+    "description": "$string:module_desc",
+    "mainElement": "IntegratOfficeFeatureAbility",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "name": "IntegratofficeFeatureAbility",
+        "srcEntry": "./ets/integratofficefeatureability/IntegratofficefeatureAbility.ets",
+        "description": "$string:IntegratofficeFeatureAbility_desc",
+        "icon": "$media:icon",
+        "label": "$string:IntegratofficeFeatureAbility_label",
+        "startWindowIcon": "$media:icon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "ohos.want.action.home"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

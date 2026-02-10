@@ -1,0 +1,38 @@
+{
+  "module": {
+    "name": "mydemofeature",
+    "type": "feature",
+    "description": "$string:module_desc",
+    "mainElement": "MYDemoFeatureAbility",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "name": "MydemoFeatureAbility",
+        "srcEntry": "./ets/mydemofeatureability/MydemofeatureAbility.ets",
+        "description": "$string:MydemoFeatureAbility_desc",
+        "icon": "$media:icon",
+        "label": "$string:MydemoFeatureAbility_label",
+        "startWindowIcon": "$media:icon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "ohos.want.action.home"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

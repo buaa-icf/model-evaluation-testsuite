@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "page_show",
+      "value": "page from package"
+    },
+    {
+      "name": "module_desc",
+      "value": "newssolution Feature Module"
+    },
+    {
+      "name": "NewssolutionFeatureAbility_desc",
+      "value": "NewssolutionFeatureAbility Description"
+    },
+    {
+      "name": "NewssolutionFeatureAbility_label",
+      "value": "newssolution"
+    }
+  ]
+}

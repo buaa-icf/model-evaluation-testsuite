@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Education Feature Module"
+    },
+    {
+      "name": "EducationFeatureAbility_desc",
+      "value": "Education Feature Ability"
+    },
+    {
+      "name": "EducationFeatureAbility_label",
+      "value": "Education"
+    },
+    {
+      "name": "FoodFeatureAbility_desc",
+      "value": "FoodFeatureAbility Description"
+    },
+    {
+      "name": "FoodFeatureAbility_label",
+      "value": "food"
+    }
+  ]
+}

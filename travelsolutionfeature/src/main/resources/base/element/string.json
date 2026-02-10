@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "empty_text",
+      "value": "No data"
+    },
+    {
+      "name": "module_desc",
+      "value": "travelsolution Feature Module"
+    },
+    {
+      "name": "TravelsolutionFeatureAbility_desc",
+      "value": "TravelsolutionFeatureAbility Description"
+    },
+    {
+      "name": "TravelsolutionFeatureAbility_label",
+      "value": "travelsolution"
+    }
+  ]
+}

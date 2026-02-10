@@ -1,0 +1,26 @@
+<?xml version="1.0" standalone="no"?><!--
+  - Copyright (c) 2025 Huawei Device Co., Ltd.
+  - Licensed under the Apache License, Version 2.0 (the "License");
+  - you may not use this file except in compliance with the License.
+  - You may obtain a copy of the License at
+  -
+  -      http://www.apache.org/licenses/LICENSE-2.0
+  -
+  - Unless required by applicable law or agreed to in writing, software
+  - distributed under the License is distributed on an "AS IS" BASIS,
+  - WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  - See the License for the specific language governing permissions and
+  - limitations under the License.
+  -->
+
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg t="1718269019717" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg"
+     p-id="13000" width="200" height="200">
+    <path d="M527.7696 499.712z" fill="#FFFFFF" p-id="13001"></path>
+    <path d="M365.3632 231.0144H854.016v73.3184H365.3632zM218.9312 218.9312c-27.0336 0-48.9472 21.9136-48.9472 48.9472s21.9136 48.9472 48.9472 48.9472 48.9472-21.9136 48.9472-48.9472c-0.2048-27.2384-22.1184-48.9472-48.9472-48.9472zM365.3632 475.3408H854.016v73.3184H365.3632z"
+          p-id="13002"></path>
+    <path d="M218.9312 512m-48.9472 0a48.9472 48.9472 0 1 0 97.8944 0 48.9472 48.9472 0 1 0-97.8944 0Z"
+          p-id="13003"></path>
+    <path d="M365.3632 719.6672H854.016v73.3184H365.3632zM218.9312 707.3792c-27.0336 0-48.9472 21.9136-48.9472 48.9472s21.9136 48.9472 48.9472 48.9472 48.9472-21.9136 48.9472-48.9472c-0.2048-27.0336-22.1184-48.9472-48.9472-48.9472z"
+          p-id="13004"></path>
+</svg>

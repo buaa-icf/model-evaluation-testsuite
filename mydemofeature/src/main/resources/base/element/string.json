@@ -1,0 +1,28 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HealthyPregnancy"
+    },
+    {
+      "name": "permission_reason",
+      "value": "Other"
+    },
+    {
+      "name": "MydemoFeatureAbility_desc",
+      "value": "MydemoFeatureAbility Description"
+    },
+    {
+      "name": "MydemoFeatureAbility_label",
+      "value": "mydemo"
+    }
+  ]
+}

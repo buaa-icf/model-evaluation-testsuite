@@ -1,0 +1,38 @@
+{
+  "module": {
+    "name": "harmonymusicfeature",
+    "type": "feature",
+    "description": "$string:module_desc",
+    "mainElement": "HarmonyMusicFeatureAbility",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "name": "HarmonymusicFeatureAbility",
+        "srcEntry": "./ets/harmonymusicfeatureability/HarmonymusicfeatureAbility.ets",
+        "description": "$string:HarmonymusicFeatureAbility_desc",
+        "icon": "$media:icon",
+        "label": "$string:HarmonymusicFeatureAbility_label",
+        "startWindowIcon": "$media:icon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "ohos.want.action.home"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "module": {
+    "name": "newssolutionfeature",
+    "type": "feature",
+    "description": "$string:module_desc",
+    "mainElement": "NewsSolutionFeatureAbility",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "name": "NewssolutionFeatureAbility",
+        "srcEntry": "./ets/newssolutionfeatureability/NewssolutionfeatureAbility.ets",
+        "description": "$string:NewssolutionFeatureAbility_desc",
+        "icon": "$media:icon",
+        "label": "$string:NewssolutionFeatureAbility_label",
+        "startWindowIcon": "$media:icon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "ohos.want.action.home"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/CourseDetailPage",
+    "pages/ExaminationDetailPage",
+    "pages/TrainDetailPage"
+  ]
+}
