@@ -15,7 +15,7 @@
 
 export class ResManager {
   static getBackIcon(): Resource {
-    return $r('app.media.back');
+    return $r('app.media.back1');
   }
 
   static getDesc(): Resource {

@@ -31,6 +31,18 @@
     {
       "name": "url",
       "value": "https://privacy.consumer.huawei.com/legal/huawei-developer-app/privacy-statement.htm?&code=CN&language=zh-CN&branchid=0"
+    },
+    {
+      "name": "module_desc",
+      "value": "module_desc"
+    },
+    {
+      "name": "EducationFeatureAbility_desc",
+      "value": "EducationFeatureAbility_desc"
+    },
+    {
+      "name": "EducationFeatureAbility_label",
+      "value": "EducationFeatureAbility_label"
     }
   ]
 }

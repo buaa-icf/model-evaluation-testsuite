@@ -37,7 +37,7 @@ export struct MineTestResPage {
     NavDestination() {
       Column() {
         Row({ space: 8 }) {
-          Image($r('app.media.back'))
+          Image($r('app.media.back1'))
             .width(24)
             .height(24)
             .onClick(() => {

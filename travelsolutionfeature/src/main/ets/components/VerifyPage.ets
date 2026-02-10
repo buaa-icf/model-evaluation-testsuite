@@ -355,7 +355,7 @@ export struct VerifyPage {
               bottom: $r('app.float.login_page_padding_bottom')
             })
 
-            Image($r('app.media.back'))
+            Image($r('app.media.back1'))
               .width(20)
               .height(20)
               .margin({

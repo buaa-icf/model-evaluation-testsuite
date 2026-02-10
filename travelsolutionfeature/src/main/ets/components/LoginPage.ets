@@ -344,7 +344,7 @@ export struct LoginPage {
             })
 
             if (this.optType === 1) {
-              Image($r('app.media.back'))
+              Image($r('app.media.back1'))
                 .width(20)
                 .height(20)
                 .margin({

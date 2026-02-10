@@ -66,7 +66,7 @@ export struct OnlineIndex {
       Column() {
         Row() {
           if (this.isBackShow) {
-            Image($r('app.media.back'))
+            Image($r('app.media.back1'))
               .width(16)
               .height(16)
               .onClick(() => {
