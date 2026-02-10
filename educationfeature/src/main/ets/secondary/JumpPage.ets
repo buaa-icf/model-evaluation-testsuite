@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { TrainList, TrainListPage } from '@safe/train';
+import { TrainList, TrainListPage } from '../view/TrainListPage';
 
 @Component
 export struct JumpPage {

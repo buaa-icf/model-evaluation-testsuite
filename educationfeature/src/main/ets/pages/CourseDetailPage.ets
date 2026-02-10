@@ -24,7 +24,7 @@ interface TabBarInfo {
   title: string;
   index: number;
 }
-
+@Entry
 @Component
 export struct CourseDetailPage {
   @State detailInfo: CourseInfo = new CourseInfo();

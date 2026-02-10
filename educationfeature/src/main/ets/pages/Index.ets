@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import TrainPage from '../views/TrainPage';
+import {TrainPage} from '../views/TrainPage';
 import { MinePage } from '../views/MinePage';
 import { OnlineIndexView } from '../views/OnlineIndexView';
 import { HomeView } from '../views/HomeView';

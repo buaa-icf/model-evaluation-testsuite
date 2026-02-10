@@ -15,11 +15,13 @@
 
 import { MineSetListModel } from '../viewmodel/MineSetListModel';
 import { setListModels } from '../viewmodel/MineLocalData';
-import { Logger, ResManager, StyleConstants } from '@safe/basic';
+import { ResManager} from '../common/resources/ResManager';
+import { StyleConstants } from '../constants/StyleConstants';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { LogoutDialog } from './LogoutDialog';
 import fs from '@ohos.file.fs';
 import { Context } from '@kit.AbilityKit';
+import Logger from '../utils/Logger';
 
 const TAG = 'MineSetPage';
 

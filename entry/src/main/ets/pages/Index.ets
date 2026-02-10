@@ -52,7 +52,7 @@ struct Index {
           .fontColor('#666666')
           .margin({ bottom: 10 })
 
-        this.FeatureButton('Education (教育框架)', 'com.example.modletestcase', 'EducationfeatureAbility')
+        this.FeatureButton('Education (教育框架)', 'com.example.modletestcase', 'EducationFeatureAbility')
         this.FeatureButton('MultiShopping (多平台购物)', 'com.example.modletestcase', 'MultishoppingfeatureAbility')
         this.FeatureButton('Food (美食应用)', 'com.example.modletestcase', 'FoodfeatureAbility')
         this.FeatureButton('MYDemo (我的演示)', 'com.example.modletestcase', 'MydemofeatureAbility')

@@ -15,7 +15,7 @@
 
 import media from '@ohos.multimedia.media';
 import { BusinessError } from '@ohos.base';
-import { Logger } from '@safe/basic';
+import Logger from '../utils/Logger';
 
 const TAG = '[VideoPlayer]';
 

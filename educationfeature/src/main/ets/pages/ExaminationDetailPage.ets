@@ -32,7 +32,7 @@ enum ExaminationDetailInfoEnum {
   topicNum = '题目数量'
 
 }
-
+@Entry
 @Component
 export struct ExaminationDetailPage {
   @State gridList: GridItemType[] = [];

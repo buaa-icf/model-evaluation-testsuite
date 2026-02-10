@@ -20,6 +20,7 @@ import { ExaminationComponent } from '../view/Examination';
 import { CourseComponent } from '../view/Course';
 import { IdInfo, NavInfo } from '../viewmodel/NavInfoModel';
 
+@Entry
 @Component
 export struct TrainDetailPage {
   @State currentIndex: number = 0;
@@ -200,9 +201,4 @@ export struct TrainDetailPage {
       this.detailInfo = TrainList.find(v => v.id === id) as TrainInfo;
     });
   }
-}
-
-@Builder
-export function TrainDetailPageBuilder() {
-  TrainDetailPage();
 }

@@ -43,6 +43,238 @@
     {
       "name": "EducationFeatureAbility_label",
       "value": "EducationFeatureAbility_label"
+    },
+    {
+      "name": "question",
+      "value": "判断题"
+    },
+    {
+      "name": "correct_option",
+      "value": "正确选项:"
+    },
+    {
+      "name": "my_option",
+      "value": "您的选项:"
+    },
+    {
+      "name": "analysis",
+      "value": "解析:"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "confirm",
+      "value": "确认"
+    },
+    {
+      "name": "page_show",
+      "value": "page from package"
+    },
+    {
+      "name": "prv_location",
+      "value": "行业模板工程代码展示"
+    },
+    {
+      "name": "prv_location_en",
+      "value": "Zhejiang Safety Production Network College"
+    },
+    {
+      "name": "gps_location",
+      "value": "南京"
+    },
+    {
+      "name": "search_placeholder",
+      "value": "搜索..."
+    },
+    {
+      "name": "home_account",
+      "value": "行业模板"
+    },
+    {
+      "name": "home_details",
+      "value": "基础模板"
+    },
+    {
+      "name": "home_transfers",
+      "value": "通用模板"
+    },
+    {
+      "name": "home_loans",
+      "value": "注册模板"
+    },
+    {
+      "name": "home_fund_investment",
+      "value": "基金投资"
+    },
+    {
+      "name": "home_wealth_products",
+      "value": "理财产品"
+    },
+    {
+      "name": "home_cards",
+      "value": "信用卡"
+    },
+    {
+      "name": "home_notes",
+      "value": "账单"
+    },
+    {
+      "name": "home_quick_profit",
+      "value": "速盈"
+    },
+    {
+      "name": "home_precious_metals",
+      "value": "贵金属"
+    },
+    {
+      "name": "home_deposits",
+      "value": "存款产品"
+    },
+    {
+      "name": "home_payment",
+      "value": "缴费"
+    },
+    {
+      "name": "home_quick_loan",
+      "value": "快贷"
+    },
+    {
+      "name": "home_more",
+      "value": "更多"
+    },
+    {
+      "name": "swiper_image",
+      "value": "swiper"
+    },
+    {
+      "name": "swiper_text_one",
+      "value": "江苏省应急管理厅关于印发《中小企业安全生产 应知应会宣传培训实施方案》的通知"
+    },
+    {
+      "name": "swiper_text_two",
+      "value": "管理厅关于进一步落实企业安全生产主题责任的通知"
+    },
+    {
+      "name": "swiper_text_three",
+      "value": "省应急管理厅迅速传达学习重要讲话精神"
+    },
+    {
+      "name": "list1",
+      "value": "公告1"
+    },
+    {
+      "name": "list2",
+      "value": "公告2"
+    },
+    {
+      "name": "list3",
+      "value": "公告3"
+    },
+    {
+      "name": "list4",
+      "value": "公告4"
+    },
+    {
+      "name": "list5",
+      "value": "公告5"
+    },
+    {
+      "name": "list6",
+      "value": "公告6"
+    },
+    {
+      "name": "home_list",
+      "value": "在中医眼里五谷是最养人的食物，在中医眼里五谷是最养人的食物"
+    },
+    {
+      "name": "home_list_two",
+      "value": "一天一苹果医生远离我"
+    },
+    {
+      "name": "home_fortune_picks",
+      "value": "通知公告"
+    },
+    {
+      "name": "home_fortune_all",
+      "value": "查看全部"
+    },
+    {
+      "name": "account_all_info",
+      "value": "账户总览"
+    },
+    {
+      "name": "home_page",
+      "value": "首页"
+    },
+    {
+      "name": "enterprise_category",
+      "value": "企业类别"
+    },
+    {
+      "name": "online_training",
+      "value": "在线培训"
+    },
+    {
+      "name": "mine_title_kc",
+      "value": "课程"
+    },
+    {
+      "name": "mine_title_ks",
+      "value": "考试"
+    },
+    {
+      "name": "mine_title_ct",
+      "value": "错题"
+    },
+    {
+      "name": "mine_title_px",
+      "value": "培训"
+    },
+    {
+      "name": "mine_title_sz",
+      "value": "设置"
+    },
+    {
+      "name": "mine_set_grxx",
+      "value": "信息修改"
+    },
+    {
+      "name": "mine_set_xgmm",
+      "value": "修改密码"
+    },
+    {
+      "name": "mine_set_ysxy",
+      "value": "隐私协议"
+    },
+    {
+      "name": "mine_set_qchc",
+      "value": "清除缓存"
+    },
+    {
+      "name": "mine_set_zxzh",
+      "value": "注销账号"
+    },
+    {
+      "name": "mine_set_tcdl",
+      "value": "退出登录"
+    },
+    {
+      "name": "string_desc",
+      "value": "行业模板准则"
+    },
+    {
+      "name": "string_nums",
+      "value": "4.5"
+    },
+    {
+      "name": "string_timer",
+      "value": "0.5"
+    },
+    {
+      "name": "introduction",
+      "value": "Reflect是 JavaScript 中一个内置的对象，它提供了一组应用于目标对象的方法，这些方法与语言的对象操作相关。Reflect 对象的方法与 Proxy 对象的方法相同，Reflect 将这些方法作为对象的方法提供，而不是在全局对象上作为函数提供。"
     }
   ]
 }

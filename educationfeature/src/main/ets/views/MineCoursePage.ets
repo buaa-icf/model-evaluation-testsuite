@@ -13,8 +13,9 @@
  * limitations under the License.
  */
 
-import { ResManager, StyleConstants } from '@safe/basic';
-import { IdInfo, NavInfo } from '@safe/train';
+import { ResManager} from '../common/resources/ResManager';
+import { StyleConstants } from '../constants/StyleConstants';
+import { IdInfo, NavInfo } from '../viewmodel/NavInfoModel';
 import { MineCourseListModel } from '../viewmodel/MineCourseListModel';
 import { courseList } from '../viewmodel/MineLocalData';
 

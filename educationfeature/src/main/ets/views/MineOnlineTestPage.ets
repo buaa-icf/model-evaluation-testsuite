@@ -13,7 +13,8 @@
  * limitations under the License.
  */
 
-import { ResManager, StyleConstants } from '@safe/basic';
+import { ResManager} from '../common/resources/ResManager';
+import { StyleConstants } from '../constants/StyleConstants';
 import { MineOnlineTestModel } from '../viewmodel/MineOnlineTestModel';
 import { testList } from '../viewmodel/MineLocalData';
 

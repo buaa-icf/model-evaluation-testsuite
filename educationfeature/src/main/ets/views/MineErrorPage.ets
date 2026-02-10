@@ -14,7 +14,7 @@
  *
  */
 
-import { ResManager } from '@safe/basic';
+import { ResManager} from '../common/resources/ResManager';
 import { ERROR_MODELS } from '../viewmodel/MineLocalData';
 import { MineErrorModel } from '../viewmodel/MineErrorModel';
 import { hilog } from '@kit.PerformanceAnalysisKit';

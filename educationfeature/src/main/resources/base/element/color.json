@@ -1,20 +1,100 @@
 {
   "color": [
     {
-      "name": "login_blue_text_color",
-      "value": "#007DFF"
+      "name": "white",
+      "value": "#FFFFFF"
     },
     {
-      "name": "font_gray_color",
+      "name": "five_percent_white",
+      "value": "#0DFFFFFF"
+    },
+    {
+      "name": "five_percent_black",
+      "value": "#0D000000"
+    },
+    {
+      "name": "sixty_percent_white",
+      "value": "#99FFFFFF"
+    },
+    {
+      "name": "sixty_percent_black",
+      "value": "#99000000"
+    },
+    {
+      "name": "pick_text",
+      "value": "#182431"
+    },
+    {
+      "name": "business_background",
+      "value": "#33FFFFFF"
+    },
+    {
+      "name": "top_start",
+      "value": "#1C60EA"
+    },
+    {
+      "name": "top_end",
+      "value": "#83ABFB"
+    },
+    {
+      "name": "circle_color",
+      "value": "#FFF980"
+    },
+    {
+      "name": "current_period_color",
+      "value": "#1F69FF"
+    },
+    {
+      "name": "investment_name",
+      "value": "#C8974F"
+    },
+    {
+      "name": "liabilities_name",
+      "value": "#C8974F"
+    },
+    {
+      "name": "account_background",
+      "value": "#F7F7F7"
+    },
+    {
+      "name": "image_arrow",
+      "value": "#4d000000"
+    },
+    {
+      "name": "divider_color",
+      "value": "#1a000000"
+    },
+    {
+      "name": "earnings_holding_positions",
+      "value": "#E84026"
+    },
+    {
+      "name": "yesterday_earnings_exponent",
+      "value": "#28AD2B"
+    },
+    {
+      "name": "page_gray_color",
+      "value": "#f7f7f7"
+    },
+    {
+      "name": "gray_color",
       "value": "#aaaaaa"
+    },
+    {
+      "name": "blue_text_color",
+      "value": "#007DFF"
     },
     {
       "name": "arrow_color",
       "value": "#666666"
     },
     {
+      "name": "tab_choose_image",
+      "value": "#0A59F7"
+    },
+    {
       "name": "start_window_background",
-      "value": "#B8860B"
+      "value": "#FFFFFF"
     }
   ]
 }

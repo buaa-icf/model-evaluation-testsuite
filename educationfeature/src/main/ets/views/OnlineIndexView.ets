@@ -13,12 +13,13 @@
  * limitations under the License.
  */
 
-import { ResManager, StyleConstants } from '@safe/basic';
+import { ResManager} from '../common/resources/ResManager';
+import { StyleConstants } from '../constants/StyleConstants';
 import { OnlineListModel } from '../viewmodel/OnlineListModel';
 import { onlineList } from '../viewmodel/OnlineLocalData';
 
 @Component
-export struct OnlineIndex {
+export struct OnlineIndexView {
   @StorageProp('topRectHeight') topRectHeight: number = 0;
   @State isBackShow: boolean = false;
   scroller: Scroller = new Scroller();
@@ -105,11 +106,5 @@ export struct OnlineIndex {
       }
     })
     .padding({ top: this.getUIContext().px2vp(this.topRectHeight) });
-
   }
-}
-
-@Builder
-export function OnlineIndexBuilder() {
-  OnlineIndex();
 }

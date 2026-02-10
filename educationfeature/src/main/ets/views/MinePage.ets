@@ -13,7 +13,9 @@
  * limitations under the License.
  */
 
-import { CommonConstants, ResManager, StyleConstants } from '@safe/basic';
+import { CommonConstants} from './CommonConstants';
+import { ResManager} from '../common/resources/ResManager';
+import { StyleConstants } from '../constants/StyleConstants';
 import { listModel } from '../viewmodel/MineLocalData';
 import { MineListModel } from '../viewmodel/MineListModel';
 

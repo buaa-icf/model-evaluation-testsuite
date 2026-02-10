@@ -143,3 +143,5 @@ export struct TrainListPage {
     .hideTitleBar(true);
   }
 }
+
+export { TrainList };

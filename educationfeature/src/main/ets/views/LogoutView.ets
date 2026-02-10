@@ -13,8 +13,7 @@
  * limitations under the License.
  */
 
-import { ResManager } from '../common/resources/ResManager ';
-
+import { ResManager} from '../common/resources/ResManager';
 
 @Component
 export struct LogoutView {
