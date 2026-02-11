@@ -1,0 +1,616 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Insurance"
+    },
+    {
+      "name": "location_reason",
+      "value": "Obtaining Location Information"
+    },
+    {
+      "name": "splash_title",
+      "value": "天使保险"
+    },
+    {
+      "name": "splash_des",
+      "value": "您值得拥有"
+    },
+    {
+      "name": "splash_platform",
+      "value": "官方自营平台"
+    },
+    {
+      "name": "home",
+      "value": "Home"
+    },
+    {
+      "name": "security",
+      "value": "Security"
+    },
+    {
+      "name": "service",
+      "value": "Service"
+    },
+    {
+      "name": "mine",
+      "value": "Mine"
+    },
+    {
+      "name": "page_show",
+      "value": "page from package"
+    },
+    {
+      "name": "check_insurance_policy",
+      "value": "查保单"
+    },
+    {
+      "name": "car_insurance_renewal",
+      "value": "车险续保"
+    },
+    {
+      "name": "fu_shou_year",
+      "value": "福寿年年"
+    },
+    {
+      "name": "high_end_medical_treatment",
+      "value": "医疗"
+    },
+    {
+      "name": "car_insurance_fee_calculation",
+      "value": "Car insurance fee calculation"
+    },
+    {
+      "name": "search_title_insurance_name",
+      "value": "天使保险"
+    },
+    {
+      "name": "search_title_insurance_des",
+      "value": "官方自营平台"
+    },
+    {
+      "name": "headlines_title",
+      "value": "天使头条"
+    },
+    {
+      "name": "action_more",
+      "value": "更多"
+    },
+    {
+      "name": "insurance_recommend_title",
+      "value": "保险推荐"
+    },
+    {
+      "name": "ask_everyone",
+      "value": "# 问大家"
+    },
+    {
+      "name": "reason_for_recommendation",
+      "value": "推荐理由："
+    },
+    {
+      "name": "notification_content",
+      "value": "尊敬的用户您好，您的以下保单91100123456789即将到期，请续保"
+    },
+    {
+      "name": "recommends_title",
+      "value": "人人安康百万医疗险"
+    },
+    {
+      "name": "recommends_desc",
+      "value": "责任内赔付100% 保额累计650万"
+    },
+    {
+      "name": "check_it_out",
+      "value": "去看看 >"
+    },
+    {
+      "name": "swiper_search_key1",
+      "value": "百万医疗"
+    },
+    {
+      "name": "swiper_search_key2",
+      "value": "车险"
+    },
+    {
+      "name": "swiper_search_key3",
+      "value": "高品质养老"
+    },
+    {
+      "name": "all_button_title_1",
+      "value": "车险算费"
+    },
+    {
+      "name": "all_button_title_2",
+      "value": "  办理赔"
+    },
+    {
+      "name": "all_button_title_3",
+      "value": "保单变更"
+    },
+    {
+      "name": "all_button_title_4",
+      "value": "道路救援"
+    },
+    {
+      "name": "all_button_title_5",
+      "value": "新人有礼"
+    },
+    {
+      "name": "all_button_title_6",
+      "value": "   保e贷"
+    },
+    {
+      "name": "all_button_title_7",
+      "value": "理财投资"
+    },
+    {
+      "name": "all_button_title_8",
+      "value": "签到有礼"
+    },
+    {
+      "name": "all_button_title_9",
+      "value": "  直播间"
+    },
+    {
+      "name": "all_button_title_10",
+      "value": "健康测评"
+    },
+    {
+      "name": "all_button_title_11",
+      "value": "  新市民"
+    },
+    {
+      "name": "all_button_title_12",
+      "value": "  查保单"
+    },
+    {
+      "name": "all_button_title_13",
+      "value": "人身险续缴"
+    },
+    {
+      "name": "all_button_title_14",
+      "value": "保险价格"
+    },
+    {
+      "name": "all_button_title_15",
+      "value": "农险服务"
+    },
+    {
+      "name": "all_button_title_16",
+      "value": "网点服务"
+    },
+    {
+      "name": "all_button_title_17",
+      "value": "健康头条"
+    },
+    {
+      "name": "all_button_title_18",
+      "value": "生活缴费"
+    },
+    {
+      "name": "all_button_title_19",
+      "value": "预约车位"
+    },
+    {
+      "name": "all_button_title_20",
+      "value": "更多服务"
+    },
+    {
+      "name": "recommends_tab_title_1",
+      "value": "江苏专区"
+    },
+    {
+      "name": "recommends_tab_title_2",
+      "value": "车险"
+    },
+    {
+      "name": "recommends_tab_title_3",
+      "value": "民医保"
+    },
+    {
+      "name": "recommends_tab_title_4",
+      "value": "年中有礼"
+    },
+    {
+      "name": "recommends_tab_title_5",
+      "value": "服务专区"
+    },
+    {
+      "name": "recommends_tab_title_6",
+      "value": "邀新专区"
+    },
+    {
+      "name": "recommends_insurance_title",
+      "value": "天使保·高端住院医疗（6年保证续保）"
+    },
+    {
+      "name": "recommends_insurance_description",
+      "value": "顶尖医疗资源，舒适就医体验"
+    },
+    {
+      "name": "recommends_insurance_price",
+      "value": "2000元/年"
+    },
+    {
+      "name": "recommends_insurance_reason",
+      "value": "享高端医疗资源，无限次高额垫付"
+    },
+    {
+      "name": "headlines_tabs_1",
+      "value": "推荐"
+    },
+    {
+      "name": "headlines_tabs_2",
+      "value": "保险"
+    },
+    {
+      "name": "headlines_tabs_3",
+      "value": "车主服务"
+    },
+    {
+      "name": "headlines_tabs_4",
+      "value": "健康"
+    },
+    {
+      "name": "headlines_tabs_5",
+      "value": "五险一金"
+    },
+    {
+      "name": "headlines_tabs_6",
+      "value": "服务"
+    },
+    {
+      "name": "headlines_tabs_7",
+      "value": "生活圈子"
+    },
+    {
+      "name": "headlines_tabs_8",
+      "value": "理财"
+    },
+    {
+      "name": "headlines_tabs_9",
+      "value": "我们"
+    },
+    {
+      "name": "headlines_data_title",
+      "value": "失业如何领取失业保险金？"
+    },
+    {
+      "name": "headlines_data_time",
+      "value": "2024-01-01"
+    },
+    {
+      "name": "customsafekeyboard_keyboard_title",
+      "value": "<安全键盘>"
+    },
+    {
+      "name": "customsafekeyboard_keyboard_submit",
+      "value": "关闭"
+    },
+    {
+      "name": "customsafekeyboard_one_hundred_percent",
+      "value": "100%"
+    },
+    {
+      "name": "customsafekeyboard_account_name",
+      "value": "176****8888"
+    },
+    {
+      "name": "customsafekeyboard_login_button_label",
+      "value": "登录"
+    },
+    {
+      "name": "customsafekeyboard_login_success",
+      "value": "登录成功"
+    },
+    {
+      "name": "customsafekeyboard_placeholder",
+      "value": "请输入密码"
+    },
+    {
+      "name": "motor_insurance",
+      "value": "车险"
+    },
+    {
+      "name": "top_searches",
+      "value": "热门搜索"
+    },
+    {
+      "name": "top_search_key1",
+      "value": "车险续保"
+    },
+    {
+      "name": "top_search_key2",
+      "value": "百万医疗"
+    },
+    {
+      "name": "top_search_key3",
+      "value": "养老险"
+    },
+    {
+      "name": "top_search_key4",
+      "value": "防癌险"
+    },
+    {
+      "name": "top_search_key5",
+      "value": "补充医疗"
+    },
+    {
+      "name": "top_search_key6",
+      "value": "意外险"
+    },
+    {
+      "name": "top_search_key7",
+      "value": "保单管家"
+    },
+    {
+      "name": "top_search_key8",
+      "value": "家财险"
+    },
+    {
+      "name": "top_search_key9",
+      "value": "道路救援"
+    },
+    {
+      "name": "top_search_key10",
+      "value": "学生保险"
+    },
+    {
+      "name": "page_show1",
+      "value": "Hot selling"
+    },
+    {
+      "name": "page_show2",
+      "value": "New Products"
+    },
+    {
+      "name": "hot_selling",
+      "value": "Hot selling"
+    },
+    {
+      "name": "new_products",
+      "value": "New Products"
+    },
+    {
+      "name": "property",
+      "value": "property"
+    },
+    {
+      "name": "healthcare",
+      "value": "Healthcare"
+    },
+    {
+      "name": "pensions",
+      "value": "Pensions"
+    },
+    {
+      "name": "travel",
+      "value": "Travel"
+    },
+    {
+      "name": "serious_illness",
+      "value": "Serious illness"
+    },
+    {
+      "name": "price1",
+      "value": "Serious illness"
+    },
+    {
+      "name": "price2",
+      "value": "Serious illness"
+    },
+    {
+      "name": "hot_sell1",
+      "value": "Serious illness"
+    },
+    {
+      "name": "hot_sell2",
+      "value": "Serious illness"
+    },
+    {
+      "name": "des_1_1",
+      "value": "Serious illness"
+    },
+    {
+      "name": "des_1_2",
+      "value": "Serious illness"
+    },
+    {
+      "name": "des_2_1",
+      "value": "Serious illness"
+    },
+    {
+      "name": "des_2_2",
+      "value": "Serious illness"
+    },
+    {
+      "name": "service_grid_item_width",
+      "value": "20%"
+    },
+    {
+      "name": "region_exclusive",
+      "value": "Region Exclusive"
+    },
+    {
+      "name": "insurance_finance",
+      "value": "Insurance Finance"
+    },
+    {
+      "name": "vehicle_owner_service",
+      "value": "Vehicle Owner Service"
+    },
+    {
+      "name": "common_tools",
+      "value": "Common Tools"
+    },
+    {
+      "name": "car_wash",
+      "value": "Car Wash"
+    },
+    {
+      "name": "seat_selection",
+      "value": "Seat Selection"
+    },
+    {
+      "name": "maintenance_service",
+      "value": "Maintenance Service"
+    },
+    {
+      "name": "supplemental_registration",
+      "value": "Supplemental Registration"
+    },
+    {
+      "name": "policy_change",
+      "value": "Policy Change"
+    },
+    {
+      "name": "check_insurance_policies",
+      "value": "Check Insurance Policies"
+    },
+    {
+      "name": "financial_investment",
+      "value": "Financial Investment"
+    },
+    {
+      "name": "insurance_direct_contract",
+      "value": "Insurance Direct Contract"
+    },
+    {
+      "name": "apply_for_compensation",
+      "value": "Apply For Compensation"
+    },
+    {
+      "name": "receipt_sign",
+      "value": "Receipt Sign"
+    },
+    {
+      "name": "online_retirement",
+      "value": "Online Retirement"
+    },
+    {
+      "name": "additional_insurance_renewal",
+      "value": "Additional Insurance Renewal"
+    },
+    {
+      "name": "car_insurance_service",
+      "value": "Car Insurance Service"
+    },
+    {
+      "name": "life_insurance_renewal",
+      "value": "Life Insurance Renewal"
+    },
+    {
+      "name": "self_service_renewal",
+      "value": "self-service_renewal"
+    },
+    {
+      "name": "new_citizen",
+      "value": "New Citizen"
+    },
+    {
+      "name": "foreigner",
+      "value": "Foreigner"
+    },
+    {
+      "name": "insurance_loan_repayment",
+      "value": "Insurance Loan Repayment"
+    },
+    {
+      "name": "guaranteed_e_loan",
+      "value": "Guaranteed e-loan"
+    },
+    {
+      "name": "road_rescue",
+      "value": "Road Rescue"
+    },
+    {
+      "name": "vehicle_replacement",
+      "value": "Vehicle Replacement"
+    },
+    {
+      "name": "one_click_refueling",
+      "value": "One-click Refueling"
+    },
+    {
+      "name": "reserved_parking_space",
+      "value": "Reserved Parking Space"
+    },
+    {
+      "name": "online_customer_service",
+      "value": "Online Customer Service"
+    },
+    {
+      "name": "invoice_query",
+      "value": "Invoice Query"
+    },
+    {
+      "name": "bonus_notice",
+      "value": "Bonus Notice"
+    },
+    {
+      "name": "car_maintenance_account_book",
+      "value": "Car Maintenance Account Book"
+    },
+    {
+      "name": "outlet_service",
+      "value": "Outlet service"
+    },
+    {
+      "name": "account_query",
+      "value": "Account Query"
+    },
+    {
+      "name": "feedback",
+      "value": "Feedback"
+    },
+    {
+      "name": "help_center",
+      "value": "Help Center"
+    },
+    {
+      "name": "online_return_visit",
+      "value": "Online Return Visit"
+    },
+    {
+      "name": "benefit_claim",
+      "value": "Benefit Claim"
+    },
+    {
+      "name": "change_agent",
+      "value": "Change Agent"
+    },
+    {
+      "name": "survival_authentication",
+      "value": "Survival Authentication"
+    },
+    {
+      "name": "version_update",
+      "value": "Version Update"
+    },
+    {
+      "name": "order_payment",
+      "value": "Order Payment"
+    },
+    {
+      "name": "universal_report",
+      "value": "Universal Report"
+    },
+    {
+      "name": "insurance_price_announcement",
+      "value": "Insurance Price Announcement"
+    },
+    {
+      "name": "public_information_disclosure",
+      "value": "Public Information Disclosure"
+    }
+  ]
+}

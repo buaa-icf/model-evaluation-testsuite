@@ -123,18 +123,6 @@
       ]
     },
     {
-      "name": "insurancedemofeature",
-      "srcPath": "./insurancedemofeature",
-      "targets": [
-        {
-          "name": "default",
-          "applyToProducts": [
-            "default"
-          ]
-        }
-      ]
-    },
-    {
       "name": "sportshealthfeature",
       "srcPath": "./sportshealthfeature",
       "targets": [
@@ -185,6 +173,18 @@
     {
       "name": "travelsolutionfeature",
       "srcPath": "./travelsolutionfeature",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "insurancefeature",
+      "srcPath": "./insurancefeature",
       "targets": [
         {
           "name": "default",

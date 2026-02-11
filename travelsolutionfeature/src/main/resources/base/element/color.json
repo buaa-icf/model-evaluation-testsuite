@@ -19,6 +19,10 @@
     {
       "name": "sixty_alpha_black",
       "value": "#99000000"
+    },
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
     }
   ]
 }
