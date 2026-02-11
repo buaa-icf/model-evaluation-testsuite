@@ -17,7 +17,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 import { camera } from '@kit.CameraKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { JSON } from '@kit.ArkTS';
-import { Logger } from '@ohos/common';
+import { Logger } from '../utils/Logger';
 import { common } from '@kit.AbilityKit';
 import { image } from '@kit.ImageKit';
 

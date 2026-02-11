@@ -1,4 +1,4 @@
-import { PersonInfo } from '../viewmodel/OrderModel'
+import { PersonInfo } from '../viewmodel/OrderModel';
 
 @Builder
 export function ShippingAddressBuilder() {

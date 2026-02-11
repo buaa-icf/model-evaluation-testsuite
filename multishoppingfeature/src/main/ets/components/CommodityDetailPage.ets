@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { Commodity } from '@ohos/common';
+import { Commodity } from '../viewmodel/CommodityModel';
 import { CommodityDetail } from './CommodityDetail';
 
 @Builder

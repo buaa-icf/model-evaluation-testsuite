@@ -13,7 +13,8 @@
  * limitations under the License.
  */
 
-import { Order, StyleConstants } from '@ohos/common';
+import { Order } from '../viewmodel/OrderModel';
+import { StyleConstants } from '../constants/StyleConstants';
 
 @Component
 export struct CommodityOrderItem {

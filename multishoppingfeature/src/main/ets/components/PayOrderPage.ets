@@ -14,8 +14,9 @@
  */
 
 import { PayOrder } from './PayOrder';
-import { LocalDataManager, Order } from '@ohos/common';
-import { OrderParam } from '@ohos/common/src/main/ets/viewmodel/OrderModel';
+import { LocalDataManager } from '../utils/LocalDataManager';
+import { Order } from '../viewmodel/OrderModel';
+import { OrderParam } from '../viewmodel/OrderModel';
 
 @Builder
 export function PayOrderPageBuilder() {

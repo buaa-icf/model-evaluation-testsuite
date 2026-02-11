@@ -16,15 +16,13 @@
 import { CommodityOrderList } from './CommodityOrderList';
 import { AddressInfo } from './AddressInfo';
 import { OrderDetailConstants } from '../constants/OrderDetailConstants';
-import {
-  LocalDataManager,
-  formatDate,
-  Order,
-  OrderOperationStatus,
-  StyleConstants,
-  GridConstants
-} from '@ohos/common';
-import { UpdateOrderProps } from '@ohos/common/src/main/ets/viewmodel/OrderModel';
+import { LocalDataManager } from '../utils/LocalDataManager';
+import { formatDate } from '../utils/Utils';
+import { Order } from '../viewmodel/OrderModel';
+import { OrderOperationStatus } from '../viewmodel/OrderModel';
+import { StyleConstants } from '../constants/StyleConstants';
+import { GridConstants } from '../constants/GridConstants';
+import { UpdateOrderProps } from '../viewmodel/OrderModel';
 
 @Component
 export struct PayOrder {

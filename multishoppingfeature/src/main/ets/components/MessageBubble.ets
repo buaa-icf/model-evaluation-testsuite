@@ -13,7 +13,8 @@
  * limitations under the License.
  */
 
-import { StyleConstants, BreakpointConstants } from '@ohos/common';
+import { StyleConstants } from '../constants/StyleConstants';
+import { BreakpointConstants } from '../constants/BreakpointConstants';
 import { HomeConstants } from '../constant/HomeConstants';
 import { ConversationListData } from '../viewmodel/ConversationViewModel';
 import { AVPlayer } from '../viewmodel/AVPlayer';

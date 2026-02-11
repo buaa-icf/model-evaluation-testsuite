@@ -13,9 +13,12 @@
  * limitations under the License.
  */
 
-import { Order, OrderOperationStatus, OrderType, StyleConstants } from '@ohos/common';
+import { Order } from '../viewmodel/OrderModel';
+import { OrderOperationStatus } from '../viewmodel/OrderModel';
+import { OrderType } from '../viewmodel/OrderModel';
+import { StyleConstants } from '../constants/StyleConstants';
 import { orderButton, memberButton, activityButton } from '../viewmodel/PersonalData';
-import { IconButton } from '../components/IconButton';
+import { IconButton } from './IconButton';
 import { PersonalConstants } from '../constants/PersonalConstants';
 import { IconButtonModel, OrderCount } from '../viewmodel/IconButtonModel';
 

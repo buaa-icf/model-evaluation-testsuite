@@ -13,7 +13,9 @@
  * limitations under the License.
  */
 
-import { StyleConstants, Order, BreakpointConstants } from '@ohos/common';
+import { StyleConstants } from '../constants/StyleConstants';
+import { Order } from '../viewmodel/OrderModel';
+import { BreakpointConstants } from '../constants/BreakpointConstants';
 import { MainPage } from './MainPage';
 
 @Entry

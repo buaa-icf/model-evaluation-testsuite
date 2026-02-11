@@ -13,21 +13,19 @@
  * limitations under the License.
  */
 
-import {
-  BreakpointSystem,
-  LocalDataManager,
-  Product,
-  OrderOperationStatus,
-  StyleConstants,
-  BreakpointConstants
-} from '@ohos/common';
-import { Home } from '@ohos/home';
-import { ConversationList } from '@ohos/conversation';
-import { ShopCart } from '@ohos/shopcart';
-import { Personal } from '@ohos/personal';
+import { BreakpointSystem } from '../utils/BreakpointSystem';
+import { LocalDataManager } from '../utils/LocalDataManager';
+import { Product } from '../viewmodel/ProductModel';
+import { OrderOperationStatus } from '../viewmodel/OrderModel';
+import { StyleConstants } from '../constants/StyleConstants';
+import { BreakpointConstants } from '../constants/BreakpointConstants';
+import { Home } from '../components/Home';
+import { ConversationList } from '../components/ConversationList';
+import { ShopCart } from '../components/ShopCart';
+import { Personal } from '../components/Personal';
 import { buttonInfo, ButtonInfoModel } from '../viewmodel/MainPageData';
 import { PageConstants } from '../constants/PageConstants';
-import { OrderCount } from '@ohos/commoditydetail/src/main/ets/viewmodel/TypeModel';
+import { OrderCount } from '../viewmodel/IconButtonModel';
 
 @Component
 export struct MainPage {

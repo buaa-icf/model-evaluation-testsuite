@@ -13,7 +13,8 @@
  * limitations under the License.
  */
 
-import { StyleConstants, PersonInfo } from '@ohos/common';
+import { StyleConstants } from '../constants/StyleConstants';
+import { PersonInfo } from '../viewmodel/OrderModel';
 
 @Component
 export struct AddressInfo {

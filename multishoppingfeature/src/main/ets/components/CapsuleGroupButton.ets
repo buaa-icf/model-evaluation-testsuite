@@ -14,7 +14,7 @@
  */
 
 import { ButtonType } from '../viewmodel/TypeModel';
-import { StyleConstants } from '@ohos/common';
+import { StyleConstants } from '../constants/StyleConstants';
 
 @Component
 export struct CapsuleGroupButton {

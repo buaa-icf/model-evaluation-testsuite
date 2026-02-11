@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { StyleConstants } from '@ohos/common';
+import { StyleConstants } from '../constants/StyleConstants';
 import { deviceInfo } from '@kit.BasicServicesKit';
 
 @Builder

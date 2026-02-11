@@ -13,22 +13,24 @@
  * limitations under the License.
  */
 
-import { BreakpointConstants, BreakPointType, getCurrentLocation, Order, ProductSpecification } from '@ohos/common';
+import { BreakpointConstants } from '../constants/BreakpointConstants';
+import { BreakPointType } from '../utils/BreakpointSystem';
+import { getCurrentLocation } from '../utils/LocationManager';
+import { Order } from '../viewmodel/OrderModel';
+import { ProductSpecification } from '../viewmodel/ProductModel';
 import { FinishType } from '../viewmodel/TypeModel';
 import { SpecificationDialog } from './SpecificationDialog';
 import { barData, userEvaluate, moreEvaluate, serviceList, Evaluate, BarData } from '../viewmodel/CommodityDetailData';
-import { CapsuleGroupButton } from '../components/CapsuleGroupButton';
+import { CapsuleGroupButton } from './CapsuleGroupButton';
 import { CommodityConstants } from '../constants/CommodityConstants';
-import {
-  LocalDataManager,
-  Commodity,
-  StyleConstants,
-  GridConstants,
-  CommonDataSource,
-  getID,
-  Specification
-} from '@ohos/common';
-import { ShopProps } from '@ohos/common/src/main/ets/viewmodel/ProductModel';
+import { LocalDataManager } from '../utils/LocalDataManager';
+import { Commodity } from '../viewmodel/CommodityModel';
+import { StyleConstants } from '../constants/StyleConstants';
+import { GridConstants } from '../constants/GridConstants';
+import { CommonDataSource } from '../utils/CommonDataSource';
+import { getID } from '../utils/Utils';
+import { Specification } from '../viewmodel/CommodityModel';
+import { ShopProps } from '../viewmodel/ProductModel';
 import ShareOperations from '../utils/ShareOperations';
 import { common } from '@kit.AbilityKit';
 import { geoLocationManager } from '@kit.LocationKit';

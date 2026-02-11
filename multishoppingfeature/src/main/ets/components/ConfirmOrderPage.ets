@@ -14,7 +14,9 @@
  */
 
 import { ConfirmOrder } from './ConfirmOrder';
-import { Order, Logger, PersonInfo } from '@ohos/common';
+import { Order } from '../viewmodel/OrderModel';
+import { Logger } from '../utils/Logger';
+import { PersonInfo } from '../viewmodel/OrderModel';
 
 @Builder
 export function ConfirmOrderPageBuilder() {

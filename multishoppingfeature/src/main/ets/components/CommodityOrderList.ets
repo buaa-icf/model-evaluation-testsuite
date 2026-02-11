@@ -14,7 +14,7 @@
  */
 
 import { CommodityOrderItem } from './CommodityOrderItem';
-import { Order } from '@ohos/common';
+import { Order } from '../viewmodel/OrderModel';
 
 @Component
 export struct CommodityOrderList {

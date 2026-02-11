@@ -1,11 +1,9 @@
-import {
-  LocalDataManager,
-  CommodityList,
-  Commodity,
-  StyleConstants,
-  BreakpointConstants,
-  includesIgnoreCase
-} from '@ohos/common';
+import { LocalDataManager } from '../utils/LocalDataManager';
+import { CommodityList } from '@ohos/common';
+import { Commodity } from '../viewmodel/CommodityModel';
+import { StyleConstants } from '../constants/StyleConstants';
+import { BreakpointConstants } from '../constants/BreakpointConstants';
+import { includesIgnoreCase } from '../utils/Utils';
 
 @Builder
 export function SearchPageBuilder() {

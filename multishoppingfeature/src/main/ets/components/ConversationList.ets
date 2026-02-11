@@ -18,7 +18,9 @@ import { ConversationItem } from './ConversationItem';
 import { HomeTopSearch } from './HomeTopSearch';
 import { HomeConstants } from '../constant/HomeConstants';
 import { deviceInfo } from '@kit.BasicServicesKit';
-import { BreakPointType, StyleConstants, BreakpointConstants } from '@ohos/common';
+import { StyleConstants } from '../constants/StyleConstants';
+import { BreakpointConstants } from '../constants/BreakpointConstants';
+import { BreakPointType } from '../utils/BreakpointSystem';
 
 @Component
 export struct ConversationList {

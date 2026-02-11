@@ -12,7 +12,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-import { BreakpointConstants, Commodity, CommodityList, LocalDataManager, StyleConstants } from '@ohos/common';
+import { BreakpointConstants } from '../constants/BreakpointConstants';
+import { Commodity } from '../viewmodel/CommodityModel';
+import { CommodityList } from './CommodityList';
+import { LocalDataManager } from '../utils/LocalDataManager';
+import { StyleConstants } from '../constants/StyleConstants';
 import { image } from '@kit.ImageKit';
 
 @CustomDialog

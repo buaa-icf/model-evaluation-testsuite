@@ -3,8 +3,8 @@ import { display } from '@kit.ArkUI';
 import { image } from '@kit.ImageKit';
 import { SearchSimilarDialog } from './SearchSimilarDialog';
 import CameraService from '../service/CameraService';
-import { BreakpointConstants, Constants } from '@ohos/common';
-import AlbumService from '@ohos/common/src/main/ets/service/AlbumService';
+import { BreakpointConstants } from '../constants/BreakpointConstants';
+import AlbumService from '../service/AlbumService';
 import { photoAccessHelper } from '@kit.MediaLibraryKit';
 
 @Component

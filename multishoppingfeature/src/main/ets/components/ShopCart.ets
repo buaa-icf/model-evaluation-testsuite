@@ -14,19 +14,18 @@
  */
 
 import { ShopCartConstants } from '../constants/ShopCartConstants';
-import {
-  LocalDataManager,
-  Logger,
-  CounterProduct,
-  CommodityList,
-  EmptyComponent,
-  Commodity,
-  Product,
-  StyleConstants,
-  BreakpointConstants,
-  Order
-} from '@ohos/common';
-import { SelectProducts, UpdateShopProps } from '@ohos/common/src/main/ets/viewmodel/ProductModel';
+import { LocalDataManager } from '../utils/LocalDataManager';
+import { Logger } from '../utils/Logger';
+import { CounterProduct } from './CounterProduct';
+import { CommodityList } from './CommodityList';
+import { EmptyComponent } from './EmptyComponent';
+import { Commodity } from '../viewmodel/CommodityModel';
+import { Product } from '../viewmodel/ProductModel';
+import { StyleConstants } from '../constants/StyleConstants';
+import { BreakpointConstants } from '../constants/BreakpointConstants';
+import { Order } from '../viewmodel/OrderModel';
+import { SelectProducts } from '../viewmodel/ProductModel';
+import { UpdateShopProps } from '../viewmodel/ProductModel';
 
 @Component
 export struct ShopCart {

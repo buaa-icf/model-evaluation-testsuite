@@ -16,7 +16,10 @@
 import { HeaderBar } from './HeaderBar';
 import { OrderListContent } from './OrderListContent';
 import { OrderDetailConstants } from '../constants/OrderDetailConstants';
-import { EmptyComponent, OrderOperationStatus, StyleConstants, BreakpointConstants } from '@ohos/common';
+import { EmptyComponent } from './EmptyComponent';
+import { OrderOperationStatus } from '../viewmodel/OrderModel';
+import { StyleConstants } from '../constants/StyleConstants';
+import { BreakpointConstants } from '../constants/BreakpointConstants';
 
 @Component
 export struct OrderDetailList {

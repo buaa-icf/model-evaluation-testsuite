@@ -5,7 +5,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { SearchSimilarDialog } from './SearchSimilarDialog';
 import { photoAccessHelper } from '@kit.MediaLibraryKit';
-import AlbumService from '@ohos/common/src/main/ets/service/AlbumService';
+import AlbumService from '../service/AlbumService';
 
 export const TAG: string = '[customScanPage]';
 

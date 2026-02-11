@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { OrderType } from '@ohos/common';
+import { OrderType } from '../viewmodel/OrderModel';
 import { IconButtonModel } from '../viewmodel/IconButtonModel';
 import { PersonalConstants } from '../constants/PersonalConstants';
 

@@ -14,7 +14,12 @@
  */
 
 import { searchSwiper, classifyTitle, swiperImage, activityTitle, ActivityTitleModel } from '../viewmodel/HomeData';
-import { LocalDataManager, CommodityList, Commodity, StyleConstants, BreakpointConstants, Order } from '@ohos/common';
+import { LocalDataManager } from '../utils/LocalDataManager';
+import { CommodityList } from './CommodityList';
+import { Commodity } from '../viewmodel/CommodityModel';
+import { StyleConstants } from '../constants/StyleConstants';
+import { BreakpointConstants } from '../constants/BreakpointConstants';
+import { Order } from '../viewmodel/OrderModel';
 import { PictureRecognize } from '../utils/PictureRecognize';
 
 @Component

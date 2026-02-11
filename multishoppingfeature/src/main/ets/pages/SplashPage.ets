@@ -13,7 +13,10 @@
  * limitations under the License.
  */
 
-import { StyleConstants, Logger, BreakpointSystem, BreakPointType } from '@ohos/common';
+import { StyleConstants } from '../constants/StyleConstants';
+import { Logger } from '../utils/Logger';
+import { BreakpointSystem } from '../utils/BreakpointSystem';
+import { BreakPointType } from '../utils/BreakpointSystem';
 import { PageConstants } from '../constants/PageConstants';
 
 @Entry

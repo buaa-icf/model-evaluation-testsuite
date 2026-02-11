@@ -39,6 +39,598 @@
     {
       "name": "MultishoppingFeatureAbility_label",
       "value": "multishopping"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "MultiShopping"
+    },
+    {
+      "name": "home",
+      "value": "Home"
+    },
+    {
+      "name": "conversation",
+      "value": "Conversation"
+    },
+    {
+      "name": "mine",
+      "value": "Mine"
+    },
+    {
+      "name": "splash_desc",
+      "value": "There's always a new way to shop"
+    },
+    {
+      "name": "account_name",
+      "value": "166****6555"
+    },
+    {
+      "name": "member_type",
+      "value": "V0 Member"
+    },
+    {
+      "name": "ship_address",
+      "value": "Ship To Address"
+    },
+    {
+      "name": "account_point",
+      "value": "0"
+    },
+    {
+      "name": "account_bonus",
+      "value": "Integrals"
+    },
+    {
+      "name": "account_coupons",
+      "value": "Coupons"
+    },
+    {
+      "name": "account_vouchers",
+      "value": "Free Credit"
+    },
+    {
+      "name": "order_mine",
+      "value": "My Order"
+    },
+    {
+      "name": "order_total",
+      "value": "All Order"
+    },
+    {
+      "name": "live_watch",
+      "value": "The live broadcast I used to watch"
+    },
+    {
+      "name": "live_more",
+      "value": "See more"
+    },
+    {
+      "name": "pending_payment",
+      "value": "Pending payment"
+    },
+    {
+      "name": "pending_shipment",
+      "value": "To be shipped"
+    },
+    {
+      "name": "pending_receive",
+      "value": "To be received"
+    },
+    {
+      "name": "pending_evaluated",
+      "value": "To be evaluated"
+    },
+    {
+      "name": "pending_after_sales",
+      "value": "Refund/AfterSales"
+    },
+    {
+      "name": "bonus_store",
+      "value": "Bonus Mall"
+    },
+    {
+      "name": "interactive",
+      "value": "Interactive Courtesy"
+    },
+    {
+      "name": "card_coupon",
+      "value": "Card Voucher"
+    },
+    {
+      "name": "official_service",
+      "value": "Official Service"
+    },
+    {
+      "name": "cash",
+      "value": "Cash Envelope"
+    },
+    {
+      "name": "trade_in",
+      "value": "Trade For New"
+    },
+    {
+      "name": "my_evaluation",
+      "value": "My Rating"
+    },
+    {
+      "name": "living",
+      "value": "Live Broadcast"
+    },
+    {
+      "name": "not_living",
+      "value": "Not On"
+    },
+    {
+      "name": "header_bar_title",
+      "value": "Confirm Order"
+    },
+    {
+      "name": "bottom_bar_button",
+      "value": "Submitting Order"
+    },
+    {
+      "name": "order_list_reward",
+      "value": "Delivery"
+    },
+    {
+      "name": "order_list_standard_reward",
+      "value": "Standard Delivery"
+    },
+    {
+      "name": "order_list_invoices",
+      "value": "Invoices"
+    },
+    {
+      "name": "order_list_personal_invoices",
+      "value": "Electronic Invoice - Personal"
+    },
+    {
+      "name": "bottom_bar_amount",
+      "value": "￥ %d"
+    },
+    {
+      "name": "order_commit_success",
+      "value": "Submitted successfully"
+    },
+    {
+      "name": "order_commit_fail",
+      "value": "Submission failed %d"
+    },
+    {
+      "name": "order_money",
+      "value": "Actual payment"
+    },
+    {
+      "name": "product_price",
+      "value": "Commodity Amount"
+    },
+    {
+      "name": "fee_price",
+      "value": "Freight Charges"
+    },
+    {
+      "name": "btn_pay",
+      "value": "To Pay"
+    },
+    {
+      "name": "money",
+      "value": "￥%s"
+    },
+    {
+      "name": "order_id",
+      "value": "Order No：%s"
+    },
+    {
+      "name": "pay_now",
+      "value": "Pay Now"
+    },
+    {
+      "name": "confirm_pay",
+      "value": "Pay"
+    },
+    {
+      "name": "confirm_harvest",
+      "value": "Confirm Receipt"
+    },
+    {
+      "name": "guess_like",
+      "value": "Guess you like"
+    },
+    {
+      "name": "all_orders",
+      "value": "All"
+    },
+    {
+      "name": "waiting_shipment",
+      "value": "To be Shipment"
+    },
+    {
+      "name": "to_be_received",
+      "value": "To be Received"
+    },
+    {
+      "name": "to_be_evaluated",
+      "value": "To be Evaluated"
+    },
+    {
+      "name": "my_order",
+      "value": "My Order"
+    },
+    {
+      "name": "goods_count",
+      "value": "Total %d items，%s：￥%d"
+    },
+    {
+      "name": "info_success",
+      "value": "%s Success"
+    },
+    {
+      "name": "wait_pay",
+      "value": "To be paid"
+    },
+    {
+      "name": "page_show",
+      "value": "page from package"
+    },
+    {
+      "name": "Message",
+      "value": "消息"
+    },
+    {
+      "name": "Alan",
+      "value": "阿兰"
+    },
+    {
+      "name": "AQin",
+      "value": "AQin"
+    },
+    {
+      "name": "hwOfficial",
+      "value": "华为官方旗舰店"
+    },
+    {
+      "name": "Deng",
+      "value": "邓双双"
+    },
+    {
+      "name": "excel",
+      "value": "excel教程"
+    },
+    {
+      "name": "customerService",
+      "value": "客服"
+    },
+    {
+      "name": "FenFen",
+      "value": "芬芬"
+    },
+    {
+      "name": "ge",
+      "value": "哥白尼"
+    },
+    {
+      "name": "LiX",
+      "value": "李小二"
+    },
+    {
+      "name": "Ma",
+      "value": "马老师"
+    },
+    {
+      "name": "milk",
+      "value": "芬芬邀请你喝奶茶啦"
+    },
+    {
+      "name": "Speed",
+      "value": "请你喝奶茶，快点单吧！！速度速度，就差你了"
+    },
+    {
+      "name": "happy",
+      "value": "哈哈，今天有什么喜事说来听听"
+    },
+    {
+      "name": "plan",
+      "value": "市场部2023年新产品宣传规划"
+    },
+    {
+      "name": "jack",
+      "value": "这是明天会议的资料，请发给Jack，让他确认"
+    },
+    {
+      "name": "ok",
+      "value": "好的，收到"
+    },
+    {
+      "name": "okay",
+      "value": "好的，我明天过去"
+    },
+    {
+      "name": "yesterday",
+      "value": "昨天"
+    },
+    {
+      "name": "document",
+      "value": "文档"
+    },
+    {
+      "name": "search",
+      "value": "搜索..."
+    },
+    {
+      "name": "blankStr",
+      "value": ""
+    },
+    {
+      "name": "hw_official_message1",
+      "value": "您好，智能客服助手为您服务！"
+    },
+    {
+      "name": "hw_official_message2",
+      "value": "欢迎光临华为官方商城，为提升服务质量，您的咨询可能会被记录。目前店铺客服数量较少，建议您优先通过商品详情页或华为官网获取商品信息，若智能客服无法解决您的问题，您可以输入“人工”联系人工客服。感谢您的理解和支持～'"
+    },
+    {
+      "name": "customer_server_msg1",
+      "value": "亲，你感兴趣的宝贝降价啦~"
+    },
+    {
+      "name": "customer_server_msg2",
+      "value": "您好，请问多久发货？"
+    },
+    {
+      "name": "customer_server_msg3",
+      "value": "亲，我们这边会尽快处理的。"
+    },
+    {
+      "name": "reason",
+      "value": "microphone permission"
+    },
+    {
+      "name": "voice_record_dynamic_effect_send_message",
+      "value": "松开发送"
+    },
+    {
+      "name": "voice_record_cancel_send",
+      "value": "松开取消"
+    },
+    {
+      "name": "voice_record_translate_word",
+      "value": "转文字"
+    },
+    {
+      "name": "voice_record_word",
+      "value": "文"
+    },
+    {
+      "name": "voice_record_verify_too_short",
+      "value": "说话时间太短！"
+    },
+    {
+      "name": "voice_record_dynamic_effect_width_full",
+      "value": "100%"
+    },
+    {
+      "name": "voice_record_dynamic_effect_height_full",
+      "value": "100%"
+    },
+    {
+      "name": "voice_record_dynamic_effect_height_text",
+      "value": "70%"
+    },
+    {
+      "name": "voice_record_border_radius_percent",
+      "value": "50"
+    },
+    {
+      "name": "voice_record_height_mode",
+      "value": "50%"
+    },
+    {
+      "name": "voice_record_water_height",
+      "value": "30%"
+    },
+    {
+      "name": "voice_record_mode_height",
+      "value": "20%"
+    },
+    {
+      "name": "voice_record_dynamic_effect_top_fig",
+      "value": "上划取消"
+    },
+    {
+      "name": "voice_record_dynamic_effect_button",
+      "value": "按住说话"
+    },
+    {
+      "name": "voice_record_dynamic_effect_width_half",
+      "value": "80%"
+    },
+    {
+      "name": "voice_record_dynamic_effect_app_name",
+      "value": "需要权限"
+    },
+    {
+      "name": "voice_record_dynamic_effect_width_nine",
+      "value": "90%"
+    },
+    {
+      "name": "voice_record_dynamic_effect_color_stack",
+      "value": "#b92b2b2b"
+    },
+    {
+      "name": "voice_record_water_ripples_bg",
+      "value": "#ab8bf58b"
+    },
+    {
+      "name": "voice_record_water_ripples_bg_over",
+      "value": "#abFF0000"
+    },
+    {
+      "name": "empty_text",
+      "value": "No data"
+    },
+    {
+      "name": "commodity_piece_description",
+      "value": "【%s】%s"
+    },
+    {
+      "name": "commodity_piece",
+      "value": "￥%d"
+    },
+    {
+      "name": "font_family_normal",
+      "value": "HarmonyHeiTi"
+    },
+    {
+      "name": "medium_font_family",
+      "value": "HarmonyHeiTi-Medium"
+    },
+    {
+      "name": "quantity",
+      "value": "quantity"
+    },
+    {
+      "name": "share",
+      "value": "share"
+    },
+    {
+      "name": "collection",
+      "value": "collection"
+    },
+    {
+      "name": "reduction",
+      "value": "Reduction Notice"
+    },
+    {
+      "name": "choice",
+      "value": "Selected"
+    },
+    {
+      "name": "send",
+      "value": "Delivered"
+    },
+    {
+      "name": "send_hint",
+      "value": "Please select your shipping address"
+    },
+    {
+      "name": "service",
+      "value": "Service"
+    },
+    {
+      "name": "evaluate_favorable",
+      "value": "rave reviews"
+    },
+    {
+      "name": "evaluate_show_more",
+      "value": "See more reviews"
+    },
+    {
+      "name": "index",
+      "value": "Home"
+    },
+    {
+      "name": "insert_cart_success",
+      "value": "Adding to the shopping cart succeeded"
+    },
+    {
+      "name": "commodity_desc",
+      "value": "【%s】%s"
+    },
+    {
+      "name": "insert_cart",
+      "value": "Adding to the shopping cart succeeded"
+    },
+    {
+      "name": "buy_now",
+      "value": "Buy Now"
+    },
+    {
+      "name": "share_url",
+      "value": "https://www.vmall.com/index.html?cid=128688"
+    },
+    {
+      "name": "swiper_model_mate",
+      "value": "XXXXXX xs2"
+    },
+    {
+      "name": "swiper_model_chang",
+      "value": "XX20 Plus"
+    },
+    {
+      "name": "swiper_model_mate_book",
+      "value": "XXXXBook 13"
+    },
+    {
+      "name": "swiper_model_Nova",
+      "value": "XXXX7 Pro"
+    },
+    {
+      "name": "title_bar_homepage",
+      "value": "Home"
+    },
+    {
+      "name": "title_bar_phone",
+      "value": "Phone"
+    },
+    {
+      "name": "title_bar_computer",
+      "value": "Computers"
+    },
+    {
+      "name": "title_bar_foods",
+      "value": "Food"
+    },
+    {
+      "name": "title_bar_men_wear",
+      "value": "Menswear"
+    },
+    {
+      "name": "title_bar_fresh",
+      "value": "Fresh"
+    },
+    {
+      "name": "title_bar_furniture_kitchenware",
+      "value": "Furniture"
+    },
+    {
+      "name": "title_bar_classification",
+      "value": "Classifieds"
+    },
+    {
+      "name": "activity_title_all",
+      "value": "All"
+    },
+    {
+      "name": "activity_title_selected",
+      "value": "Picks"
+    },
+    {
+      "name": "activity_title_new_products",
+      "value": "NewProducts"
+    },
+    {
+      "name": "activity_title_affordable",
+      "value": "Affordable"
+    },
+    {
+      "name": "activity_title_all_desc",
+      "value": "Recommend you"
+    },
+    {
+      "name": "activity_title_selected_desc",
+      "value": "Find good"
+    },
+    {
+      "name": "activity_title_new_products_desc",
+      "value": "NewProduct launch"
+    },
+    {
+      "name": "activity_title_affordable_desc",
+      "value": "Cheap good"
     }
   ]
 }

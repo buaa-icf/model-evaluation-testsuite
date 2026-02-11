@@ -15,11 +15,13 @@
 
 import { TABINFO } from '../model/TabBarData';
 import { TabBarDataType } from '../model/DataType';
-import { HomePage } from 'home'
-import { BuilderNameConstants, buildRouterModel, RouterModule, RouterNameConstants } from 'RouterModule';
-import { OfficePage } from 'office';
-import { MessagePage } from 'message/src/main/ets/pages/MessagePage';
-import { MyPage } from 'mine/src/main/ets/page/MyPage'
+import { HomePage } from '../home/pages/HomePage'
+import { BuilderNameConstants, RouterNameConstants } from '../RouterModule/constants/RouterConstants';
+import { buildRouterModel } from '../RouterModule/model/RouterModel';
+import { RouterModule } from '../RouterModule/utils/RouterModule';
+import { OfficePage } from './Office';
+import { MessagePage } from './MessagePage';
+import { MyPage } from './MyPage'
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
 

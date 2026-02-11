@@ -13,7 +13,9 @@
  * limitations under the License.
  */
 
-import { StyleConstants, BreakpointConstants, BreakPointType } from '@ohos/common';
+import { StyleConstants } from '../constants/StyleConstants';
+import { BreakpointConstants } from '../constants/BreakpointConstants';
+import { BreakPointType } from '../utils/BreakpointSystem';
 import { ConversationDetailBottom } from './ConversationDetailBottom';
 import ConversationDetailItem from './ConversationDetailItem';
 import { ConversationDetailTopSearch } from './ConversationDetailTopSearch';
@@ -24,7 +26,7 @@ import {
 } from '../viewmodel/ConversationViewModel';
 import { window } from '@kit.ArkUI';
 import { inputMethod } from '@kit.IMEKit';
-import AlbumService from '@ohos/common/src/main/ets/service/AlbumService';
+import AlbumService from '../service/AlbumService';
 import { photoAccessHelper } from '@kit.MediaLibraryKit';
 import { ImageViewerComponent } from 'image_operation';
 import { ButtonWithWaterRipples } from './ButtonWithWaterRipples';

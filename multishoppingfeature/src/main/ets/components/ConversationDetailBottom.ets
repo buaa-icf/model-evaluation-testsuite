@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { StyleConstants } from '@ohos/common';
+import { StyleConstants } from '../constants/StyleConstants';
 import { StandardIcon } from './StandardIcon';
 import { HomeConstants } from '../constant/HomeConstants';
 import { abilityAccessCtrl } from '@kit.AbilityKit';
@@ -75,9 +75,9 @@ export struct ConversationDetailBottom {
           VoiceComponent({ onSend: this.onSend.bind(this) });
         } else {
           TextArea({ text: this.text })
-            .placeholderColor($r('app.color.text_input_default_color'))
-            .caretColor($r('app.color.text_input_default_care_color'))
-            .backgroundColor($r('app.color.text_input_default_background_color'))
+            // .placeholderColor($r('app.color.text_input_default_color'))
+            // .caretColor($r('app.color.text_input_default_care_color'))
+            // .backgroundColor($r('app.color.text_input_default_background_color'))
             .borderRadius(HomeConstants.CONVERSATION_DETAIL_BOTTOM_TEXT_RADIUS)
             .flexGrow(StyleConstants.FLEX_GROW_ONE)
             .padding({ right: $r('app.float.conversation_detail_bottom_text_padding') })

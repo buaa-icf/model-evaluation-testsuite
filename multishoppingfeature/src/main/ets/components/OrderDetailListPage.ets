@@ -14,7 +14,9 @@
  */
 
 import { OrderDetailList } from './OrderDetailList';
-import { LocalDataManager, Order, Commodity } from '@ohos/common';
+import { LocalDataManager } from '../utils/LocalDataManager';
+import { Order } from '../viewmodel/OrderModel';
+import { Commodity } from '../viewmodel/CommodityModel';
 
 @Builder
 export function OrderDetailListPageBuilder() {

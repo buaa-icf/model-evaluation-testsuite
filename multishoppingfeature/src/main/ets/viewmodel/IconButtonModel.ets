@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { OrderType } from '@ohos/common';
+import { OrderType } from './OrderModel';
 
 @Observed
 export class IconButtonModel {

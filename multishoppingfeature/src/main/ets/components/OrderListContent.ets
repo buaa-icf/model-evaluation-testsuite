@@ -16,18 +16,17 @@
 import { CommodityOrderItem } from './CommodityOrderItem';
 import { payEnum, statusEnum } from '../viewmodel/OrderData';
 import { OrderDetailConstants } from '../constants/OrderDetailConstants';
-import {
-  LocalDataManager,
-  OrderOperationStatus,
-  Order,
-  Commodity,
-  EmptyComponent,
-  CommodityList,
-  StyleConstants,
-  BreakpointConstants,
-  GridConstants
-} from '@ohos/common';
-import { OrderParam, UpdateOrderProps } from '@ohos/common/src/main/ets/viewmodel/OrderModel';
+import { LocalDataManager } from '../utils/LocalDataManager';
+import { OrderOperationStatus } from '../viewmodel/OrderModel';
+import { Order } from '../viewmodel/OrderModel';
+import { Commodity } from '../viewmodel/CommodityModel';
+import { EmptyComponent } from './EmptyComponent';
+import { CommodityList } from './CommodityList';
+import { StyleConstants } from '../constants/StyleConstants';
+import { BreakpointConstants } from '../constants/BreakpointConstants';
+import { GridConstants } from '../constants/GridConstants';
+import { OrderParam } from '../viewmodel/OrderModel';
+import { UpdateOrderProps } from '../viewmodel/OrderModel';
 
 @Component
 export struct OrderListContent {

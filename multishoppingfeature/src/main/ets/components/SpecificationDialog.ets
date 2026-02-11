@@ -13,11 +13,16 @@
  * limitations under the License.
  */
 
-import { Specification, CounterProduct, Commodity, KV, GridConstants, StyleConstants } from '@ohos/common';
+import { Specification } from '../viewmodel/CommodityModel';
+import { CounterProduct } from './CounterProduct';
+import { Commodity } from '../viewmodel/CommodityModel';
+import { KV } from '../viewmodel/CommodityModel';
+import { GridConstants } from '../constants/GridConstants';
+import { StyleConstants } from '../constants/StyleConstants';
 import { CapsuleGroupButton } from './CapsuleGroupButton';
 import { ColorChange, FinishType } from '../viewmodel/TypeModel';
 import { CommodityConstants } from '../constants/CommodityConstants';
-import { ProductSpecification } from '@ohos/common/src/main/ets/viewmodel/ProductModel';
+import { ProductSpecification } from '../viewmodel/ProductModel';
 
 @CustomDialog
 export struct SpecificationDialog {

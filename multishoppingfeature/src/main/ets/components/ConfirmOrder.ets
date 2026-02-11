@@ -14,10 +14,15 @@
  */
 
 import { AddressInfo } from './AddressInfo';
-import { HeaderBar } from '../components/HeaderBar';
+import { HeaderBar } from './HeaderBar';
 import { CommodityOrderList } from './CommodityOrderList';
-import { LocalDataManager, Order, OrderOperationStatus, GridConstants, StyleConstants, PersonInfo } from '@ohos/common';
-import { InsertOrderProps, OrderParam } from '@ohos/common/src/main/ets/viewmodel/OrderModel';
+import { LocalDataManager } from '../utils/LocalDataManager';
+import { Order } from '../viewmodel/OrderModel';
+import { OrderOperationStatus } from '../viewmodel/OrderModel';
+import { GridConstants } from '../constants/GridConstants';
+import { StyleConstants } from '../constants/StyleConstants';
+import { InsertOrderProps } from '../viewmodel/OrderModel';
+import { OrderParam } from '../viewmodel/OrderModel';
 
 @Component
 export struct ConfirmOrder {
