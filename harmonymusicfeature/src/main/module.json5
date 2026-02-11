@@ -14,7 +14,7 @@
     "pages": "$profile:main_pages",
     "abilities": [
       {
-        "name": "HarmonymusicFeatureAbility",
+        "name": "HarmonymusicfeatureAbility",
         "srcEntry": "./ets/harmonymusicfeatureability/HarmonymusicfeatureAbility.ets",
         "description": "$string:HarmonymusicFeatureAbility_desc",
         "icon": "$media:icon",

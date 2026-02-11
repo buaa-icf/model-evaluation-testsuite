@@ -323,7 +323,7 @@ export struct NewsContent {
   ConTitle() {
     Column() {
       Flex({ direction: FlexDirection.Row, alignItems: ItemAlign.Center }) {
-        Image($r('app.media.chevron_backward'))
+        Image($r('app.media.chevron_backward1'))
           .width(42)
           .margin({
             left: 16,

@@ -17,7 +17,7 @@ export struct Comment {
   @Builder
   Title() {
     Row({ space: 10 }) {
-      Image($r('app.media.chevron_backward'))
+      Image($r('app.media.chevron_backward1'))
         .width(42)
         .onClick(() => {
           this.pageStack.pop()

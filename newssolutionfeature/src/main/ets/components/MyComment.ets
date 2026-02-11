@@ -11,7 +11,7 @@ export struct MyComment {
   @Builder
   Title() {
     Row({ space: 12 }) {
-      Image($r('app.media.chevron_backward'))
+      Image($r('app.media.chevron_backward1'))
         .width(42)
         .margin({
           left: 16,
