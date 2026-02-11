@@ -14,8 +14,8 @@
     "pages": "$profile:main_pages",
     "abilities": [
       {
-        "name": "FoodFeatureAbility",
-        "srcEntry": "./ets/foodfeatureability/FoodfeatureAbility.ets",
+        "name": "FoodfeatureAbility",
+        "srcEntry": "./ets/entryability/FoodfeatureAbility.ets",
         "description": "$string:FoodFeatureAbility_desc",
         "icon": "$media:icon",
         "label": "$string:FoodFeatureAbility_label",

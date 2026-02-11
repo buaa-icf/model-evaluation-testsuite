@@ -1,0 +1,52 @@
+{
+  "routerMap": [
+    {
+      "name": "PageFoodDetail",
+      "pageSourceFile": "src/main/ets/pages/PageFoodDetail.ets",
+      "buildFunction": "PageFoodDetailBuilder",
+      "data": {
+        "description": "this is PageFoodDetail"
+      }
+    },
+    {
+      "name": "PageTakeOut",
+      "pageSourceFile": "src/main/ets/pages/PageTakeOut.ets",
+      "buildFunction": "PageTakeOutBuilder",
+      "data": {
+        "description": "this is PageTakeOut"
+      }
+    },
+    {
+      "name": "PageAddAddress",
+      "pageSourceFile": "src/main/ets/pages/PageAddAddress.ets",
+      "buildFunction": "PageAddAddressBuilder",
+      "data": {
+        "description": "this is PageAddAddress"
+      }
+    },
+    {
+      "name": "PageShopList",
+      "pageSourceFile": "src/main/ets/pages/PageShopList.ets",
+      "buildFunction": "PageShopListBuilder",
+      "data": {
+        "description": "this is PageShopList"
+      }
+    },
+    {
+      "name": "PageOrderPreview",
+      "pageSourceFile": "src/main/ets/pages/PageOrderPreview.ets",
+      "buildFunction": "PageOrderPreviewBuilder",
+      "data": {
+        "description": "this is PageOrderPreview"
+      }
+    },
+    {
+      "name": "PageMain",
+      "pageSourceFile": "src/main/ets/pages/Main.ets",
+      "buildFunction": "MainPageBuilder",
+      "data": {
+        "description": "this is PageMain"
+      }
+    }
+  ]
+}

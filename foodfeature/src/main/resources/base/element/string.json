@@ -19,6 +19,46 @@
     {
       "name": "FoodFeatureAbility_label",
       "value": "food"
+    },
+    {
+      "name": "shared_desc",
+      "value": "description"
+    },
+    {
+      "name": "data_is_null_msg",
+      "value": "Data is empty, please write data first!"
+    },
+    {
+      "name": "page_show",
+      "value": "page from package"
+    },
+    {
+      "name": "PhoneAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "PhoneAbility_label",
+      "value": "餐饮店"
+    },
+    {
+      "name": "PhoneFormAbility_desc",
+      "value": "form_description"
+    },
+    {
+      "name": "PhoneFormAbility_label",
+      "value": "form_label"
+    },
+    {
+      "name": "FoodDemo_desc",
+      "value": "This is a service widget."
+    },
+    {
+      "name": "FoodDemo_display_name",
+      "value": "FoodDemo"
+    },
+    {
+      "name": "permission_reason",
+      "value": "permission_reason"
     }
   ]
 }

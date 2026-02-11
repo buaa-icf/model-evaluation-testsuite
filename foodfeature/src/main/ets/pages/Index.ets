@@ -1,36 +1,38 @@
-import router from '@ohos.router';
+/*
+ * Copyright (c) 2024 Huawei Device Co., Ltd.
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
 
+import { NavRouterMap} from '../commons/NavRouterMap';
+import { NavStackMap} from '../commons/NavStackMap';
+import { RouterModule } from '../models/RouterModule';
 @Entry
 @Component
 struct Index {
-  @State message: string = 'food';
+  @State mainNavStack: NavPathStack = new NavPathStack();
+
+  aboutToAppear(): void {
+    RouterModule.createStack(NavStackMap.MAIN_STACK, this.mainNavStack);
+    RouterModule.replace({ stackName: NavStackMap.MAIN_STACK, url: NavRouterMap.PAGE_MAIN });
+  }
 
   build() {
-    RelativeContainer() {
-      Text(this.message)
-        .id('foodfeatureTitle')
-        .fontSize(24)
-        .fontWeight(FontWeight.Bold)
-        .alignRules({
-          top: { anchor: '__container__', align: VerticalAlign.Top },
-          middle: { anchor: '__container__', align: HorizontalAlign.Center }
-        })
-        .margin({ top: 100 })
-
-      Button('返回主页')
-        .id('BackButton')
-        .width('60%')
-        .height(50)
-        .onClick(() => {
-          router.back();
-        })
-        .alignRules({
-          center: { anchor: '__container__', align: VerticalAlign.Center },
-          middle: { anchor: '__container__', align: HorizontalAlign.Center }
-        })
-    }
-    .height('100%')
-    .width('100%')
-    .backgroundColor(Color.White)
+    Navigation(this.mainNavStack)
+      .hideNavBar(true)
+      .hideBackButton(true)
+      .hideTitleBar(true)
+      .hideToolBar(true)
+      .height('100%')
+      .width('100%');
   }
 }
