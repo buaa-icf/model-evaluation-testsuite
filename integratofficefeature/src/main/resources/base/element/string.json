@@ -1,0 +1,136 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "app_name",
+      "value": "商务办公"
+    },
+    {
+      "name": "tab_bar_home",
+      "value": "消息"
+    },
+    {
+      "name": "tab_bar_card",
+      "value": "医疗"
+    },
+    {
+      "name": "tab_bar_fortunes",
+      "value": "邮件"
+    },
+    {
+      "name": "tab_bar_life",
+      "value": "通讯录"
+    },
+    {
+      "name": "tab_bar_mine",
+      "value": "业务"
+    },
+    {
+      "name": "common_image_width",
+      "value": "24vp"
+    },
+    {
+      "name": "common_image_height",
+      "value": "24vp"
+    },
+    {
+      "name": "tab_text_size",
+      "value": "10fp"
+    },
+    {
+      "name": "tab_text_height",
+      "value": "14vp"
+    },
+    {
+      "name": "home_account",
+      "value": "组织"
+    },
+    {
+      "name": "home_details",
+      "value": "团队"
+    },
+    {
+      "name": "home_transfers",
+      "value": "关注"
+    },
+    {
+      "name": "home_loans",
+      "value": "公众号"
+    },
+    {
+      "name": "home_first",
+      "value": "信息较多无法及时回复，请再次提醒信息较多无法及时回复，请再次提醒"
+    },
+    {
+      "name": "home_second",
+      "value": "签名"
+    },
+    {
+      "name": "home_first_1",
+      "value": "NDS感知（智能解决中心）"
+    },
+    {
+      "name": "home_second_1",
+      "value": "部门"
+    },
+    {
+      "name": "home_first_2",
+      "value": "18:00"
+    },
+    {
+      "name": "home_second_2",
+      "value": "当地时间"
+    },
+    {
+      "name": "home_first_3",
+      "value": "TA的知识"
+    },
+    {
+      "name": "home_first_4",
+      "value": "往来邮件"
+    },
+    {
+      "name": "main_title",
+      "value": "常用联系人"
+    },
+    {
+      "name": "home_account_1",
+      "value": "消息"
+    },
+    {
+      "name": "home_details_1",
+      "value": "通话"
+    },
+    {
+      "name": "home_transfers_1",
+      "value": "邮件"
+    },
+    {
+      "name": "home_loans_1",
+      "value": "更多"
+    },
+    {
+      "name": "reason",
+      "value": "通知"
+    },
+    {
+      "name": "IntegratofficeFeatureAbility_desc",
+      "value": "IntegratofficeFeatureAbility Description"
+    },
+    {
+      "name": "IntegratofficeFeatureAbility_label",
+      "value": "integratoffice"
+    }
+  ]
+}

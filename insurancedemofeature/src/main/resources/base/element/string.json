@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "page_show",
+      "value": "page from package"
+    },
+    {
+      "name": "module_desc",
+      "value": "insurancedemo Feature Module"
+    },
+    {
+      "name": "InsurancedemoFeatureAbility_desc",
+      "value": "InsurancedemoFeatureAbility Description"
+    },
+    {
+      "name": "InsurancedemoFeatureAbility_label",
+      "value": "insurancedemo"
+    }
+  ]
+}

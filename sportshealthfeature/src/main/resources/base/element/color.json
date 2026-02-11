@@ -1,0 +1,268 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "white",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "primaryBgColor",
+      "value": "#F1F3F5"
+    },
+    {
+      "name": "titleColor",
+      "value": "#182431"
+    },
+    {
+      "name": "btnBgColor",
+      "value": "#F2F2F2"
+    },
+    {
+      "name": "statusTipColor",
+      "value": "#989A9C"
+    },
+    {
+      "name": "blueColor",
+      "value": "#007DFF"
+    },
+    {
+      "name": "black",
+      "value": "#000000"
+    },
+    {
+      "name": "primaryRed",
+      "value": "#E92F4F"
+    },
+    {
+      "name": "tabTitleColor",
+      "value": "#999"
+    },
+    {
+      "name": "signatureColor",
+      "value": "#66686a"
+    },
+    {
+      "name": "leveColor",
+      "value": "#c99411"
+    },
+    {
+      "name": "leveBgColor",
+      "value": "#d4e6f1"
+    },
+    {
+      "name": "borderColor",
+      "value": "#cccccc"
+    },
+    {
+      "name": "mineBgColor",
+      "value": "#edf2f5"
+    },
+    {
+      "name": "launcherBlueColor",
+      "value": "#4694C2"
+    },
+    {
+      "name": "disabledColor",
+      "value": "#dddadc"
+    },
+    {
+      "name": "list_background_color",
+      "value": "#33000000"
+    },
+    {
+      "name": "no_data_background",
+      "value": "#cc727272"
+    },
+    {
+      "name": "text_common_color",
+      "value": "#182431"
+    },
+    {
+      "name": "hex_common_color",
+      "value": "#99182431"
+    },
+    {
+      "name": "progress_background_color",
+      "value": "#08000000"
+    },
+    {
+      "name": "numerator_text_color",
+      "value": "#007DFF"
+    },
+    {
+      "name": "denominator_text_color",
+      "value": "#72787E"
+    },
+    {
+      "name": "progress_column_color",
+      "value": "#0d000000"
+    },
+    {
+      "name": "background",
+      "value": "#F1F3F5"
+    },
+    {
+      "name": "title_text_color",
+      "value": "#182431"
+    },
+    {
+      "name": "login_more_text_color",
+      "value": "#99182431"
+    },
+    {
+      "name": "placeholder_color",
+      "value": "#99182431"
+    },
+    {
+      "name": "line_color",
+      "value": "#33182431"
+    },
+    {
+      "name": "login_button_color",
+      "value": "#007DFF"
+    },
+    {
+      "name": "login_blue_text_color",
+      "value": "#007DFF"
+    },
+    {
+      "name": "other_login_text_color",
+      "value": "#838D97"
+    },
+    {
+      "name": "loading_color",
+      "value": "#182431"
+    },
+    {
+      "name": "mainPage_selected",
+      "value": "#1698CE"
+    },
+    {
+      "name": "mainPage_normal",
+      "value": "#6B6B6B"
+    },
+    {
+      "name": "mainPage_backgroundColor",
+      "value": "#F1F3F5"
+    },
+    {
+      "name": "home_grid_fontColor",
+      "value": "#99182431"
+    },
+    {
+      "name": "setting_button_backgroundColor",
+      "value": "#E5E8EA"
+    },
+    {
+      "name": "setting_button_fontColor",
+      "value": "#FA2A2D"
+    },
+    {
+      "name": "privacy_back_text",
+      "value": "#007DFF"
+    },
+    {
+      "name": "launcher_text_title_color",
+      "value": "#182431"
+    },
+    {
+      "name": "launcher_text_introduce_color",
+      "value": "#182431"
+    },
+    {
+      "name": "advertising_text_title_color",
+      "value": "#182431"
+    },
+    {
+      "name": "advertising_text_background_color",
+      "value": "#33000000"
+    },
+    {
+      "name": "home_page_text_color",
+      "value": "#14224D"
+    },
+    {
+      "name": "dialog_fancy_text_color",
+      "value": "#007DFF"
+    },
+    {
+      "name": "dialog_text_color",
+      "value": "#182431"
+    },
+    {
+      "name": "dialog_blank_background_color",
+      "value": "#F5F5F5"
+    },
+    {
+      "name": "dialog_text_statement_color",
+      "value": "#007DFF"
+    },
+    {
+      "name": "login_button_disable",
+      "value": "#66007DFF"
+    },
+    {
+      "name": "login_font_disable",
+      "value": "#66FFFFFF"
+    },
+    {
+      "name": "verify_wrong_hints_color",
+      "value": "#FFFA2A2D"
+    },
+    {
+      "name": "home_grid_font_color",
+      "value": "#99182431"
+    },
+    {
+      "name": "dialog_background",
+      "value": "#00FFFFFF"
+    },
+    {
+      "name": "dialog_mask",
+      "value": "#99000000"
+    },
+    {
+      "name": "home_background",
+      "value": "#F7F7F7"
+    },
+    {
+      "name": "bar_background",
+      "value": "#2ef1f3f5"
+    },
+    {
+      "name": "tab_choose_image",
+      "value": "#0A59F7"
+    },
+    {
+      "name": "forty_alpha_black",
+      "value": "#66000000"
+    },
+    {
+      "name": "tab_un_image",
+      "value": "#33000000"
+    },
+    {
+      "name": "tab_choose_text",
+      "value": "#0A59F7"
+    },
+    {
+      "name": "tab_un_text",
+      "value": "#33000000"
+    },
+    {
+      "name": "zero_alpha_black",
+      "value": "#00000000"
+    },
+    {
+      "name": "list_item",
+      "value": "#ffffff"
+    },
+    {
+      "name": "column_theme_color",
+      "value": "#f3f2f7"
+    }
+  ]
+}

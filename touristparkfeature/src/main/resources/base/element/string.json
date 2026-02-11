@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "page_show",
+      "value": "page from package"
+    },
+    {
+      "name": "module_desc",
+      "value": "touristpark Feature Module"
+    },
+    {
+      "name": "TouristparkFeatureAbility_desc",
+      "value": "TouristparkFeatureAbility Description"
+    },
+    {
+      "name": "TouristparkFeatureAbility_label",
+      "value": "touristpark"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "color": [
+    {
+      "name": "select_color",
+      "value": "#ed6f21"
+    },
+    {
+      "name": "start_window_background",
+      "value": "#B8860B"
+    }
+  ]
+}

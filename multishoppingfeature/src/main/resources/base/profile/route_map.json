@@ -1,0 +1,12 @@
+{
+  "routerMap": [
+    {
+      "name": "SearchPage",
+      "pageSourceFile": "src/main/ets/components/SearchPage.ets",
+      "buildFunction": "SearchPageBuilder",
+      "data": {
+        "description" : "this is SearchPage"
+      }
+    }
+  ]
+}

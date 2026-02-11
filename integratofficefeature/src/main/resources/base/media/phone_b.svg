@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="no"?><!--
+  - Copyright (c) 2025 Huawei Device Co., Ltd.
+  - Licensed under the Apache License, Version 2.0 (the "License");
+  - you may not use this file except in compliance with the License.
+  - You may obtain a copy of the License at
+  -
+  -      http://www.apache.org/licenses/LICENSE-2.0
+  -
+  - Unless required by applicable law or agreed to in writing, software
+  - distributed under the License is distributed on an "AS IS" BASIS,
+  - WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  - See the License for the specific language governing permissions and
+  - limitations under the License.
+  -->
+
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg t="1718269823125" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg"
+     p-id="18241" width="200" height="200">
+    <path d="M410.653 322.203l-98.906 100.639C363.245 537.212 472.5 664.604 599.253 707.37l85.529-85.297s202.773 35.365 248.324 57.597c39.54 19.117 52.557 61.57 46.387 113.974-6.696 56.341-80.417 180.47-213.355 181.842-132.89 1.342-328.617-98.785-468.828-246.56C157.1 581.233 32.073 393.923 52.058 234.902 72.083 75.84 210.602 47.434 245.26 44.876c35.058-2.557 62.871 7.713 83.999 33.87 27.184 33.72 81.394 243.457 81.394 243.457zM298.333 111.64C281.852 90.082 253.525 86.46 225.2 93.152c-25.18 5.9-116.885 43.942-129.87 145.84-14.393 113.309 70.108 305.063 221.731 451.77 151.66 146.716 297.775 232.323 423.354 242.592 125.579 10.266 186.834-100.326 195.8-133.567 8.935-33.208 1.533-66.729-16.521-80.105-22.976-17.036-220.511-52.363-220.511-52.363l-89.62 88.322c-147.37-47.961-286.13-182.156-345.179-346.176l97.884-98.596c-0.042 0.005-47.41-177.707-63.934-199.228z m0 0"
+          fill="#e6e6e6" p-id="18242"></path>
+</svg>

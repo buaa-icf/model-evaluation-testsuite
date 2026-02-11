@@ -1,0 +1,38 @@
+{
+  "module": {
+    "name": "insurancedemofeature",
+    "type": "feature",
+    "description": "$string:module_desc",
+    "mainElement": "InsuranceDemoFeatureAbility",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "name": "InsurancedemoFeatureAbility",
+        "srcEntry": "./ets/insurancedemofeatureability/InsurancedemofeatureAbility.ets",
+        "description": "$string:InsurancedemoFeatureAbility_desc",
+        "icon": "$media:icon",
+        "label": "$string:InsurancedemoFeatureAbility_label",
+        "startWindowIcon": "$media:icon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "ohos.want.action.home"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
