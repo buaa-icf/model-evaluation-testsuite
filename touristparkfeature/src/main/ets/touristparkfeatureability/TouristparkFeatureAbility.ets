@@ -2,18 +2,18 @@ import UIAbility from '@ohos.app.ability.UIAbility';
 import window from '@ohos.window';
 import { AbilityConstant, Want } from '@kit.AbilityKit';
 
-export default class EducationFeatureAbility extends UIAbility {
+export default class TouristparkFeatureAbility extends UIAbility {
   onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
-    console.info('EducationFeatureAbility onCreate');
+    console.info('TouristparkFeatureAbility onCreate');
   }
 
   onDestroy(): void {
-    console.info('EducationFeatureAbility onDestroy');
+    console.info('TouristparkFeatureAbility onDestroy');
   }
 
   onWindowStageCreate(windowStage: window.WindowStage): void {
-    console.info('EducationFeatureAbility onWindowStageCreate');
-    windowStage.loadContent('pages/Index', (err) => {
+    console.info('TouristparkFeatureAbility onWindowStageCreate');
+    windowStage.loadContent('pages/SplashPage', (err) => {
       if (err.code) {
         console.error('Failed to load the content. Cause: ' + JSON.stringify(err));
         return;
@@ -23,14 +23,14 @@ export default class EducationFeatureAbility extends UIAbility {
   }
 
   onWindowStageDestroy(): void {
-    console.info('EducationFeatureAbility onWindowStageDestroy');
+    console.info('TouristparkFeatureAbility onWindowStageDestroy');
   }
 
   onForeground(): void {
-    console.info('EducationFeatureAbility onForeground');
+    console.info('TouristparkFeatureAbility onForeground');
   }
 
   onBackground(): void {
-    console.info('EducationFeatureAbility onBackground');
+    console.info('TouristparkFeatureAbility onBackground');
   }
 }

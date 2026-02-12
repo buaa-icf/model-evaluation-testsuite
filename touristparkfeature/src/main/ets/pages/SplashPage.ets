@@ -14,8 +14,10 @@
  *
  */
 
-import { StyleConstants, BreakpointSystem ,PageConstants } from '@ohos/common';
-import Logger from '@ohos/common/src/main/ets/utils/Logger';
+import { StyleConstants } from '../common/constants/StyleConstants';
+import { BreakpointSystem } from '../common/utils/BreakpointSystem';
+import { PageConstants } from '../common/constants/PageConstants';
+import Logger from '../common/utils/Logger';
 
 @Entry
 @Component
