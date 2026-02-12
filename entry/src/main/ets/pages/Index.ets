@@ -65,7 +65,7 @@ struct Index {
         this.FeatureButton('SportsHealth (运动健康)', 'com.example.modletestcase', 'SportshealthfeatureAbility')
         this.FeatureButton('IntegratOffice (集成办公)', 'com.example.modletestcase', 'IntegratofficefeatureAbility')
         this.FeatureButton('TouristPark (旅游景点)', 'com.example.modletestcase', 'TouristparkfeatureAbility')
-        this.FeatureButton('TravelSolution (旅行解决方案)', 'com.example.modletestcase', 'TravelsolutionfeatureAbility')
+        this.FeatureButton('TravelSolution (旅行解决方案)', 'com.example.modletestcase', 'TravelsolutionFeatureAbility')
       }
       .width('100%')
       .padding({ left: 20, right: 20, top: 10, bottom: 10 })
