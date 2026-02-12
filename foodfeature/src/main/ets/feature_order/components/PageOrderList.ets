@@ -13,14 +13,13 @@
  * limitations under the License.
  */
 
-// import { Logger, OrderType, PreferenceUtil } from 'common_utils';
-import { Logger} from '../utils/Logger';
-import { PreferenceUtil } from '../utils/PreferenceUtil';
-import { OrderType } from '../models/OrderType';
+import { Logger } from '../../common_utils/utils/Logger';
+import { OrderType } from '../../common_utils/model/OrderType';
+import { PreferenceUtil } from '../../common_utils/utils/PreferenceUtil';
 import { common } from '@kit.AbilityKit';
 import { preferences } from '@kit.ArkData';
-import { getOrderStatusName,OrderDetail} from '../models/OrderInfo';
-import { FoodDetail } from '../models/FoodModelData';
+import { getOrderStatusName, OrderDetail } from '../model/OrderInfo';
+import { FoodDetail } from '../../feature_food/model/FoodModelData';
 
 @Component
 export struct PageOrderList {

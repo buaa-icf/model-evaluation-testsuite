@@ -13,20 +13,20 @@
  * limitations under the License.
  */
 
-import { AnimatedMap} from '../commons/AnimateMap';
-import { NavRouterMap} from '../commons/NavRouterMap';
-import { NavStackMap} from '../commons/NavStackMap';
-import { RouterModule } from '../models/RouterModule';
-import { FoodDetail, FoodList, getCategoryListByShop, getFoodListByShop } from '../models/FoodModelData';
+import { AnimatedMap } from '../../router_manage/commons/AnimateMap';
+import { NavRouterMap } from '../../router_manage/commons/NavRouterMap';
+import { NavStackMap } from '../../router_manage/commons/NavStackMap';
+import { RouterModule } from '../../router_manage/models/RouterModule';
+import { FoodDetail, FoodList, getCategoryListByShop, getFoodListByShop } from '../model/FoodModelData';
 import { abilityAccessCtrl, Permissions } from '@kit.AbilityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { geoLocationManager } from '@kit.LocationKit';
-import { Logger} from '../utils/Logger';
-import { PreferenceUtil } from '../utils/PreferenceUtil';
-import { PermissionsUtil } from '../utils/PermissionsUtil';
-import { addition, subtraction } from '../utils/MathUtil';
-import { OrderType } from '../models/OrderType';
-import { ShopDetail, shopDetailList } from '../models/ShopModelData';
+import { addition, subtraction } from '../../common_utils/utils/MathUtil';
+import { Logger } from '../../common_utils/utils/Logger';
+import { OrderType } from '../../common_utils/model/OrderType';
+import { PermissionsUtil } from '../../common_utils/utils/PermissionsUtil';
+import { PreferenceUtil } from '../../common_utils/utils/PreferenceUtil';
+import { ShopDetail, shopDetailList } from '../../feature_map/model/ShopModelData';
 import { map, mapCommon } from '@kit.MapKit';
 import { SegmentButton, SegmentButtonItemTuple, SegmentButtonOptions } from '@kit.ArkUI';
 import { deviceInfo } from '@kit.BasicServicesKit';

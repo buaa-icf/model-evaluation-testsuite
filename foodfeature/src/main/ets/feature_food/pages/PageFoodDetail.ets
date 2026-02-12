@@ -13,11 +13,11 @@
  * limitations under the License.
  */
 
-import { addition, multiply } from '../utils/MathUtil';
-import { NavRouterMap} from '../commons/NavRouterMap';
-import { NavStackMap} from '../commons/NavStackMap';
-import { RouterModule } from '../models/RouterModule';
-import { FoodDetail } from '../models/FoodModelData';
+import { addition, multiply } from '../../common_utils/utils/MathUtil';
+import { NavRouterMap } from '../../router_manage/commons/NavRouterMap';
+import { NavStackMap } from '../../router_manage/commons/NavStackMap';
+import { RouterModule } from '../../router_manage/models/RouterModule';
+import { FoodDetail } from '../model/FoodModelData';
 
 @Builder
 export function PageFoodDetailBuilder() {

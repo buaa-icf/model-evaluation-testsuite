@@ -13,8 +13,8 @@
  * limitations under the License.
  */
 
-import { OrderType } from '../models/OrderType';
-import { FoodDetail } from '../models/FoodModelData';
+import { OrderType } from '../../common_utils/model/OrderType';
+import { FoodDetail } from '../../feature_food/model/FoodModelData';
 
 export class OrderDetail {
   orderId: string;

@@ -13,13 +13,13 @@
  * limitations under the License.
  */
 
-import { AnimatedMap} from '../commons/AnimateMap';
-import { NavRouterMap} from '../commons/NavRouterMap';
-import { NavStackMap} from '../commons/NavStackMap';
-import { RouterModule } from '../models/RouterModule';
+import { AnimatedMap } from '../../router_manage/commons/AnimateMap';
+import { NavRouterMap } from '../../router_manage/commons/NavRouterMap';
+import { NavStackMap } from '../../router_manage/commons/NavStackMap';
+import { RouterModule } from '../../router_manage/models/RouterModule';
 import { map, mapCommon, MapComponent } from '@kit.MapKit';
 import { AsyncCallback, BusinessError } from '@kit.BasicServicesKit';
-import { getShopByName, ShopDetail, shopDetailList } from '../models/ShopModelData';
+import { getShopByName, ShopDetail, shopDetailList } from '../model/ShopModelData';
 import { MapUtil } from '../utils/MapUtil';
 import { common, Want } from '@kit.AbilityKit';
 import { call } from '@kit.TelephonyKit';

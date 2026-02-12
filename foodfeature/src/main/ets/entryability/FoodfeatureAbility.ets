@@ -16,7 +16,7 @@
 import { AbilityConstant, UIAbility, Want } from '@kit.AbilityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { window } from '@kit.ArkUI';
-import { Logger } from '../utils/Logger';
+import { Logger } from '../common_utils/utils/Logger';
 import { BusinessError } from '@kit.BasicServicesKit';
 
 export default class FoodfeatureAbility extends UIAbility {

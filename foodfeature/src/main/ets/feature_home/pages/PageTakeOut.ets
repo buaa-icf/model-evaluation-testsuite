@@ -13,14 +13,14 @@
  * limitations under the License.
  */
 
-import { Logger} from '../utils/Logger';
-import { PreferenceUtil } from '../utils/PreferenceUtil';
-import { OrderType } from '../models/OrderType';
-import { AnimatedMap} from '../commons/AnimateMap';
-import { NavRouterMap} from '../commons/NavRouterMap';
-import { NavStackMap} from '../commons/NavStackMap';
-import { RouterModule } from '../models/RouterModule';
-import { TakeOutAddressInfo } from '../models/TakeOutAddressInfo';
+import { Logger } from '../../common_utils/utils/Logger';
+import { OrderType } from '../../common_utils/model/OrderType';
+import { PreferenceUtil } from '../../common_utils/utils/PreferenceUtil';
+import { AnimatedMap } from '../../router_manage/commons/AnimateMap';
+import { NavRouterMap } from '../../router_manage/commons/NavRouterMap';
+import { NavStackMap } from '../../router_manage/commons/NavStackMap';
+import { RouterModule } from '../../router_manage/models/RouterModule';
+import { TakeOutAddressInfo } from '../model/TakeOutAddressInfo';
 import { preferences } from '@kit.ArkData';
 
 @Builder

@@ -2,50 +2,22 @@
   "string": [
     {
       "name": "module_desc",
-      "value": "Education Feature Module"
+      "value": "module description"
     },
     {
-      "name": "EducationFeatureAbility_desc",
-      "value": "Education Feature Ability"
-    },
-    {
-      "name": "EducationFeatureAbility_label",
-      "value": "Education"
-    },
-    {
-      "name": "FoodFeatureAbility_desc",
-      "value": "FoodFeatureAbility Description"
-    },
-    {
-      "name": "FoodFeatureAbility_label",
-      "value": "food"
-    },
-    {
-      "name": "shared_desc",
+      "name": "FoodfeatureAbility_desc",
       "value": "description"
     },
     {
-      "name": "data_is_null_msg",
-      "value": "Data is empty, please write data first!"
-    },
-    {
-      "name": "page_show",
-      "value": "page from package"
-    },
-    {
-      "name": "PhoneAbility_desc",
-      "value": "description"
-    },
-    {
-      "name": "PhoneAbility_label",
+      "name": "FoodfeatureAbility_label",
       "value": "餐饮店"
     },
     {
-      "name": "PhoneFormAbility_desc",
+      "name": "foodformability_desc",
       "value": "form_description"
     },
     {
-      "name": "PhoneFormAbility_label",
+      "name": "foodformability_label",
       "value": "form_label"
     },
     {
@@ -59,6 +31,18 @@
     {
       "name": "permission_reason",
       "value": "permission_reason"
+    },
+    {
+      "name": "page_show",
+      "value": "page from package"
+    },
+    {
+      "name": "shared_desc",
+      "value": "description"
+    },
+    {
+      "name": "data_is_null_msg",
+      "value": "Data is empty, please write data first!"
     }
   ]
 }

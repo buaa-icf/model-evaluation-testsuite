@@ -15,7 +15,7 @@
 
 import { abilityAccessCtrl, bundleManager, PermissionRequestResult, Permissions } from '@kit.AbilityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
-import { Logger } from '../utils/Logger';
+import { Logger } from './Logger';
 import { Context } from '@ohos.arkui.UIContext';
 
 export class PermissionsUtil {

@@ -13,19 +13,19 @@
  * limitations under the License.
  */
 
-import { FoodDetail} from '../models/FoodModelData';
-import {  getBuyFoods } from '../components/FoodCategory';
+import { FoodDetail } from '../../feature_food/model/FoodModelData';
+import { getBuyFoods } from '../../feature_food/components/FoodCategory';
 import { UIContext } from '@kit.ArkUI';
-import { Logger} from '../utils/Logger';
-import { PreferenceUtil } from '../utils/PreferenceUtil';
-import { OrderType } from '../models/OrderType';
+import { Logger } from '../../common_utils/utils/Logger';
+import { OrderType } from '../../common_utils/model/OrderType';
+import { PreferenceUtil } from '../../common_utils/utils/PreferenceUtil';
 import { preferences } from '@kit.ArkData';
 import { common } from '@kit.AbilityKit';
-import { OrderDetail, OrderStatus } from '../models/OrderInfo';
-import { AnimatedMap} from '../commons/AnimateMap';
-import { NavRouterMap} from '../commons/NavRouterMap';
-import { NavStackMap} from '../commons/NavStackMap';
-import { RouterModule } from '../models/RouterModule';
+import { OrderDetail, OrderStatus } from '../model/OrderInfo';
+import { AnimatedMap } from '../../router_manage/commons/AnimateMap';
+import { NavRouterMap } from '../../router_manage/commons/NavRouterMap';
+import { NavStackMap } from '../../router_manage/commons/NavStackMap';
+import { RouterModule } from '../../router_manage/models/RouterModule';
 
 @Builder
 export function PageOrderPreviewBuilder() {

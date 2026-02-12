@@ -13,11 +13,11 @@
  * limitations under the License.
  */
 
-import { OrderType } from '../models/OrderType';
-import { AnimatedMap} from '../commons/AnimateMap';
-import { NavRouterMap} from '../commons/NavRouterMap';
-import { NavStackMap} from '../commons/NavStackMap';
-import { RouterModule } from '../models/RouterModule';
+import { OrderType } from '../../common_utils/model/OrderType';
+import { AnimatedMap } from '../../router_manage/commons/AnimateMap';
+import { NavRouterMap } from '../../router_manage/commons/NavRouterMap';
+import { NavStackMap } from '../../router_manage/commons/NavStackMap';
+import { RouterModule } from '../../router_manage/models/RouterModule';
 
 @Component
 export struct HomeComponent {

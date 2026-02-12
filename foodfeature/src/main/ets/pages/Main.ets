@@ -13,10 +13,10 @@
  * limitations under the License.
  */
 
-import { FoodCategory } from '../components/FoodCategory';
-import { HomeComponent } from '../components/HomeComponent';
-import { MineComponent } from '../components/MineComponent';
-import { PageOrderList } from '../components/PageOrderList';
+import { FoodCategory } from '../feature_food/components/FoodCategory';
+import { HomeComponent } from '../feature_home/components/HomeComponent';
+import { MineComponent } from '../feature_mine/components/MineComponent';
+import { PageOrderList } from '../feature_order/components/PageOrderList';
 
 @Observed
 class TabModel {

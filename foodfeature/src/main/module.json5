@@ -3,23 +3,23 @@
     "name": "foodfeature",
     "type": "feature",
     "description": "$string:module_desc",
-    "mainElement": "FoodFeatureAbility",
+    "mainElement": "PhoneAbility",
     "deviceTypes": [
       "phone",
       "tablet",
       "2in1"
     ],
     "deliveryWithInstall": true,
-    "installationFree": false,
+    "installationFree": true,
     "pages": "$profile:main_pages",
+    "routerMap": "$profile:route_map",
     "abilities": [
       {
         "name": "FoodfeatureAbility",
         "srcEntry": "./ets/entryability/FoodfeatureAbility.ets",
-        "description": "$string:FoodFeatureAbility_desc",
-        "icon": "$media:icon",
-        "label": "$string:FoodFeatureAbility_label",
-        "startWindowIcon": "$media:icon",
+        "description": "$string:FoodfeatureAbility_desc",
+        "label": "$string:FoodfeatureAbility_label",
+        "startWindowIcon": "$media:startIcon",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,
         "skills": [
@@ -28,10 +28,65 @@
               "entity.system.home"
             ],
             "actions": [
-              "ohos.want.action.home"
+              "action.system.home"
             ]
           }
         ]
+      }
+    ],
+    "extensionAbilities": [
+      {
+        "name": "FoodFormAbility",
+        "srcEntry": "./ets/foodformability/FoodFormAbility.ets",
+        "label": "$string:foodformability_label",
+        "description": "$string:foodformability_desc",
+        "type": "form",
+        "metadata": [
+          {
+            "name": "ohos.extension.form",
+            "resource": "$profile:form_config"
+          }
+        ]
+      }
+    ],
+    "metadata": [
+      {
+        "name": "client_id",
+        "value": "xxx"  // 配置为获取的Client ID
+      }
+    ],
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.LOCATION",
+        "reason": "$string:permission_reason",
+        "usedScene": {
+          "abilities": [
+            "PhoneAbility"
+          ],
+          "when": "inuse"
+        }
+      },
+      {
+        "name": "ohos.permission.APPROXIMATELY_LOCATION",
+        "reason": "$string:permission_reason",
+        "usedScene": {
+          "abilities": [
+            "PhoneAbility"
+          ],
+          "when": "inuse"
+        }
+      },
+      {
+        "name": "ohos.permission.INTERNET",
+      },
+      {
+        "name": "ohos.permission.GET_NETWORK_INFO"
+      },
+      {
+        "name": "ohos.permission.GYROSCOPE"
+      },
+      {
+        "name": "ohos.permission.ACCELEROMETER"
       }
     ]
   }

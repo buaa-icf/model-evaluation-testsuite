@@ -13,16 +13,16 @@
  * limitations under the License.
  */
 
-import { MineConfigItem, mineConfigs } from '../models/MineConfig';
+import { MineConfigItem, mineConfigs } from '../model/MineConfig';
 import { scanBarcode, scanCore } from '@kit.ScanKit';
-import { Logger} from '../utils/Logger';
-import { PreferenceUtil } from '../utils/PreferenceUtil';
+import { Logger } from '../../common_utils/utils/Logger';
+import { PreferenceUtil } from '../../common_utils/utils/PreferenceUtil';
 import { BusinessError } from '@kit.BasicServicesKit';
-import { getShopByName } from '../models/ShopModelData';
-import { AnimatedMap} from '../commons/AnimateMap';
-import { NavRouterMap} from '../commons/NavRouterMap';
-import { NavStackMap} from '../commons/NavStackMap';
-import { RouterModule } from '../models/RouterModule';
+import { getShopByName } from '../../feature_map/model/ShopModelData';
+import { AnimatedMap } from '../../router_manage/commons/AnimateMap';
+import { NavRouterMap } from '../../router_manage/commons/NavRouterMap';
+import { NavStackMap } from '../../router_manage/commons/NavStackMap';
+import { RouterModule } from '../../router_manage/models/RouterModule';
 import { authentication } from '@kit.AccountKit';
 import { util } from '@kit.ArkTS';
 
