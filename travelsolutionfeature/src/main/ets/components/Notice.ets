@@ -11,14 +11,14 @@
  * limitations under the License.
  */
 
-import dayjs from 'dayjs';
 
 @Component
 export struct Notice {
   @StorageProp('topRectHeight') topRectHeight: number = 0;
 
   dayjs(): string {
-    let time: string = dayjs().format('YYYY-MM-DD HH:mm:ss');
+    let date = new Date();
+    let time: string = `${date.getFullYear()}-${(date.getMonth() + 1).toString().padStart(2, '0')}-${date.getDate().toString().padStart(2, '0')} ${date.getHours().toString().padStart(2, '0')}:${date.getMinutes().toString().padStart(2, '0')}:${date.getSeconds().toString().padStart(2, '0')}`;
     return time;
   }
 

@@ -20,7 +20,11 @@ import {
   MIDDLE_SWIPER_IMAGE,
   SWIPER_IMAGE
 } from '../viewmodel/HomeData';
-import { BreakpointConstants, LocalList, Logger, RouterParamsLatLng, StyleConstants } from '@ohos/common';
+import { BreakpointConstants } from '../common/constants/BreakpointConstants';
+import { LocalList } from '../common/components/LocalList';
+import { Logger } from '../common/utils/Logger';
+import { RouterParamsLatLng } from '../common/viewmodel/RouterClass';
+import { StyleConstants } from '../common/constants/StyleConstants';
 import { scanBarcode, scanCore } from '@kit.ScanKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { BusinessError, emitter } from '@kit.BasicServicesKit';

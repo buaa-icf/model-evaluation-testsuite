@@ -3,6 +3,18 @@
     {
       "name": "empty_text",
       "value": "No data"
+    },
+    {
+      "name": "account_name",
+      "value": "166****6555"
+    },
+    {
+      "name": "member_type",
+      "value": "V0会员"
+    },
+    {
+      "name": "ship_address",
+      "value": "收货地址"
     }
   ]
 }

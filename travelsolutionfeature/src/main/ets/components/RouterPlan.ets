@@ -12,7 +12,8 @@
  */
 
 import { map, mapCommon, MapComponent, navi, site } from '@kit.MapKit';
-import { RouterParamsLatLng, StyleConstants } from '@ohos/common';
+import { RouterParamsLatLng } from '../common/viewmodel/RouterClass';
+import { StyleConstants } from '../common/constants/StyleConstants';
 import { AsyncCallback } from '@kit.BasicServicesKit';
 
 class RouteObj {

@@ -12,8 +12,8 @@
  */
 
 import { emitter } from '@kit.BasicServicesKit';
-import { PageCode } from 'city_qrcode';
-import { OtherCode } from 'other_city_qrcode';
+import { PageCode } from './PageCode';
+import { OtherCode } from './OtherCode';
 
 interface CityParam {
   cityName: string;

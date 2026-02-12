@@ -21,7 +21,7 @@
 
 import dataPreferences from '@ohos.data.preferences';
 import common from '@ohos.app.ability.common';
-import Logger from '@ohos/common/src/main/ets/utils/Logger';
+import Logger from './Logger';
 
 class PreferencesUtil{
   preMap:Map<string,dataPreferences.Preferences> = new Map()
