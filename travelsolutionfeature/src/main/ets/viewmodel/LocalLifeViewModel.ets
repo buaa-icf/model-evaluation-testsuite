@@ -11,7 +11,7 @@
  * limitations under the License.
  */
 
-import { httpRequestGet, ResponseResult } from '@ohos/common';
+import { httpRequestGet, ResponseResult } from '../common/utils/HttpUtil';
 import { ILocalData, LOCAL_DATA } from './MockData';
 
 

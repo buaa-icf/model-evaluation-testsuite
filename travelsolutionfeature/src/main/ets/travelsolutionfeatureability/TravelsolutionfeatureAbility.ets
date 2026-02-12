@@ -17,8 +17,8 @@ import deviceInfo from '@ohos.deviceInfo';
 import Want from '@ohos.app.ability.Want';
 import AbilityConstant from '@ohos.app.ability.AbilityConstant';
 import window from '@ohos.window';
-import preferencesUtil from '../utils/PreferencesUtil';
-import CommonConstants from '../constants/CommonConstants';
+import { preferencesUtil } from '../utils/PreferencesUtil';
+import { CommonConstants } from '../constants/CommonConstants';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { UIObserver } from '@kit.ArkUI';
 

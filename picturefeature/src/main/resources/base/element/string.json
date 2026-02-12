@@ -19,6 +19,18 @@
     {
       "name": "PictureFeatureAbility_label",
       "value": "picture"
+    },
+    {
+      "name": "page_show",
+      "value": "page from package"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "save",
+      "value": "保存"
     }
   ]
 }

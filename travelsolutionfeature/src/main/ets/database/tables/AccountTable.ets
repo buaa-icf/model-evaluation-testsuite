@@ -13,7 +13,7 @@
 
 import { relationalStore } from '@kit.ArkData';
 import AccountInfo from '../../viewmodel/AccountInfo';
-import { CommonConstants } from 'ohos/common';
+import { CommonConstants } from '../../common/constants/CommonConstants';
 import Rdb from '../Rdb';
 
 export default class AccountTable {

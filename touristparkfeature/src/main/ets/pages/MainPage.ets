@@ -14,12 +14,14 @@
  *
  */
 
-import { BreakpointConstants, BreakpointSystem, StyleConstants } from '@ohos/common';
+import { BreakpointConstants } from '../common/constants/BreakpointConstants';
+import { BreakpointSystem } from '../common/utils/BreakpointSystem';
+import { StyleConstants } from '../common/constants/StyleConstants';
 import { buttonInfo, ButtonInfoModel } from '../viewmodel/MainPageData';
-import { Home } from '@ohos/home';
-import { ParkVisiting } from '@ohos/parkService';
-import { MapPage } from '@ohos/mapService';
-import { Personal } from '@ohos/personalCenter';
+import { Home } from '../home/components/Home';
+import { ParkVisiting } from '../ParkService/components/ParkVisiting';
+import { MapPage } from '../MapService/components/MapPage';
+import { Personal } from '../PersonalCenter/components/Personal';
 
 @Entry
 @Component

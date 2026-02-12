@@ -11,7 +11,8 @@
  * limitations under the License.
  */
 
-import { CommonConstants, Logger } from 'ohos/common';
+import { CommonConstants } from '../common/constants/CommonConstants';
+import { Logger } from '../common/utils/Logger';
 import AccountInfo, { RouterParams } from '../viewmodel/AccountInfo';
 import AccountTable from '../database/tables/AccountTable';
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
@@ -355,7 +356,7 @@ export struct VerifyPage {
               bottom: $r('app.float.login_page_padding_bottom')
             })
 
-            Image($r('app.media.back1'))
+            Image($r('app.media.back'))
               .width(20)
               .height(20)
               .margin({

@@ -3,6 +3,22 @@
     {
       "name": "empty_text",
       "value": "No data"
+    },
+    {
+      "name": "page_show",
+      "value": "page from package"
+    },
+    {
+      "name": "account_name",
+      "value": "166****6555"
+    },
+    {
+      "name": "member_type",
+      "value": "V0 Member"
+    },
+    {
+      "name": "ship_address",
+      "value": "Ship To Address"
     }
   ]
 }

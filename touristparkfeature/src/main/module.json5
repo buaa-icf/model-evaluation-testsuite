@@ -15,7 +15,7 @@
     "abilities": [
       {
         "name": "TouristparkFeatureAbility",
-        "srcEntry": "./ets/educationfeatureability/EducationFeatureAbility.ets",
+        "srcEntry": "./ets/touristparkfeatureability/TouristparkFeatureAbility.ets",
         "description": "$string:TouristparkFeatureAbility_desc",
         "icon": "$media:icon",
         "label": "$string:TouristparkFeatureAbility_label",
