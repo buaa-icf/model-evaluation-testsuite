@@ -15,23 +15,25 @@
 
 import web_webview from '@ohos.web.webview';
 
+@Entry
 @Component
-export struct SecretPage {
+struct SecretPage {
   controller: web_webview.WebviewController = new web_webview.WebviewController();
-  @Consume('pageStack') pageStack: NavPathStack;
-  @StorageLink('topRectHeight') topRectHeight: number = 0;
 
   build() {
     NavDestination() {
       Column() {
         Web({ src: $rawfile('index.html'), controller: this.controller })
+          .fileAccess(false)
+          .geolocationAccess(false)
           .width('100%')
           .height('100%');
       }
       .width('100%')
       .height('100%');
     }
-    .padding({ top: this.topRectHeight })
     .title('用户隐私数据清单');
   }
 }
+
+export { SecretPage };

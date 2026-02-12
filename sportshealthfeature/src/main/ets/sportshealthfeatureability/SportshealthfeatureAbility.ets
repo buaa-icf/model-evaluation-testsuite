@@ -16,9 +16,9 @@
 import { UIAbility } from '@kit.AbilityKit';
 import { window } from '@kit.ArkUI';
 import { BusinessError } from '@kit.BasicServicesKit';
-import preferencesUtil from '../common/utils/PreferencesUtil';
-import { CommonConstants } from '@ohos/common';
+import { CommonConstants } from '../common/components/CommonConstants';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+import preferencesUtil from '../common/utils/PreferencesUtil';
 
 export default class EntryAbility extends UIAbility {
   onCreate() {

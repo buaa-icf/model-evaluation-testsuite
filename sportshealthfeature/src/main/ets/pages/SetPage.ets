@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { CommonConstants as Const } from '@ohos/common';
+import { CommonConstants as Const } from '../common/components/CommonConstants';
 import { SetInfo } from '../view/SetInfo';
 
 @Component

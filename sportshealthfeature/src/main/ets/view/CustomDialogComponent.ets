@@ -13,7 +13,8 @@
  * limitations under the License.
  */
 
-import { CommonConstants, GlobalContext } from '@ohos/common';
+import { CommonConstants } from '../common/components/CommonConstants';
+import { GlobalContext } from '../common/utils/GlobalContext';
 
 @CustomDialog
 export struct CustomDialogComponent {

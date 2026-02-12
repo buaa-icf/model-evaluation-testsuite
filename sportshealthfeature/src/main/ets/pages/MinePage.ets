@@ -14,7 +14,7 @@
  */
 
 import { ListInfo } from '../view/ListInfo';
-import { CommonConstants as Const } from '@ohos/common';
+import { CommonConstants as Const } from '../common/components/CommonConstants';
 import { UserBaseInfo } from '../view/UserBaseInfo';
 
 @Component

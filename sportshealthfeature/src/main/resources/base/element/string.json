@@ -357,6 +357,10 @@
       "value": "Find good things"
     },
     {
+      "name": "health_report",
+      "value": "健康报告"
+    },
+    {
       "name": "heart_monitoring",
       "value": "心率图"
     },

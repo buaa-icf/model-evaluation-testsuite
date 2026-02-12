@@ -1,5 +1,14 @@
 {
   "src": [
-    "pages/Index"
+    "pages/LauncherPage",
+    "pages/PrivacyPage",
+    "pages/CancelAccount",
+    "pages/ChangePassagewordPage",
+    "pages/MainPage",
+    "pages/PhonePage",
+    "pages/RegisterPage",
+    "pages/RetrievePassword",
+    "pages/SecretPage",
+    "pages/SureCancel"
   ]
 }
