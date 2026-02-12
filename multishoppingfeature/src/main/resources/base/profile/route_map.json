@@ -1,8 +1,94 @@
 {
   "routerMap": [
     {
+      "name": "CameraPage",
+      "pageSourceFile": "src/main/ets/camera/components/CameraPage.ets",
+      "buildFunction": "CameraPageBuilder",
+      "data": {
+        "description" : "this is CameraPage"
+      }
+    },
+    {
+      "name": "CommodityDetailPage",
+      "pageSourceFile": "src/main/ets/commoditydetail/components/CommodityDetailPage.ets",
+      "buildFunction": "CommodityDetailPageBuilder",
+      "data": {
+        "description" : "this is CommodityDetailPage"
+      }
+    },
+    {
+      "name": "AddressFormPage",
+      "pageSourceFile": "src/main/ets/common/components/AddressFormPage.ets",
+      "buildFunction": "AddressFormPageBuilder",
+      "data": {
+        "description" : "this is AddressFormPage"
+      }
+    },
+    {
+      "name": "ShippingAddress",
+      "pageSourceFile": "src/main/ets/common/components/ShippingAddress.ets",
+      "buildFunction": "ShippingAddressBuilder",
+      "data": {
+        "description" : "this is ShippingAddress"
+      }
+    },
+    {
+      "name": "ConversationDetail",
+      "pageSourceFile": "src/main/ets/conversation/components/ConversationDetail.ets",
+      "buildFunction": "ConversationDetailBuilder",
+      "data": {
+        "description" : "this is ConversationDetail"
+      }
+    },
+    {
+      "name": "ConversationDetailNone",
+      "pageSourceFile": "src/main/ets/conversation/components/ConversationDetailNone.ets",
+      "buildFunction": "ConversationDetailNoneBuilder",
+      "data": {
+        "description" : "this is ConversationDetailNone"
+      }
+    },
+    {
+      "name": "Payment",
+      "pageSourceFile": "src/main/ets/orderdetail/components/Payment.ets",
+      "buildFunction": "PaymentBuilder",
+      "data": {
+        "description" : "this is Payment"
+      }
+    },    {
+      "name": "PayOrderPage",
+      "pageSourceFile": "src/main/ets/orderdetail/components/PayOrderPage.ets",
+      "buildFunction": "PayOrderPageBuilder",
+      "data": {
+        "description" : "this is PayOrderPage"
+      }
+    },
+    {
+      "name": "ConfirmOrderPage",
+      "pageSourceFile": "src/main/ets/orderdetail/components/ConfirmOrderPage.ets",
+      "buildFunction": "ConfirmOrderPageBuilder",
+      "data": {
+        "description" : "this is ConfirmOrderPage"
+      }    },
+    {
+      "name": "OrderDetailListPage",
+      "pageSourceFile": "src/main/ets/orderdetail/components/OrderDetailListPage.ets",
+      "buildFunction": "OrderDetailListPageBuilder",
+      "data": {
+        "description" : "this is OrderDetailListPage"
+      }
+    },
+    {
+      "name": "Setting",
+      "pageSourceFile": "src/main/ets/personal/components/Setting.ets",
+      "buildFunction": "SettingBuilder",
+      "data": {
+        "description" : "this is Setting"
+      }
+    },
+    {
       "name": "SearchPage",
-      "pageSourceFile": "src/main/ets/components/SearchPage.ets",
+      "pageSourceFile": "src/main/ets/search/components/SearchPage.ets",
       "buildFunction": "SearchPageBuilder",
       "data": {
         "description" : "this is SearchPage"

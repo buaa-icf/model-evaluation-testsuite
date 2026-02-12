@@ -9,6 +9,10 @@
       "value": "80vp"
     },
     {
+      "name": "phone_icon_left",
+      "value": "24pv"
+    },
+    {
       "name": "item_delete_margin_left",
       "value": "-24vp"
     },

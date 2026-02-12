@@ -1,0 +1,245 @@
+/*
+ * Copyright (c) 2025 Huawei Device Co., Ltd.
+ * Licensed under the Apache License,Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ * http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+import { CommodityOrderList } from './CommodityOrderList';
+import { AddressInfo } from './AddressInfo';
+import { OrderDetailConstants } from '../constants/OrderDetailConstants';
+import { LocalDataManager } from '../../common/utils/LocalDataManager';
+import { formatDate } from '../../common/utils/Utils';
+import { Order, OrderOperationStatus, UpdateOrderProps } from '../../common/viewmodel/OrderModel';
+import { StyleConstants } from '../../common/constants/StyleConstants';
+import { GridConstants } from '../../common/constants/GridConstants';
+
+@Component
+export struct PayOrder {
+  @StorageProp('currentBreakpoint') currentBreakpoint: string = 'sm';
+  @Consume('orderList') data: Order[];
+  @Link totalPrice: number;
+  private localDataManager: LocalDataManager = LocalDataManager.instance();
+  @Consume('pageInfo') pageInfos: NavPathStack;
+
+  @Builder
+  OrderStatus() {
+    Row() {
+      Column() {
+        Text(OrderDetailConstants.STATUS_ENUM[this.data[0].status !== undefined?this.data[0].status:0])
+          .fontSize($r('app.float.big_font_size'))
+          .margin({ bottom: $r('app.float.vp_two') })
+          .fontColor(Color.White);
+        Text(OrderDetailConstants.STATUS_DESC_ENUM[this.data[0]?.status !== undefined?this.data[0]?.status:0])
+          .fontSize($r('app.float.smaller_font_size'))
+          .opacity(StyleConstants.SIXTY_OPACITY)
+          .margin({ bottom: $r('app.float.vp_two') })
+          .fontColor(Color.White);
+        Text(this.data[0].createTime !== undefined ?
+          formatDate(new Date(this.data[0].createTime).valueOf(), OrderDetailConstants.DATE_FORMAT) : '')
+          .fontSize($r('app.float.smaller_font_size'))
+          .opacity(StyleConstants.SIXTY_OPACITY)
+          .fontColor(Color.White);
+      }
+      .zIndex(2)
+      .alignItems(HorizontalAlign.Start);
+
+      Blank();
+      Image($r('app.media.ic_pay_bag'))
+        .width($r('app.float.pay_image_width'))
+        .height($r('app.float.pay_image_height'))
+        .margin({ right: $r('app.float.vp_twenty') });
+      Image($r('app.media.ic_arrow_right'))
+        .width($r('app.float.vp_twelve'))
+        .height($r('app.float.vp_twenty_four'));
+    }
+    .margin({ top: $r('app.float.orderstatus_margin_top') })
+
+    .zIndex(2)
+    .padding($r('app.float.vp_twelve'))
+    .width(StyleConstants.FULL_WIDTH);
+  }
+
+  @Builder
+  CostInfo() {
+    Column() {
+      Flex({ justifyContent: FlexAlign.SpaceBetween }) {
+        Text($r('app.string.product_price'))
+          .fontSize($r('app.float.small_font_size'));
+        Text($r('app.string.commodity_piece', this.totalPrice))
+          .textAlign(TextAlign.End)
+          .fontSize($r('app.float.small_font_size'));
+      }
+      .margin({ bottom: $r('app.float.vp_eight') });
+
+      Flex({ justifyContent: FlexAlign.SpaceBetween }) {
+        Text($r('app.string.fee_price'))
+          .fontSize($r('app.float.small_font_size'));
+        Text($r('app.string.money', OrderDetailConstants.FEE_PRICE))
+          .textAlign(TextAlign.End)
+          .fontSize($r('app.float.small_font_size'));
+      }
+      .margin({ bottom: $r('app.float.vp_eight') });
+
+      Flex({ justifyContent: FlexAlign.SpaceBetween }) {
+        Text($r('app.string.order_money'))
+          .fontSize($r('app.float.small_font_size'));
+        Text($r('app.string.commodity_piece', this.totalPrice))
+          .textAlign(TextAlign.End)
+          .fontSize($r('app.float.small_font_size'));
+      };
+    }
+    .backgroundColor(Color.White)
+    .borderRadius($r('app.float.vp_sixteen'))
+    .margin({ bottom: $r('app.float.vp_twelve') })
+    .padding($r('app.float.vp_sixteen'));
+  }
+
+  @Builder
+  BottomBar() {
+    Flex({
+      alignItems: ItemAlign.Center
+    }) {
+      if (this.data[0].status === OrderOperationStatus.UN_PAY) {
+        Button($r('app.string.btn_pay'))
+          .backgroundColor($r('app.color.focus_color'))
+          .height($r('app.float.button_height'))
+          .width(StyleConstants.FULL_WIDTH)
+          .onClick(() => {
+            this.pageInfos.pushPathByName('Payment', this.totalPrice);
+          });
+      } else if (this.data[0].status === OrderOperationStatus.DELIVERED) {
+        Button($r('app.string.confirm_harvest'))
+          .height($r('app.float.button_height'))
+          .width(StyleConstants.FULL_WIDTH)
+          .backgroundColor($r('app.color.focus_color'))
+          .onClick(() => {
+            if (this.data[0].orderId !== undefined) {
+              let updateOrderParameter: UpdateOrderProps = {
+                orderId: this.data[0].orderId,
+                status: OrderOperationStatus.RECEIPT
+              };
+              this.localDataManager.updateOrder(updateOrderParameter);
+              this.getUIContext().getPromptAction().showToast({
+                message: $r('app.string.info_success',
+                  OrderDetailConstants.PAYMENT_ENUM[OrderOperationStatus.DELIVERED])
+              });
+              this.pageInfos.pop();
+            }
+          });
+      } else {
+        Row();
+      }
+    }
+    .height($r('app.float.vp_fifty_six'));
+  }
+
+  build() {
+    Navigation() {
+      Flex({ direction: FlexDirection.Column }) {
+        Row() {
+          Image($r('app.media.ic_back'))
+            .width($r('app.float.vp_twenty'))
+            .height($r('app.float.vp_twenty'))
+            .onClick(() => {
+              this.pageInfos.pop();
+            });
+          Text('我的订单')
+            .fontColor(Color.White)
+            .fontSize($r('app.float.bigger_font_size'))
+            .margin({ left: $r('app.float.title_text_margin_left') });
+        }
+        .margin({
+          left: $r('app.float.header_margin_left'),
+          top: 30
+        })
+        .zIndex(2);
+
+        Stack({ alignContent: Alignment.TopStart }) {
+          Image($r('app.media.ic_order_bg'))
+            .width(StyleConstants.FULL_WIDTH)
+            .height($r('app.float.background_image_height'))
+            .objectFit(ImageFit.Auto)
+            .margin({
+              top: -120
+            });
+          Column() {
+            Scroll() {
+              GridRow({
+                columns: {
+                  sm: GridConstants.COLUMN_FOUR,
+                  md: GridConstants.COLUMN_EIGHT,
+                  lg: GridConstants.COLUMN_TWELVE
+                }
+              }) {
+                GridCol({
+                  span: {
+                    sm: GridConstants.SPAN_FOUR,
+                    md: GridConstants.SPAN_EIGHT,
+                    lg: GridConstants.SPAN_EIGHT
+                  },
+                  offset: { lg: GridConstants.OFFSET_TWO }
+                }) {
+                  Column() {
+                    this.OrderStatus();
+                    AddressInfo()
+                      .margin({
+                        top: $r('app.float.addressinfo_margin_top')
+                      });
+                    CommodityOrderList();
+                    this.CostInfo();
+                  };
+                };
+              };
+            }
+            .scrollBar(BarState.Off);
+          }
+          .padding({ left: $r('app.float.vp_twelve'), right: $r('app.float.vp_twelve') });
+        }
+        .flexGrow(StyleConstants.FLEX_GROW);
+
+        GridRow({
+          columns: {
+            sm: GridConstants.COLUMN_FOUR,
+            md: GridConstants.COLUMN_EIGHT,
+            lg: GridConstants.COLUMN_TWELVE
+          }
+        }) {
+          GridCol({
+            span: {
+              sm: GridConstants.SPAN_TWO,
+              md: GridConstants.SPAN_TWO,
+              lg: GridConstants.SPAN_TWO
+            },
+            offset: {
+              sm: GridConstants.OFFSET_TWO,
+              md: GridConstants.OFFSET_SIX,
+              lg: GridConstants.OFFSET_EIGHT
+            }
+          }) {
+            this.BottomBar();
+          };
+        }
+        .padding({
+          left: $r('app.float.vp_twelve'),
+          right: $r('app.float.vp_twelve')
+        })
+        .border({
+          color: $r('app.color.five_alpha_black'),
+          width: { top: $r('app.float.vp_one') }
+        });
+      }
+      .height(StyleConstants.FULL_HEIGHT)
+      .backgroundColor($r('app.color.page_background'));
+    }
+    .hideTitleBar(true);
+  }
+}

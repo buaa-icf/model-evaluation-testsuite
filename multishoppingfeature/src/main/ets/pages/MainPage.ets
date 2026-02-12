@@ -13,19 +13,19 @@
  * limitations under the License.
  */
 
-import { BreakpointSystem } from '../utils/BreakpointSystem';
-import { LocalDataManager } from '../utils/LocalDataManager';
-import { Product } from '../viewmodel/ProductModel';
-import { OrderOperationStatus } from '../viewmodel/OrderModel';
-import { StyleConstants } from '../constants/StyleConstants';
-import { BreakpointConstants } from '../constants/BreakpointConstants';
-import { Home } from '../components/Home';
-import { ConversationList } from '../components/ConversationList';
-import { ShopCart } from '../components/ShopCart';
-import { Personal } from '../components/Personal';
+import { BreakpointSystem } from '../common/utils/BreakpointSystem';
+import { LocalDataManager } from '../common/utils/LocalDataManager';
+import { Product } from '../common/viewmodel/ProductModel';
+import { OrderOperationStatus } from '../common/viewmodel/OrderModel';
+import { StyleConstants } from '../common/constants/StyleConstants';
+import { BreakpointConstants } from '../common/constants/BreakpointConstants';
+import { Home } from '../home/components/Home';
+import { ConversationList } from '../conversation/components/ConversationList';
+import { ShopCart } from '../shopcart/components/ShopCart';
+import { Personal } from '../personal/components/Personal';
 import { buttonInfo, ButtonInfoModel } from '../viewmodel/MainPageData';
 import { PageConstants } from '../constants/PageConstants';
-import { OrderCount } from '../viewmodel/IconButtonModel';
+import { OrderCount } from '../personal/viewmodel/IconButtonModel';
 
 @Component
 export struct MainPage {

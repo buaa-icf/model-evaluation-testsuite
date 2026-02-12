@@ -13,10 +13,10 @@
  * limitations under the License.
  */
 
-import { StyleConstants } from '../constants/StyleConstants';
-import { Logger } from '../utils/Logger';
-import { BreakpointSystem } from '../utils/BreakpointSystem';
-import { BreakPointType } from '../utils/BreakpointSystem';
+import { StyleConstants } from '../common/constants/StyleConstants';
+import { Logger } from '../common/utils/Logger';
+import { BreakpointSystem } from '../common/utils/BreakpointSystem';
+import { BreakPointType } from '../common/utils/BreakpointSystem';
 import { PageConstants } from '../constants/PageConstants';
 
 @Entry
