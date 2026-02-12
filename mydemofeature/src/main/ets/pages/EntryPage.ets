@@ -1,4 +1,4 @@
-/*
+﻿/*
  *   Copyright (c) 2025 Huawei Device Co., Ltd.
  *   Licensed under the Apache License, Version 2.0 (the "License");
  *   you may not use this file except in compliance with the License.
@@ -16,9 +16,11 @@
 import { window } from '@kit.ArkUI';
 import { FlashScreenPage } from './FlashScreenPage';
 import { TabPage } from './TabPage';
-import { MessagePage, PostingPage } from '@ohos/recommend';
-import { UserInfoPage, SettingPage } from '@ohos/mine';
-import { FriendCircleDetailPage } from '@ohos/common';
+import { MessagePage } from '../recommend/pages/MessagePage';
+import { PostingPage } from '../recommend/pages/PostingPage';
+import { UserInfoPage } from '../mine/pages/UserInfoPage';
+import { SettingPage } from '../mine/pages/SettingPage';
+import { FriendCircleDetailPage } from '../common/Index';
 
 @Entry
 @Component
@@ -75,3 +77,4 @@ struct EntryPage {
     .navDestination(this.PagesMap)
   }
 }
+

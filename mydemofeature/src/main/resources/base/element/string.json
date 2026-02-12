@@ -5,24 +5,16 @@
       "value": "module description"
     },
     {
-      "name": "EntryAbility_desc",
+      "name": "MydemoFeatureAbility_desc",
       "value": "description"
     },
     {
-      "name": "EntryAbility_label",
+      "name": "MydemoFeatureAbility_label",
       "value": "HealthyPregnancy"
     },
     {
       "name": "permission_reason",
       "value": "Other"
-    },
-    {
-      "name": "MydemoFeatureAbility_desc",
-      "value": "MydemoFeatureAbility Description"
-    },
-    {
-      "name": "MydemoFeatureAbility_label",
-      "value": "mydemo"
     }
   ]
 }

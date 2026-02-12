@@ -1,4 +1,4 @@
-/*
+﻿/*
  *   Copyright (c) 2025 Huawei Device Co., Ltd.
  *   Licensed under the Apache License, Version 2.0 (the "License");
  *   you may not use this file except in compliance with the License.
@@ -13,12 +13,12 @@
  *   limitations under the License.
  */
 
-import { CommonConstants, dropPositingPage } from '@ohos/common';
+import { CommonConstants, dropPositingPage } from '../common/Index';
 import { Constants } from '../constants/Constants';
-import { RecommendPage } from '@ohos/recommend';
-import { CloudCircle } from '@ohos/cloudCircle';
-import { MinePage } from '@ohos/mine';
-import { RecordPage } from '@ohos/record';
+import { RecommendPage } from '../recommend/pages/RecommendPage';
+import { CloudCircle } from '../cloudCircle/pages/CloudCircle';
+import { MinePage } from '../mine/pages/MinePage';
+import { RecordPage } from '../record/pages/RecordPage';
 
 @Component
 export struct TabPage {
@@ -113,3 +113,8 @@ export struct TabPage {
     .hideTitleBar(true)
   }
 }
+
+
+
+
+

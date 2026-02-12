@@ -17,9 +17,9 @@
         "name": "MydemoFeatureAbility",
         "srcEntry": "./ets/mydemofeatureability/MydemofeatureAbility.ets",
         "description": "$string:MydemoFeatureAbility_desc",
-        "icon": "$media:icon",
+        "icon": "$media:startIcon",
         "label": "$string:MydemoFeatureAbility_label",
-        "startWindowIcon": "$media:icon",
+        "startWindowIcon": "$media:startIcon",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,
         "skills": [
