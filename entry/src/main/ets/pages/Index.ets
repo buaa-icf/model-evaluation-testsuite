@@ -61,7 +61,7 @@ struct Index {
 
         this.FeatureButton('MYDemo (我的演示)', 'com.example.modletestcase', 'MydemoFeatureAbility')
         this.FeatureButton('NewsSolution (新闻解决方案)', 'com.example.modletestcase', 'NewssolutionfeatureAbility')
-        this.FeatureButton('Picture (图片应用)', 'com.example.modletestcase', 'PicturefeatureAbility')
+        this.FeatureButton('Picture (图片应用)', 'com.example.modletestcase', 'PictureFeatureAbility')
         this.FeatureButton('SportsHealth (运动健康)', 'com.example.modletestcase', 'SportshealthfeatureAbility')
         this.FeatureButton('IntegratOffice (集成办公)', 'com.example.modletestcase', 'IntegratofficefeatureAbility')
         this.FeatureButton('TouristPark (旅游景点)', 'com.example.modletestcase', 'TouristparkfeatureAbility')

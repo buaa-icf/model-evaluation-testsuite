@@ -1,0 +1,44 @@
+{
+  "routerMap":[
+    {
+      "name": "CropPage",
+      "pageSourceFile": "src/main/ets/crop/view/CropPage.ets",
+      "buildFunction": "CropPageBuilder"
+    },
+    {
+      "name": "OrderConfirmPage",
+      "pageSourceFile": "src/main/ets/crop/view/OrderConfirmPage.ets",
+      "buildFunction": "OrderConfirmPageBuilder"
+    },
+    {
+      "name": "HomePage",
+      "pageSourceFile": "src/main/ets/home/pages/HomePage.ets",
+      "buildFunction": "HomePageBuilder"
+    },
+    {
+      "name": "OrderPage",
+      "pageSourceFile": "src/main/ets/Mine/view/OrderPage.ets",
+      "buildFunction": "OrderPageBuilder"
+    },
+    {
+      "name": "MinePage",
+      "pageSourceFile": "src/main/ets/Mine/view/MinePage.ets",
+      "buildFunction": "MinePageBuilder"
+    },
+    {
+      "name": "ShootPage",
+      "pageSourceFile": "src/main/ets/Shoot/view/ShootPage.ets",
+      "buildFunction": "ShootPageBuilder"
+    },
+    {
+      "name": "StitchPage",
+      "pageSourceFile": "src/main/ets/stitch/view/StitchPage.ets",
+      "buildFunction": "StitchPageBuilder"
+    },
+    {
+      "name": "VipPurchase",
+      "pageSourceFile": "src/main/ets/vip/view/VipPurchase.ets",
+      "buildFunction": "VipPurchaseBuilder"
+    }
+  ]
+}
