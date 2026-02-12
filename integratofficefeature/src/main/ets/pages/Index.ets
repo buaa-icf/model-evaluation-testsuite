@@ -13,13 +13,25 @@
  * limitations under the License.
  */
 
-import { InformationPage, SelectRegionPage } from '@temp/mine';
-import { Email, EmailDetail, EmailPage, InboxPage } from '@temp/post';
-import { BusinessPage, CalendarPage, SignInPage, ToDoPage, WebPage } from '@temp/business';
-import { ConversationDetail, ConversationPage, CreateChatPage, MeetingPublish, PersonalSet } from '@temp/message';
 import { scanBarcode, scanCore } from '@kit.ScanKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { BusinessError } from '@kit.BasicServicesKit';
+import { SelectRegionPage } from '../mine/mainPage/SelectRegionPage';
+import { InboxPage } from '../mail/mainPage/InboxPage';
+import { InformationPage } from '../mine/mainPage/InformationPage';
+import { CalendarPage } from '../business/mainPage/CalendarPage';
+import { SignInPage } from '../business/mainPage/SignInPage';
+import { EmailDetail } from '../mail/mainPage/EmailDetail';
+import { EmailPage } from '../mail/mainPage/EmailPage';
+import { ConversationDetail } from '../message/mainPage/ConversationDetail';
+import { PersonalSet } from '../message/mainPage/PersonalSet';
+import { MeetingPublish } from '../message/mainPage/MettingPublish';
+import { CreateChatPage } from '../message/mainPage/CreateChatPage';
+import { ToDoPage } from '../business/mainPage/ToDoPage';
+import { WebPage } from '../business/mainPage/WebPage';
+import { ConversationPage } from '../message/mainPage/ConversationPage';
+import { Email } from '../mail/mainPage/Email';
+import { BusinessPage } from '../business/mainPage/BusinessPage';
 
 @Entry
 @Component

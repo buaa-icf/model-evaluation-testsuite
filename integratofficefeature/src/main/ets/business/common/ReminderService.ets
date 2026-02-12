@@ -15,8 +15,8 @@
 
 import reminderAgent from '@ohos.reminderAgentManager';
 import notification from '@ohos.notificationManager';
-import Logger from 'dfx/src/main/ets/components/Logger';
 import { common } from '@kit.AbilityKit';
+import Logger from '../../common/dfx/components/Logger';
 
 class ReminderItem {
   id: number = 0;
