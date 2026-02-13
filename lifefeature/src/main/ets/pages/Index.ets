@@ -19,9 +19,9 @@ import { HomePage } from '../home/pages/HomePage'
 import { BuilderNameConstants, RouterNameConstants } from '../RouterModule/constants/RouterConstants';
 import { buildRouterModel } from '../RouterModule/model/RouterModel';
 import { RouterModule } from '../RouterModule/utils/RouterModule';
-import { OfficePage } from './Office';
-import { MessagePage } from './MessagePage';
-import { MyPage } from './MyPage'
+import { OfficePage } from '../office/page/Office';
+import { MessagePage } from '../message/pages/MessagePage';
+import { MyPage } from '../mine/page/MyPage'
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
 

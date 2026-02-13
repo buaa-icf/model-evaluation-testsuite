@@ -5,11 +5,11 @@
       "value": "模块描述"
     },
     {
-      "name": "EntryAbility_desc",
+      "name": "LifeFeatureAbility_desc",
       "value": "description"
     },
     {
-      "name": "EntryAbility_label",
+      "name": "LifeFeatureAbility_label",
       "value": "便捷生活"
     },
     {
@@ -163,6 +163,418 @@
     {
       "name": "login_password",
       "value": "请输入登录密码"
+    },
+    {
+      "name": "rankings",
+      "value": "Rankings"
+    },
+    {
+      "name": "new_product_debut",
+      "value": "New product debut"
+    },
+    {
+      "name": "big_name_flash",
+      "value": "Big name flash"
+    },
+    {
+      "name": "find_good",
+      "value": "Find good things"
+    },
+    {
+      "name": "mainPage_top",
+      "value": "自助服务"
+    },
+    {
+      "name": "mainPage_new",
+      "value": "出行服务"
+    },
+    {
+      "name": "mainPage_brand",
+      "value": "医疗服务"
+    },
+    {
+      "name": "mainPage_found",
+      "value": "教育专区"
+    },
+    {
+      "name": "setting_account_name",
+      "value": "Mr. Lee"
+    },
+    {
+      "name": "setting_account_email",
+      "value": "2000000@shenhua.cc"
+    },
+    {
+      "name": "setting_list_news",
+      "value": "Push Notifications"
+    },
+    {
+      "name": "setting_list_data",
+      "value": "Data Management"
+    },
+    {
+      "name": "setting_list_menu",
+      "value": "Menu Settings"
+    },
+    {
+      "name": "setting_list_about",
+      "value": "Clear Cache"
+    },
+    {
+      "name": "setting_list_storage",
+      "value": "清除缓存"
+    },
+    {
+      "name": "setting_list_privacy",
+      "value": "Privacy Agreement"
+    },
+    {
+      "name": "setting_button",
+      "value": "Logout"
+    },
+    {
+      "name": "home_list",
+      "value": "List"
+    },
+    {
+      "name": "setting_toggle",
+      "value": "switch"
+    },
+    {
+      "name": "scan",
+      "value": "扫一扫"
+    },
+    {
+      "name": "code",
+      "value": "身份码"
+    },
+    {
+      "name": "credentials",
+      "value": "证件"
+    },
+    {
+      "name": "customer_serive",
+      "value": "客服"
+    },
+    {
+      "name": "Social_security",
+      "value": "社保"
+    },
+    {
+      "name": "cheque_sheet",
+      "value": "账单"
+    },
+    {
+      "name": "ticket",
+      "value": "淘票票"
+    },
+    {
+      "name": "Exit_Entry",
+      "value": "出入境"
+    },
+    {
+      "name": "Shopping",
+      "value": "购物"
+    },
+    {
+      "name": "More",
+      "value": "更多"
+    },
+    {
+      "name": "residence_permit",
+      "value": "居住证"
+    },
+    {
+      "name": "house",
+      "value": "租房"
+    },
+    {
+      "name": "all",
+      "value": "全部"
+    },
+    {
+      "name": "sublease",
+      "value": "分租"
+    },
+    {
+      "name": "whole",
+      "value": "整租"
+    },
+    {
+      "name": "one",
+      "value": "一居室"
+    },
+    {
+      "name": "two",
+      "value": "二居室"
+    },
+    {
+      "name": "three",
+      "value": "三居室"
+    },
+    {
+      "name": "hardcover",
+      "value": "精装"
+    },
+    {
+      "name": "lite",
+      "value": "简装"
+    },
+    {
+      "name": "card_id",
+      "value": "证件号码:"
+    },
+    {
+      "name": "person_name",
+      "value": "姓名:"
+    },
+    {
+      "name": "card_type",
+      "value": "证件类型:"
+    },
+    {
+      "name": "id_card",
+      "value": "身份证"
+    },
+    {
+      "name": "bank_card",
+      "value": "银行卡"
+    },
+    {
+      "name": "passport",
+      "value": "护照"
+    },
+    {
+      "name": "driving_license",
+      "value": "驾驶证"
+    },
+    {
+      "name": "vehicle_registration_certificate",
+      "value": "行驶证"
+    },
+    {
+      "name": "unknown",
+      "value": "未识别到证件类型"
+    },
+    {
+      "name": "scan_upload",
+      "value": "扫描上传"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "请输入证件号码"
+    },
+    {
+      "name": "enter_person_name",
+      "value": "请输入姓名"
+    },
+    {
+      "name": "bill_details",
+      "value": "账单详情"
+    },
+    {
+      "name": "identity_code",
+      "value": "身份码"
+    },
+    {
+      "name": "scan_document",
+      "value": "扫描证件"
+    },
+    {
+      "name": "work",
+      "value": "灵活办公"
+    },
+    {
+      "name": "themes",
+      "value": "精选主题"
+    },
+    {
+      "name": "city",
+      "value": "城市"
+    },
+    {
+      "name": "search",
+      "value": "搜索..."
+    },
+    {
+      "name": "toast",
+      "value": "功能还在开发中"
+    },
+    {
+      "name": "rent_house",
+      "value": "房屋出租"
+    },
+    {
+      "name": "residence_permit_management",
+      "value": "居住证办理管理"
+    },
+    {
+      "name": "service_processing",
+      "value": "办理服务"
+    },
+    {
+      "name": "residential_registration",
+      "value": "居住登记"
+    },
+    {
+      "name": "other_processing",
+      "value": "其他办理"
+    },
+    {
+      "name": "residence_permit_application",
+      "value": "居住证办理"
+    },
+    {
+      "name": "social_security_details",
+      "value": "社保详情"
+    },
+    {
+      "name": "account_status",
+      "value": "账户状态"
+    },
+    {
+      "name": "normal",
+      "value": "正常"
+    },
+    {
+      "name": "discontinue_use",
+      "value": "停用"
+    },
+    {
+      "name": "personal_account",
+      "value": "个人账户"
+    },
+    {
+      "name": "user",
+      "value": "王娜"
+    },
+    {
+      "name": "company",
+      "value": "华为技术研究所"
+    },
+    {
+      "name": "party_committee_leadership_mailbox",
+      "value": "市委领导信箱"
+    },
+    {
+      "name": "municipal_government_leaders_mailbox",
+      "value": "市政府领导信箱"
+    },
+    {
+      "name": "display_zone",
+      "value": "12345专区"
+    },
+    {
+      "name": "self_service",
+      "value": "自助服务"
+    },
+    {
+      "name": "travel_services",
+      "value": "出行服务"
+    },
+    {
+      "name": "online_interview",
+      "value": "在线访谈"
+    },
+    {
+      "name": "introduction",
+      "value": "直播｜发布商业高频场景和分销新品，对合作伙伴表彰颁奖"
+    },
+    {
+      "name": "security",
+      "value": "安全中心"
+    },
+    {
+      "name": "Hos",
+      "value": "就医"
+    },
+    {
+      "name": "Car",
+      "value": "车管"
+    },
+    {
+      "name": "Card_case",
+      "value": "卡包"
+    },
+    {
+      "name": "credit",
+      "value": "信用报告"
+    },
+    {
+      "name": "ID_card",
+      "value": "身份证"
+    },
+    {
+      "name": "driver",
+      "value": "驾驶证"
+    },
+    {
+      "name": "marriage",
+      "value": "结婚证"
+    },
+    {
+      "name": "log_in_account",
+      "value": "登录华为账号"
+    },
+    {
+      "name": "login_SMS",
+      "value": "短信验证码登录"
+    },
+    {
+      "name": "toast_account",
+      "value": "账号不为空"
+    },
+    {
+      "name": "toast_password",
+      "value": "密码不为空"
+    },
+    {
+      "name": "common_services",
+      "value": "常用服务"
+    },
+    {
+      "name": "my_data",
+      "value": "我的数据"
+    },
+    {
+      "name": "my_id_card",
+      "value": "我的证件"
+    },
+    {
+      "name": "my_name",
+      "value": "这里是名字"
+    },
+    {
+      "name": "certification_status",
+      "value": "认证状态"
+    },
+    {
+      "name": "my_account",
+      "value": "我的账号"
+    },
+    {
+      "name": "security_center",
+      "value": "安全中心"
+    },
+    {
+      "name": "guide",
+      "value": "指南"
+    },
+    {
+      "name": "appoint",
+      "value": "预约"
+    },
+    {
+      "name": "progress",
+      "value": "进度"
+    },
+    {
+      "name": "walk",
+      "value": "出行"
+    },
+    {
+      "name": "elderly_care",
+      "value": "养老"
     }
   ]
 }

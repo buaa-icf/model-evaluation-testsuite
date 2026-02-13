@@ -13,9 +13,9 @@
  * limitations under the License.
  */
 
-import CommonConstants from '../constants/CommonConstants'
-import ItemData from '../mine/ItemData'
-import MainViewModel from '../mine/MainViewModel'
+import CommonConstants from '../../common/constants/CommonConstants'
+import ItemData from '../modle/ItemData'
+import MainViewModel from '../modle/MainViewModel'
 import { TopPage } from './TopPage'
 
 

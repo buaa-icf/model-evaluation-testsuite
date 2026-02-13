@@ -5,11 +5,11 @@
       "value": "module description"
     },
     {
-      "name": "EntryAbility_desc",
+      "name": "LifeFeatureAbility_desc",
       "value": "description"
     },
     {
-      "name": "EntryAbility_label",
+      "name": "LifeFeatureAbility_label",
       "value": "label"
     },
     {
@@ -257,264 +257,8 @@
       "value": "请输入登录密码"
     },
     {
-      "name": "LifeFeatureAbility_desc",
-      "value": "LifeFeatureAbility Description"
-    },
-    {
-      "name": "LifeFeatureAbility_label",
-      "value": "life"
-    },
-    {
       "name": "page_show",
       "value": "page from package"
-    },
-    {
-      "name": "party_committee_leadership_mailbox",
-      "value": "Party Committee Leadership Mailbox"
-    },
-    {
-      "name": "municipal_government_leaders_mailbox",
-      "value": "Municipal Government Leaders' Mailbox"
-    },
-    {
-      "name": "toast",
-      "value": "The feature is still under development"
-    },
-    {
-      "name": "display_zone",
-      "value": "12345 display zone"
-    },
-    {
-      "name": "self_service",
-      "value": "Self-service"
-    },
-    {
-      "name": "travel_services",
-      "value": "Travel Services"
-    },
-    {
-      "name": "online_interview",
-      "value": "Online Interview"
-    },
-    {
-      "name": "more",
-      "value": "more"
-    },
-    {
-      "name": "introduction",
-      "value": "Live broadcast | Release high-frequency commercial scenarios and new distribution products, and award partners"
-    },
-    {
-      "name": "security",
-      "value": "Security"
-    },
-    {
-      "name": "house",
-      "value": "House"
-    },
-    {
-      "name": "Hos",
-      "value": "Hospital"
-    },
-    {
-      "name": "Car",
-      "value": "car"
-    },
-    {
-      "name": "Social_security",
-      "value": "Social security"
-    },
-    {
-      "name": "Card_case",
-      "value": "Card case"
-    },
-    {
-      "name": "credit",
-      "value": "Credit"
-    },
-    {
-      "name": "ID_card",
-      "value": "national ID card"
-    },
-    {
-      "name": "driver",
-      "value": "Driver"
-    },
-    {
-      "name": "marriage",
-      "value": "Marriage"
-    },
-    {
-      "name": "log_in_account",
-      "value": "Log in to your Huawei account"
-    },
-    {
-      "name": "login_SMS",
-      "value": "SMS verification code login"
-    },
-    {
-      "name": "toast_account",
-      "value": "The account is not empty"
-    },
-    {
-      "name": "toast_password",
-      "value": "The password is not empty."
-    },
-    {
-      "name": "common_services",
-      "value": "Common Services"
-    },
-    {
-      "name": "my_data",
-      "value": "My data"
-    },
-    {
-      "name": "my_id_card",
-      "value": "My ID card"
-    },
-    {
-      "name": "my_name",
-      "value": "This is the name"
-    },
-    {
-      "name": "certification_status",
-      "value": "Certification Status"
-    },
-    {
-      "name": "my_account",
-      "value": "My account"
-    },
-    {
-      "name": "security_center",
-      "value": "Security Center"
-    },
-    {
-      "name": "guide",
-      "value": "Guide"
-    },
-    {
-      "name": "appoint",
-      "value": "Appoint"
-    },
-    {
-      "name": "credentials",
-      "value": "Cred"
-    },
-    {
-      "name": "progress",
-      "value": "Progress"
-    },
-    {
-      "name": "walk",
-      "value": "Walk"
-    },
-    {
-      "name": "elderly_care",
-      "value": "Elderly"
-    },
-    {
-      "name": "job",
-      "value": "Job"
-    },
-    {
-      "name": "apartment_rental",
-      "value": "Apartment"
-    },
-    {
-      "name": "licence_tag",
-      "value": "Licence"
-    },
-    {
-      "name": "service",
-      "value": "Serives"
-    },
-    {
-      "name": "work",
-      "value": "Flexible Work Arrangement"
-    },
-    {
-      "name": "themes",
-      "value": "Selected Themes"
-    },
-    {
-      "name": "city",
-      "value": "city"
-    },
-    {
-      "name": "search",
-      "value": "search"
-    },
-    {
-      "name": "start_window_background",
-      "value": "#FFFFFF"
-    },
-    {
-      "name": "custom_tab_selected_text_color",
-      "value": "#E6304F"
-    },
-    {
-      "name": "white",
-      "value": "#FFFFFF"
-    },
-    {
-      "name": "background",
-      "value": "#F1F3F5"
-    },
-    {
-      "name": "title_text_color",
-      "value": "#182431"
-    },
-    {
-      "name": "login_more_text_color",
-      "value": "#99182431"
-    },
-    {
-      "name": "placeholder_color",
-      "value": "#99182431"
-    },
-    {
-      "name": "line_color",
-      "value": "#33182431"
-    },
-    {
-      "name": "login_button_color",
-      "value": "#007DFF"
-    },
-    {
-      "name": "login_blue_text_color",
-      "value": "#007DFF"
-    },
-    {
-      "name": "other_login_text_color",
-      "value": "#838D97"
-    },
-    {
-      "name": "loading_color",
-      "value": "#182431"
-    },
-    {
-      "name": "mainPage_selected",
-      "value": "#1698CE"
-    },
-    {
-      "name": "mainPage_normal",
-      "value": "#6B6B6B"
-    },
-    {
-      "name": "mainPage_backgroundColor",
-      "value": "#F1F3F5"
-    },
-    {
-      "name": "home_grid_fontColor",
-      "value": "#99182431"
-    },
-    {
-      "name": "setting_button_backgroundColor",
-      "value": "#E5E8EA"
-    },
-    {
-      "name": "setting_button_fontColor",
-      "value": "#FA2A2D"
     },
     {
       "name": "scan",
@@ -525,8 +269,16 @@
       "value": "Identity Code"
     },
     {
+      "name": "credentials",
+      "value": "Document"
+    },
+    {
       "name": "customer_serive",
       "value": "Customer Service"
+    },
+    {
+      "name": "Social_security",
+      "value": "Social"
     },
     {
       "name": "cheque_sheet",
@@ -551,6 +303,10 @@
     {
       "name": "residence_permit",
       "value": "residence permit"
+    },
+    {
+      "name": "house",
+      "value": "House"
     },
     {
       "name": "all",
@@ -645,6 +401,26 @@
       "value": "Scan the document"
     },
     {
+      "name": "work",
+      "value": "Flexible Work Arrangement"
+    },
+    {
+      "name": "themes",
+      "value": "Selected Themes"
+    },
+    {
+      "name": "city",
+      "value": "city"
+    },
+    {
+      "name": "search",
+      "value": "search"
+    },
+    {
+      "name": "toast",
+      "value": "The feature is still under development"
+    },
+    {
       "name": "rent_house",
       "value": "House for Rent"
     },
@@ -695,6 +471,150 @@
     {
       "name": "company",
       "value": "Huawei Technology Research Institute"
+    },
+    {
+      "name": "party_committee_leadership_mailbox",
+      "value": "Party Committee Leadership Mailbox"
+    },
+    {
+      "name": "municipal_government_leaders_mailbox",
+      "value": "Municipal Government Leaders' Mailbox"
+    },
+    {
+      "name": "display_zone",
+      "value": "12345 display zone"
+    },
+    {
+      "name": "self_service",
+      "value": "Self-service"
+    },
+    {
+      "name": "travel_services",
+      "value": "Travel Services"
+    },
+    {
+      "name": "online_interview",
+      "value": "Online Interview"
+    },
+    {
+      "name": "more",
+      "value": "more"
+    },
+    {
+      "name": "introduction",
+      "value": "Live broadcast | Release high-frequency commercial scenarios and new distribution products, and award partners"
+    },
+    {
+      "name": "security",
+      "value": "Security"
+    },
+    {
+      "name": "Hos",
+      "value": "Hospital"
+    },
+    {
+      "name": "Car",
+      "value": "car"
+    },
+    {
+      "name": "Card_case",
+      "value": "Card case"
+    },
+    {
+      "name": "credit",
+      "value": "Credit"
+    },
+    {
+      "name": "ID_card",
+      "value": "national ID card"
+    },
+    {
+      "name": "driver",
+      "value": "Driver"
+    },
+    {
+      "name": "marriage",
+      "value": "Marriage"
+    },
+    {
+      "name": "log_in_account",
+      "value": "Log in to your Huawei account"
+    },
+    {
+      "name": "login_SMS",
+      "value": "SMS verification code login"
+    },
+    {
+      "name": "toast_account",
+      "value": "The account is not empty"
+    },
+    {
+      "name": "toast_password",
+      "value": "The password is not empty."
+    },
+    {
+      "name": "common_services",
+      "value": "Common Services"
+    },
+    {
+      "name": "my_data",
+      "value": "My data"
+    },
+    {
+      "name": "my_id_card",
+      "value": "My ID card"
+    },
+    {
+      "name": "my_name",
+      "value": "This is the name"
+    },
+    {
+      "name": "certification_status",
+      "value": "Certification Status"
+    },
+    {
+      "name": "my_account",
+      "value": "My account"
+    },
+    {
+      "name": "security_center",
+      "value": "Security Center"
+    },
+    {
+      "name": "guide",
+      "value": "Guide"
+    },
+    {
+      "name": "appoint",
+      "value": "Appoint"
+    },
+    {
+      "name": "progress",
+      "value": "Progress"
+    },
+    {
+      "name": "walk",
+      "value": "Walk"
+    },
+    {
+      "name": "elderly_care",
+      "value": "Elderly"
+    },
+    {
+      "name": "job",
+      "value": "Job"
+    },
+    {
+      "name": "apartment_rental",
+      "value": "Apartment"
+    },
+    {
+      "name": "licence_tag",
+      "value": "Licence"
+    },
+    {
+      "name": "service",
+      "value": "Serives"
     }
   ]
 }

@@ -13,11 +13,11 @@
  * limitations under the License.
  */
 
-import CommonConstants from 'common/constants/CommonConstants'
+import CommonConstants from '../../common/constants/CommonConstants'
 import SocialSecurityData, { Category } from '../viewmodle/SocialSecurityData'
 import SocialSecurityModel from '../viewmodle/SocialSecurityModel'
-import { BuilderNameConstants } from '../../RouterModule/constants/RouterConstants';
-import { RouterModule } from '../../RouterModule/utils/RouterModule';
+import { BuilderNameConstants } from '../../RouterModule/constants/RouterConstants'
+import { RouterModule } from '../../RouterModule/utils/RouterModule'
 
 @Builder
 export function SocialSecurityBuilder() {

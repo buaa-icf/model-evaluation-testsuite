@@ -5,11 +5,11 @@
       "value": "module description"
     },
     {
-      "name": "EntryAbility_desc",
+      "name": "LifeFeatureAbility_desc",
       "value": "description"
     },
     {
-      "name": "EntryAbility_label",
+      "name": "LifeFeatureAbility_label",
       "value": "label"
     },
     {
@@ -255,6 +255,362 @@
     {
       "name": "login_password",
       "value": "Enter password"
+    },
+    {
+      "name": "page_show",
+      "value": "page from package"
+    },
+    {
+      "name": "scan",
+      "value": "Scan to proceed"
+    },
+    {
+      "name": "code",
+      "value": "Identity Code"
+    },
+    {
+      "name": "credentials",
+      "value": "Document"
+    },
+    {
+      "name": "customer_serive",
+      "value": "Customer Service"
+    },
+    {
+      "name": "Social_security",
+      "value": "Social"
+    },
+    {
+      "name": "cheque_sheet",
+      "value": "cheque sheet"
+    },
+    {
+      "name": "ticket",
+      "value": "ticket"
+    },
+    {
+      "name": "Exit_Entry",
+      "value": "exit and entry"
+    },
+    {
+      "name": "Shopping",
+      "value": "shopping"
+    },
+    {
+      "name": "More",
+      "value": "more"
+    },
+    {
+      "name": "residence_permit",
+      "value": "residence permit"
+    },
+    {
+      "name": "house",
+      "value": "House"
+    },
+    {
+      "name": "all",
+      "value": "All"
+    },
+    {
+      "name": "sublease",
+      "value": "Sublease"
+    },
+    {
+      "name": "whole",
+      "value": "Whole Rent"
+    },
+    {
+      "name": "one",
+      "value": "One-bedroom apartment"
+    },
+    {
+      "name": "two",
+      "value": "One-bedroom apartment"
+    },
+    {
+      "name": "three",
+      "value": "One-bedroom apartment"
+    },
+    {
+      "name": "hardcover",
+      "value": "Hardcover"
+    },
+    {
+      "name": "lite",
+      "value": "Simple packaging"
+    },
+    {
+      "name": "card_id",
+      "value": "ID number"
+    },
+    {
+      "name": "person_name",
+      "value": "Name"
+    },
+    {
+      "name": "card_type",
+      "value": "Document Type"
+    },
+    {
+      "name": "id_card",
+      "value": "ID card"
+    },
+    {
+      "name": "bank_card",
+      "value": "Bank card"
+    },
+    {
+      "name": "passport",
+      "value": "Passport"
+    },
+    {
+      "name": "driving_license",
+      "value": "Driver's License"
+    },
+    {
+      "name": "vehicle_registration_certificate",
+      "value": "Vehicle Registration Certificate"
+    },
+    {
+      "name": "unknown",
+      "value": "Please enter the type of identification document."
+    },
+    {
+      "name": "scan_upload",
+      "value": "Scan and upload"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Please enter your ID number."
+    },
+    {
+      "name": "enter_person_name",
+      "value": "Please enter your name."
+    },
+    {
+      "name": "bill_details",
+      "value": "Bill Details"
+    },
+    {
+      "name": "identity_code",
+      "value": "Identity Code"
+    },
+    {
+      "name": "scan_document",
+      "value": "Scan the document"
+    },
+    {
+      "name": "work",
+      "value": "Flexible Work Arrangement"
+    },
+    {
+      "name": "themes",
+      "value": "Selected Themes"
+    },
+    {
+      "name": "city",
+      "value": "city"
+    },
+    {
+      "name": "search",
+      "value": "search"
+    },
+    {
+      "name": "toast",
+      "value": "The feature is still under development"
+    },
+    {
+      "name": "rent_house",
+      "value": "House for Rent"
+    },
+    {
+      "name": "residence_permit_management",
+      "value": "Residence Permit Processing and Management"
+    },
+    {
+      "name": "service_processing",
+      "value": "Service Processing"
+    },
+    {
+      "name": "residential_registration",
+      "value": "Residential Registration"
+    },
+    {
+      "name": "other_processing",
+      "value": "Other Processing"
+    },
+    {
+      "name": "residence_permit_application",
+      "value": "Residence Permit Application"
+    },
+    {
+      "name": "social_security_details",
+      "value": "Social Security Details"
+    },
+    {
+      "name": "account_status",
+      "value": "Account Status"
+    },
+    {
+      "name": "normal",
+      "value": "Normal"
+    },
+    {
+      "name": "discontinue_use",
+      "value": "Discontinue use"
+    },
+    {
+      "name": "personal_account",
+      "value": "Personal Account"
+    },
+    {
+      "name": "user",
+      "value": "Wang na"
+    },
+    {
+      "name": "company",
+      "value": "Huawei Technology Research Institute"
+    },
+    {
+      "name": "party_committee_leadership_mailbox",
+      "value": "Party Committee Leadership Mailbox"
+    },
+    {
+      "name": "municipal_government_leaders_mailbox",
+      "value": "Municipal Government Leaders' Mailbox"
+    },
+    {
+      "name": "display_zone",
+      "value": "12345 display zone"
+    },
+    {
+      "name": "self_service",
+      "value": "Self-service"
+    },
+    {
+      "name": "travel_services",
+      "value": "Travel Services"
+    },
+    {
+      "name": "online_interview",
+      "value": "Online Interview"
+    },
+    {
+      "name": "introduction",
+      "value": "Live broadcast | Release high-frequency commercial scenarios and new distribution products, and award partners"
+    },
+    {
+      "name": "security",
+      "value": "Security"
+    },
+    {
+      "name": "Hos",
+      "value": "Hospital"
+    },
+    {
+      "name": "Car",
+      "value": "car"
+    },
+    {
+      "name": "Card_case",
+      "value": "Card case"
+    },
+    {
+      "name": "credit",
+      "value": "Credit"
+    },
+    {
+      "name": "ID_card",
+      "value": "national ID card"
+    },
+    {
+      "name": "driver",
+      "value": "Driver"
+    },
+    {
+      "name": "marriage",
+      "value": "Marriage"
+    },
+    {
+      "name": "log_in_account",
+      "value": "Log in to your Huawei account"
+    },
+    {
+      "name": "login_SMS",
+      "value": "SMS verification code login"
+    },
+    {
+      "name": "toast_account",
+      "value": "The account is not empty"
+    },
+    {
+      "name": "toast_password",
+      "value": "The password is not empty."
+    },
+    {
+      "name": "common_services",
+      "value": "Common Services"
+    },
+    {
+      "name": "my_data",
+      "value": "My data"
+    },
+    {
+      "name": "my_id_card",
+      "value": "My ID card"
+    },
+    {
+      "name": "my_name",
+      "value": "This is the name"
+    },
+    {
+      "name": "certification_status",
+      "value": "Certification Status"
+    },
+    {
+      "name": "my_account",
+      "value": "My account"
+    },
+    {
+      "name": "security_center",
+      "value": "Security Center"
+    },
+    {
+      "name": "guide",
+      "value": "Guide"
+    },
+    {
+      "name": "appoint",
+      "value": "Appoint"
+    },
+    {
+      "name": "progress",
+      "value": "Progress"
+    },
+    {
+      "name": "walk",
+      "value": "Walk"
+    },
+    {
+      "name": "elderly_care",
+      "value": "Elderly"
+    },
+    {
+      "name": "job",
+      "value": "Job"
+    },
+    {
+      "name": "apartment_rental",
+      "value": "Apartment"
+    },
+    {
+      "name": "licence_tag",
+      "value": "Licence"
+    },
+    {
+      "name": "service",
+      "value": "Serives"
     }
   ]
 }

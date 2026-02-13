@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import CommonConstants from '../../constants/CommonConstants'
+import CommonConstants from '../../common/constants/CommonConstants'
 import mainViewModel from '../viewmodle/MainViewModel'
 import ItemData from '../viewmodle/ItemData'
 import { scanBarcode, scanCore } from '@kit.ScanKit';
@@ -21,9 +21,9 @@ import { image } from '@kit.ImageKit';
 // 导入默认界面需要的日志模块和错误码模块
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { BusinessError } from '@kit.BasicServicesKit';
-import { BuilderNameConstants, RouterNameConstants } from '../../RouterModule/constants/RouterConstants';
-import { buildRouterModel } from '../../RouterModule/model/RouterModel';
-import { RouterModule } from '../../RouterModule/utils/RouterModule';
+import { BuilderNameConstants, RouterNameConstants } from '../../RouterModule/constants/RouterConstants'
+import { buildRouterModel } from '../../RouterModule/model/RouterModel'
+import { RouterModule } from '../../RouterModule/utils/RouterModule'
 import { UtilTools } from '../Util/UtilTools'
 import { GlobalContext } from '../Util/GlobalContext'
 

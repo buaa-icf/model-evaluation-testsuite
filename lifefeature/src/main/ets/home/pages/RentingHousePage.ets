@@ -13,12 +13,12 @@
  * limitations under the License.
  */
 
-import CommonConstants from 'common/constants/CommonConstants'
+import CommonConstants from '../../common/constants/CommonConstants'
 import RentingHouseModel from '../viewmodle/RentingHouseModel'
 import RentingHouseData from '../viewmodle/RentingHouseData'
 import { ArrayList } from '@kit.ArkTS'
-import { BuilderNameConstants } from '../../RouterModule/constants/RouterConstants';
-import { RouterModule } from '../../RouterModule/utils/RouterModule';
+import { BuilderNameConstants } from '../../RouterModule/constants/RouterConstants'
+import { RouterModule } from '../../RouterModule/utils/RouterModule'
 import { ButtonOne, ButtonTwo, ButtonThree } from '../viewmodle/ButtonData'
 
 @Builder

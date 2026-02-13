@@ -15,9 +15,9 @@
 
 import BillsModel from '../viewmodle/BillsModel'
 import BillsData from '../viewmodle/BillsData'
-import CommonConstants from '../../constants/CommonConstants'
-import { BuilderNameConstants } from '../../RouterModule/constants/RouterConstants';
-import { RouterModule } from '../../RouterModule/utils/RouterModule';
+import CommonConstants from '../../common/constants/CommonConstants'
+import { BuilderNameConstants } from '../../RouterModule/constants/RouterConstants'
+import { RouterModule } from '../../RouterModule/utils/RouterModule'
 
 @Builder
 export function ChequeSheetBuilder() {

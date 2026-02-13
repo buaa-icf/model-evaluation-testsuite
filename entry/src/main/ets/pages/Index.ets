@@ -1,5 +1,6 @@
 import { common } from '@kit.AbilityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
+import { Zones } from '../view/ZonesComponent';
 
 @Entry
 @Component
@@ -42,31 +43,8 @@ struct Index {
   build() {
     Scroll() {
       Column({ space: 16 }) {
-        Text(this.message)
-          .fontSize(24)
-          .fontWeight(FontWeight.Bold)
-          .margin({ top: 30, bottom: 20 })
-
-        Text('请选择要打开的模块:')
-          .fontSize(16)
-          .fontColor('#666666')
-          .margin({ bottom: 10 })
-
-        this.FeatureButton('Education (教育框架)', 'com.example.modletestcase', 'EducationFeatureAbility')
-        this.FeatureButton('HarmonyMusic (音乐应用)', 'com.example.modletestcase', 'HarmonymusicfeatureAbility')
-        this.FeatureButton('Food (美食应用)', 'com.example.modletestcase', 'FoodfeatureAbility')
-        this.FeatureButton('InsuranceDemo (保险演示)', 'com.example.modletestcase', 'InsurancedemofeatureAbility')
-        this.FeatureButton('MultiShopping (多平台购物)', 'com.example.modletestcase', 'MultiShoppingFeatureAbility')
-        this.FeatureButton('Life (生活框架)', 'com.example.modletestcase', 'LifefeatureAbility')
-
-        this.FeatureButton('MYDemo (我的演示)', 'com.example.modletestcase', 'MydemoFeatureAbility')
-        this.FeatureButton('NewsSolution (新闻解决方案)', 'com.example.modletestcase', 'NewssolutionFeatureAbility')
-        this.FeatureButton('Picture (图片应用)', 'com.example.modletestcase', 'PictureFeatureAbility')
-        this.FeatureButton('SportsHealth (运动健康)', 'com.example.modletestcase', 'SportshealthFeatureAbility')
-        this.FeatureButton('IntegratOffice (集成办公)', 'com.example.modletestcase', 'IntegratofficeFeatureAbility')
-        this.FeatureButton('TouristPark (旅游景点)', 'com.example.modletestcase', 'TouristparkFeatureAbility')
-        this.FeatureButton('TravelSolution (旅行解决方案)', 'com.example.modletestcase', 'TravelsolutionFeatureAbility')
-      }
+        Zones()
+       }
       .width('100%')
     }
     .height('100%')

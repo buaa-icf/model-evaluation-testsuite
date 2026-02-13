@@ -13,9 +13,9 @@
  * limitations under the License.
  */
 
-import CommonConstants from '../constants/CommonConstants'
-import mainViewModel from '../office/MainViewModel'
-import ItemData from '../office/ItemData'
+import CommonConstants from '../../common/constants/CommonConstants'
+import mainViewModel from '../modle/MainViewModel'
+import ItemData from '../modle/ItemData'
 
 @Builder
 export function officeBuilder() {
