@@ -1,6 +1,6 @@
 import { mediaquery, window } from '@kit.ArkUI';
 import { BusinessError } from '@kit.BasicServicesKit';
-import { Logger } from '@ohos/common';
+import { Logger } from '../../common/utils/Logger';
 
 @Component
 export struct VideoPlayer {

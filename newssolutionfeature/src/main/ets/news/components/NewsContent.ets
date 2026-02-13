@@ -1,4 +1,6 @@
-import { Logger, PreferenceModel, StyleConstants } from '@ohos/common'
+import { Logger } from '../../common/utils/Logger';
+import { PreferenceModel } from '../../common/preferences/Preferences';
+import { StyleConstants } from '../../common/constants/StyleConstants';
 import dayjs from 'dayjs'
 import { textToSpeech } from '@kit.CoreSpeechKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -323,7 +325,7 @@ export struct NewsContent {
   ConTitle() {
     Column() {
       Flex({ direction: FlexDirection.Row, alignItems: ItemAlign.Center }) {
-        Image($r('app.media.chevron_backward1'))
+        Image($r('app.media.chevron_backward'))
           .width(42)
           .margin({
             left: 16,

@@ -60,7 +60,7 @@ struct Index {
         this.FeatureButton('Life (生活框架)', 'com.example.modletestcase', 'LifefeatureAbility')
 
         this.FeatureButton('MYDemo (我的演示)', 'com.example.modletestcase', 'MydemoFeatureAbility')
-        this.FeatureButton('NewsSolution (新闻解决方案)', 'com.example.modletestcase', 'NewssolutionfeatureAbility')
+        this.FeatureButton('NewsSolution (新闻解决方案)', 'com.example.modletestcase', 'NewssolutionFeatureAbility')
         this.FeatureButton('Picture (图片应用)', 'com.example.modletestcase', 'PictureFeatureAbility')
         this.FeatureButton('SportsHealth (运动健康)', 'com.example.modletestcase', 'SportshealthFeatureAbility')
         this.FeatureButton('IntegratOffice (集成办公)', 'com.example.modletestcase', 'IntegratofficeFeatureAbility')
@@ -68,7 +68,6 @@ struct Index {
         this.FeatureButton('TravelSolution (旅行解决方案)', 'com.example.modletestcase', 'TravelsolutionFeatureAbility')
       }
       .width('100%')
-      .padding({ left: 20, right: 20, top: 10, bottom: 10 })
     }
     .height('100%')
     .width('100%')

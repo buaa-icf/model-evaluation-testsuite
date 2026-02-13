@@ -1,4 +1,4 @@
-import { PreferenceModel } from '@ohos/common';
+import { PreferenceModel } from '../../common/preferences/Preferences';
 
 @Component
 export struct MyComment {
@@ -11,7 +11,7 @@ export struct MyComment {
   @Builder
   Title() {
     Row({ space: 12 }) {
-      Image($r('app.media.chevron_backward1'))
+      Image($r('app.media.chevron_backward'))
         .width(42)
         .margin({
           left: 16,

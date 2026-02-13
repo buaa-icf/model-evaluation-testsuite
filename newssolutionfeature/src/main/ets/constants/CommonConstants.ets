@@ -12,115 +12,198 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+import { AccountTable } from '../viewmodel/ConstantsInterface';
+import { relationalStore } from '@kit.ArkData';
 
 /**
  * Common constants for all features.
  */
-export class CommonConstants {
+export default class CommonConstants {
   /**
-   * Duration of prompt.
+   * The main ability tag.
    */
-  DURATION: number = 3000;
+  static readonly ENTRY_ABILITY_TAG: string = 'EntryAbility';
   /**
-   * The fruit name tag.
+   * The launcher page tag.
    */
-  FRUIT_FLAG: number = 0;
+  static readonly SPLASH_PAGE_TAG: string = 'SplashPage';
   /**
-   * The fruit number tag.
+   * The advertsing page tag.
    */
-  NUMBER_FLAG: number = 1;
+  static readonly ADVERTISING_PAGE_TAG: string = 'AdvertisingPage';
   /**
-   * The tag is used to print log.
+   * The custom dialog component tag.
    */
-  TAG = '[PreferenceModel]';
+  static readonly CUSTOM_DIALOG_TAG: string = 'CustomDialogComponent';
   /**
-   * The key value of the data store.
+   * Preference saved key.
    */
-  KEY_NAME = 'newsData';
+  static readonly PREFERENCES_KEY_PRIVACY: string = 'isPrivacy';
   /**
-   * The name of the data store.
+   * Preference saved file name.
    */
-  PREFERENCES_NAME = 'newsData.db';
+  static readonly PREFERENCES_FILE_NAME: string = 'myStore';
   /**
-   * Full percent.
+   * Launcher page count down.
    */
-  public static readonly FULL_PERCENT: string = '100%';
+  static readonly LAUNCHER_DELAY_TIME: number = 3000;
   /**
-   * Ninety percent.
+   * Image logo top margin.
    */
-  public static readonly NINETY_PERCENT: string = '90%';
+  static readonly LAUNCHER_IMAGE_MARGIN_TOP: string = '16.2%';
   /**
-   * Common zero.
+   * Healthy living text spacing.
    */
-  public static readonly ZERO: number = 0;
+  static readonly LAUNCHER_LIFE_TEXT_SPACING: number = 0.1;
   /**
-   * Search button text.
+   * Healthy living title text top margin.
    */
-  public static readonly SEARCH_BUTTON_TEXT: string = '搜索';
+  static readonly LAUNCHER_TEXT_TITLE_MARGIN_TOP: string = '0.5%';
   /**
-   * Get positioning.
+   * Content control height.
    */
-  public static readonly GET_POSITIONING: string = '获取定位';
+  static readonly LAUNCHER_TEXT_INTRODUCE_HEIGHT: string = '2.7%';
   /**
-   * Font weight 500.
+   * Healthy living instructions.
    */
-  public static readonly FONT_WEIGHT_500: number = 500;
+  static readonly LAUNCHER_TEXT_INTRODUCE_SPACING: number = 3.4;
   /**
-   * Font weight 400.
+   * Healthy living content top margin.
    */
-  public static readonly FONT_WEIGHT_400: number = 400;
+  static readonly LAUNCHER_TEXT_INTRODUCE_MARGIN_TOP: string = '1.3%';
   /**
-   * Maximum number of lines of text.
+   * Interval execution time.
    */
-  public static readonly MAX_LINES: number = 3;
+  static readonly ADVERTISING_INTERVAL_TIME: number = 1000;
   /**
-   * Indicates the maximum number of addresses returned by reverse geocoding query..
+   * Advertising page url.
    */
-  public static readonly MAX_ITEMS: number = 1;
+  static readonly ADVERTISING_PAGE_URL: string = 'pages/AdvertisingPage';
   /**
-   * Layout weight.
+   * Display countdown seconds.
    */
-  public static readonly LAYOUT_WEIGHT: number = 1;
+  static readonly ADVERTISING_COUNT_DOWN_SECONDS: number = 2;
   /**
-   * ListItem space.
+   * Count down text spacing.
    */
-  public static readonly LIST_ITEM_SPACE: number = 14;
+  static readonly ADVERTISING_TITLE_TEXT_LETTER_SPACING: number = 0.05;
   /**
-   * List space.
+   * Advertising page healthy text spacing.
    */
-  public static readonly LIST_SPACE: number = 3;
+  static readonly ADVERTISING_HEALTHY_LIFE_TEXT_SPACING: number = 0.1;
   /**
-   * AlphabetIndexer itemSize.
+   * Advertising page health description text spacing.
    */
-  public static readonly ITEM_SIZE: number = 20;
+  static readonly ADVERTISING_TEXT_INTRODUCE_LETTER_SPACING: number = 3.4;
   /**
-   * Text opacity.
+   * Advertising page health description text top margin.
    */
-  public static readonly TEXT_OPACITY: number[] = [1, 0.4, 0.6, 0.05];
+  static readonly ADVERTISING_TEXT_INTRODUCE_MARGIN_TOP: string = '0.4%';
   /**
-   * Device types.
+   * Column container left margin.
    */
-  public static readonly DEVICE_TYPES: string[] = ['2in1', 'tablet'];
+  static readonly ADVERTISING_COLUMN_MARGIN_LEFT: string = '3.1%';
   /**
-   * Tab bar height for sm and md.
+   * Row container bottom margin.
    */
-  public static readonly TAB_BAR_HEIGHT: number = 35;
+  static readonly ADVERTISING_ROW_MARGIN_BOTTOM: string = '3.1%';
   /**
-   * Bottom rect height.
+   * Dialog component width the percentage of the 90.
    */
-  public static readonly BOTTOM_RECT_HEIGHT: number = 24;
+  static readonly DIALOG_COMPONENT_WIDTH_PERCENT: string = '90%';
   /**
-   * Grid horizontal gutter
+   * Dialog title text weight.
    */
-  public static readonly GRID_HORIZONTAL_GUTTER: string[] = ['24vp', '32vp'];
+  static readonly DIALOG_TITLE_FONT_WEIGHT: number = 600;
   /**
-   * Grid vertical gutter
+   * Dialog width the percentage of the 93.3.
    */
-  public static readonly GRID_VERTICAL_GUTTER: string[] = ['4vp', '16vp'];
+  static readonly DIALOG_WIDTH_PERCENT: string = '93.3%';
   /**
-   * Tab bar options.
+   * Dialog border radius.
    */
-  public static readonly TAB_BAR_OPTIONS: string[] = ['首页', '关注', '我的'];
+  static readonly DIALOG_BORDER_RADIUS: number = 24;
+  /**
+   * Dialog component bottom margin,
+   */
+  static readonly DIALOG_ROW_MARGIN_BOTTOM: string = '3.1%';
+  /**
+   * Dialog y-axis offset distance.
+   */
+  static readonly DIALOG_CONTROLLER_DY_OFFSET: number = -24;
+  /**
+   * Width the percentage of the 100.
+   */
+  static readonly FULL_WIDTH: string = '100%';
+  /**
+   * Height the percentage of the 100.
+   */
+  static readonly FULL_HEIGHT: string = '100%';
+  /**
+   * Privacy page url.
+   */
+  static readonly PRIVACY_PAGE_URL: string = 'pages/PrivacyPage';
+  /**
+   * App home page url.
+   */
+  static readonly MAIN_PAGE_URL: string = 'pages/MainPage'
+  ;
+  /**
+   * App login page url.
+   */
+  static readonly LOGIN_PAGE_URL: string = 'pages/LoginPage';
+  /**
+   * App verify page url.
+   */
+  static readonly APP_VERIFY_PAGE_URL: string = 'VerifyPage';
+  /**
+   * Common layout weight.
+   */
+  static readonly COMMON_LAYOUT_WEIGHT: number = 1;
+  /**
+   * Input length of the account.
+   */
+  static readonly INPUT_ACCOUNT_LENGTH: number = 11;
+  /**
+   *  Input length of the password.
+   */
+  static readonly INPUT_PASSWORD_LENGTH: number = 8;
+  /**
+   * Common Spacing of Components.
+   */
+  static readonly COMMON_SPACE: number = 12;
+  /**
+   * Login wait time.
+   */
+  static readonly LOGIN_WAIT_TIME: number = 2000;
+  /**
+   * The width or height of the component is spread across the parent component.
+   */
+  static readonly FULL_PARENT: string = '100%';
+  /**
+   * The width of button.
+   */
+  static readonly BUTTON_WIDTH: string = '86.7%';
+  /**
+   * Rdb database config.
+   */
+  static readonly STORE_CONFIG: relationalStore.StoreConfig = {
+    name: 'database.db',
+    securityLevel: relationalStore.SecurityLevel.S1
+  };
+  /**
+   * Account table config.
+   */
+  static readonly ACCOUNT_TABLE: AccountTable = {
+    tableName: 'accountTable',
+    sqlCreate: 'CREATE TABLE IF NOT EXISTS accountTable (id INTEGER PRIMARY KEY AUTOINCREMENT, account TEXT NOT NULL, phone TEXT NOT NULL, password TEXT NOT NULL)',
+    columns: ['id', 'account', 'phone', 'password']
+  };
+  /**
+   * Log tag.
+   */
+  static readonly RDB_TAG = '[Debug.Rdb]';
+  static readonly TABLE_TAG = '[Debug.AccountTable]';
+  static readonly INDEX_TAG = '[Debug.Index]';
+  static readonly VERIFY_NUMBER_LIST: string[] = ['2538', '6699', '2859'];
 }
-
-export default new CommonConstants();

@@ -1,4 +1,5 @@
-import { LIVE_DATA, LiveType, StyleConstants } from '@ohos/common';
+import { StyleConstants } from '../../common/constants/StyleConstants';
+import { LIVE_DATA, LiveType } from '../../common/viewmodel/VideoModel';
 
 @Component
 export struct Live {

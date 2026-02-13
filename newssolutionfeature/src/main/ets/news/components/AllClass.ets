@@ -1,4 +1,4 @@
-import { StyleConstants } from '@ohos/common';
+import { StyleConstants } from '../../common/constants/StyleConstants';
 
 @Component
 export struct AllClass {

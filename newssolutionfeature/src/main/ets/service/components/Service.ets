@@ -13,7 +13,8 @@
  * limitations under the License.
  */
 
-import { VideoModel, CommonDataSource } from '@ohos/common';
+import { VideoModel } from '../../common/viewmodel/VideoModel';
+import { CommonDataSource } from '../../common/utils/CommonDataSource';
 
 @Component
 export struct Service {

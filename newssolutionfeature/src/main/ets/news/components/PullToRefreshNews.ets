@@ -1,10 +1,10 @@
 import { util } from '@kit.ArkTS';
 import { PullToRefresh } from '@ohos/pulltorefresh/index';
-import { BreakpointConstants } from '@ohos/common';
-import { CommonConstants } from '@ohos/common';
-import { BreakpointType } from '@ohos/common';
-import { ViewData } from '@ohos/common';
-import { NewsDataSource } from '@ohos/common';
+import { BreakpointConstants } from '../../common/constants/BreakpointConstants';
+import { CommonConstants } from '../../common/constants/CommonConstants';
+import { BreakpointType } from '../../common/utils/BreakpointType';
+import { ViewData } from '../../common/viewmodel/ViewData';
+import { NewsDataSource } from '../../common/viewmodel/NewsDataSource';
 import { window } from '@kit.ArkUI';
 import { BusinessError } from '@kit.BasicServicesKit';
 

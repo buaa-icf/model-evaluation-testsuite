@@ -1,4 +1,4 @@
-import { VIDEO_DATA } from '@ohos/common';
+import { VIDEO_DATA } from '../../common/viewmodel/VideoModel';
 
 @Component
 export struct VideoPage {

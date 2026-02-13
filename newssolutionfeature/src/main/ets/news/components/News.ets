@@ -13,7 +13,8 @@
  * limitations under the License.
  */
 
-import { CommonDataSource, StyleConstants } from '@ohos/common';
+import { CommonDataSource } from '../../common/utils/CommonDataSource';
+import { StyleConstants } from '../../common/constants/StyleConstants';
 import { NewsData } from '../viewmodel/NewsModel';
 
 const swiperImage: Resource[] = [

@@ -1,4 +1,5 @@
-import { PreferenceModel, StyleConstants } from '@ohos/common';
+import { PreferenceModel } from '../../common/preferences/Preferences';
+import { StyleConstants } from '../../common/constants/StyleConstants';
 import dayjs from 'dayjs';
 
 @Component
@@ -17,7 +18,7 @@ export struct Comment {
   @Builder
   Title() {
     Row({ space: 10 }) {
-      Image($r('app.media.chevron_backward1'))
+      Image($r('app.media.chevron_backward'))
         .width(42)
         .onClick(() => {
           this.pageStack.pop()

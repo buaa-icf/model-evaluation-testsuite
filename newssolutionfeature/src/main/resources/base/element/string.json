@@ -1,20 +1,300 @@
 {
   "string": [
     {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "NewssolutionFeatureAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "NewssolutionFeatureAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "news",
+      "value": "新闻"
+    },
+    {
+      "name": "video",
+      "value": "视频"
+    },
+    {
+      "name": "service",
+      "value": "服务"
+    },
+    {
+      "name": "live",
+      "value": "直播"
+    },
+    {
+      "name": "personal",
+      "value": "我的"
+    },
+    {
+      "name": "home",
+      "value": "Home"
+    },
+    {
+      "name": "mine",
+      "value": "Mine"
+    },
+    {
+      "name": "permission_location_approximately_reason",
+      "value": "申请模糊地理位置权限"
+    },
+    {
+      "name": "permission_location_reason",
+      "value": "申请精确地理位置权限"
+    },
+    {
+      "name": "start",
+      "value": "起点"
+    },
+    {
+      "name": "end",
+      "value": "终点"
+    },
+    {
+      "name": "dialog_text_title",
+      "value": "欢迎使用我的应用"
+    },
+    {
+      "name": "dialog_text_privacy_content",
+      "value": "我们充分尊重用户的隐私权，并按照法律要求和业界成熟的安全标准，为您的个人信息提供相应的安全保护措施。"
+    },
+    {
+      "name": "dialog_text_privacy_statement",
+      "value": "隐私协议保护声明"
+    },
+    {
+      "name": "dialog_text_declaration_prompt",
+      "value": "（以下简称为“本声明”）以便您了解我们如何搜集、使用、披露、保护、存储及传输您的个人数据。请您仔细阅读本声明。如您有任何疑问，请告知我们。"
+    },
+    {
+      "name": "dialog_button_disagree",
+      "value": "不同意"
+    },
+    {
+      "name": "dialog_button_agree",
+      "value": "同 意"
+    },
+    {
+      "name": "privacy_text_title",
+      "value": "隐私政策"
+    },
+    {
+      "name": "privacy_text_content",
+      "value": "本声明的重要组成部分，服务如何处理您的个人信息，您如何行使您的数据主体权利，相关的数据控制者以及如何联系该数据控制者等基本情况，由该隐私通知进行阐述。若隐私通知与本声明之间存在不一致，以该隐私通知为准，隐私通知中未约定的，以本声明为准。"
+    },
+    {
+      "name": "login_page",
+      "value": "登录界面"
+    },
+    {
+      "name": "register_page",
+      "value": "注册界面"
+    },
+    {
+      "name": "login_more",
+      "value": "登录帐号以使用更多服务"
+    },
+    {
+      "name": "account",
+      "value": "帐号"
+    },
+    {
+      "name": "password",
+      "value": "密码"
+    },
+    {
+      "name": "oldPassword",
+      "value": "旧密码"
+    },
+    {
+      "name": "newPassword",
+      "value": "新密码"
+    },
+    {
+      "name": "repeatNewPassword",
+      "value": "再次输入新密码"
+    },
+    {
+      "name": "phone_number",
+      "value": "手机号"
+    },
+    {
+      "name": "verify_code",
+      "value": "验证码"
+    },
+    {
+      "name": "login",
+      "value": "登录"
+    },
+    {
+      "name": "register",
+      "value": "注册"
+    },
+    {
+      "name": "register_account",
+      "value": "注册帐号"
+    },
+    {
+      "name": "forgot_password",
+      "value": "忘记密码"
+    },
+    {
+      "name": "update_password",
+      "value": "修改密码"
+    },
+    {
+      "name": "after_update_pwd",
+      "value": "重置密码后需重新登录"
+    },
+    {
+      "name": "message_login",
+      "value": "短信验证码登录"
+    },
+    {
+      "name": "verify_login",
+      "value": "账户密码登录"
+    },
+    {
+      "name": "change_one",
+      "value": "换一张"
+    },
+    {
+      "name": "verify_input_placeholder",
+      "value": "请输入验证码"
+    },
+    {
+      "name": "verify_wrong_hints",
+      "value": "验证码错误，请重新输入"
+    },
+    {
+      "name": "verify_hints",
+      "value": "为了保护你的网络安全，请输入验证码"
+    },
+    {
+      "name": "verify_ok",
+      "value": "确定"
+    },
+    {
+      "name": "success",
+      "value": "验证成功"
+    },
+    {
+      "name": "app_name",
+      "value": "app"
+    },
+    {
       "name": "page_show",
       "value": "page from package"
     },
     {
-      "name": "module_desc",
-      "value": "newssolution Feature Module"
+      "name": "notice",
+      "value": "全文2522个字  阅读需3分钟"
     },
     {
-      "name": "NewssolutionFeatureAbility_desc",
-      "value": "NewssolutionFeatureAbility Description"
+      "name": "content",
+      "value": "随着全场景多设备的生活方式不断深入，用户拥有的设备越来越多，不同设备都能在适合的场景下提供良好的体验，例如手表可以提供及时的信息查看能力，电视可以带来沉浸的观影体验。但是，每个设备也有使用场景的局限，例如在电视上输入文本相对移动设备来说是非常糟糕的体验。当多个设备通过分布式操作系统能够相互感知、进而整合成一个超级终端时，设备与设备之间就可以取长补短、相互帮助，为用户提供更加自然流畅的分布式体验。\n\n在HarmonyOS中，将跨多设备的分布式操作统称为流转；根据使用场景的不同，流转又分为跨端迁移和多端协同两种具体场景。用户拥有的多个设备，可以作为一个整体，为用户提供比单设备更加高效、沉浸的体验，这就是多端协同场景。\n\n常见的多端协同场景实例：\n\n场景一：两台设备A和B打开备忘录同一篇笔记进行双端协同编辑，在设备A上可以使用本地图库中的图片资源插入编辑，设备B上进行文字内容编辑。\n\n场景二：设备A上正在和客户进行聊天，客户需要的资料在设备B上，可以通过聊天软件打开设备B上的文档应用选择到想要的资料回传到设备A上，然后通过聊天软件发送给客户。\n\n在应用开发层面，多端协同指多端上的不同UIAbility/ServiceExtensionAbility同时运行、或者交替运行实现完整的业务；或者多端上的相同UIAbility/ServiceExtensionAbility同时运行实现完整的业务。"
     },
     {
-      "name": "NewssolutionFeatureAbility_label",
-      "value": "newssolution"
+      "name": "EntryAbility_label",
+      "value": "新闻首页"
+    },
+    {
+      "name": "hotCity",
+      "value": "国内热门城市"
+    },
+    {
+      "name": "location",
+      "value": "当前定位"
+    },
+    {
+      "name": "placeholder",
+      "value": "武汉"
+    },
+    {
+      "name": "reason",
+      "value": "定位"
+    },
+    {
+      "name": "news_title_image_height",
+      "value": "16vp"
+    },
+    {
+      "name": "news_title_image_width",
+      "value": "40vp"
+    },
+    {
+      "name": "news_title_row_height",
+      "value": "20vp"
+    },
+    {
+      "name": "news_title_row_margin_top",
+      "value": "15vp"
+    },
+    {
+      "name": "news_list_margin_bottom",
+      "value": "12vp"
+    },
+    {
+      "name": "news_List_width",
+      "value": "100%"
+    },
+    {
+      "name": "news_page_height",
+      "value": "93.3%"
+    },
+    {
+      "name": "image_margin",
+      "value": "12vp"
+    },
+    {
+      "name": "list_image_height",
+      "value": "110vp"
+    },
+    {
+      "name": "list_image_weight",
+      "value": "110vp"
+    },
+    {
+      "name": "city_text_width",
+      "value": "20%"
+    },
+    {
+      "name": "city_padding_right",
+      "value": "10%"
+    },
+    {
+      "name": "news_content_height",
+      "value": "14vp"
+    },
+    {
+      "name": "news_content_margin",
+      "value": "10vp"
+    },
+    {
+      "name": "news_column_margin",
+      "value": "12vp"
+    },
+    {
+      "name": "news_row_padding",
+      "value": "12vp"
+    },
+    {
+      "name": "news_item_height",
+      "value": "130vp"
+    },
+    {
+      "name": "text_input_border",
+      "value": "1.5"
+    },
+    {
+      "name": "home_header_stack_width",
+      "value": "95%"
     }
   ]
 }
