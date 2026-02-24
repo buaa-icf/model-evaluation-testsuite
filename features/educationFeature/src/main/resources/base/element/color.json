@@ -95,6 +95,14 @@
     {
       "name": "start_window_background",
       "value": "#FFFFFF"
+    },
+    {
+      "name": "login_blue_text_color",
+      "value": "#007DFF"
+    },
+    {
+      "name": "font_gray_color",
+      "value": "#aaaaaa"
     }
   ]
 }

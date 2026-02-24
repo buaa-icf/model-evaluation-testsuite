@@ -13,10 +13,10 @@
  * limitations under the License.
  */
 
-import {TrainPage} from '../views/TrainPage';
-import { MinePage } from '../views/MinePage';
-import { OnlineIndexView } from '../views/OnlineIndexView';
-import { HomeView } from '../views/HomeView';
+import {TrainPage} from '../train/pages/Index';
+import { MinePage } from '../mine/views/MinePage';
+import { OnlineIndex as OnlineIndexView } from '../online/views/OnlineIndexView';
+import { HomeView } from '../home/views/HomeView';
 import { CustomTabBar } from './Tab';
 
 @Entry

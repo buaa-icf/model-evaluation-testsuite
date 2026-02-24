@@ -1,34 +1,114 @@
 {
   "routerMap": [
     {
+      "name": "HomeView",
+      "pageSourceFile": "src/main/ets/home/views/HomeView.ets",
+      "buildFunction": "HomeViewBuilder"
+    },
+    {
+      "name": "SecondView",
+      "pageSourceFile": "src/main/ets/home/views/SecondView.ets",
+      "buildFunction": "SecondViewBuilder"
+    },
+    {
+      "name": "JumpPage",
+      "pageSourceFile": "src/main/ets/home/secondary/JumpPage.ets",
+      "buildFunction": "JumpPageBuilder"
+    },
+    {
+      "name": "SecondPage",
+      "pageSourceFile": "src/main/ets/home/secondary/HomePage.ets",
+      "buildFunction": "SecondPageBuilder"
+    },
+    {
       "name": "LoginView",
-      "pageSourceFile": ":/projects/openAI/model-evaluation-testsuite/features/educationfeature/src/main/ets/views/LoginView.ets",
+      "pageSourceFile": "src/main/ets/login/views/LoginView.ets",
       "buildFunction": "LoginViewBuilder"
     },
     {
       "name": "RegisterView",
-      "pageSourceFile": ":/projects/openAI/model-evaluation-testsuite/features/educationfeature/src/main/ets/views/RegisterView.ets",
+      "pageSourceFile": "src/main/ets/login/views/RegisterView.ets",
       "buildFunction": "RegisterViewBuilder"
     },
     {
       "name": "PolicyAgreement",
-      "pageSourceFile": ":/projects/openAI/model-evaluation-testsuite/features/educationfeature/src/main/ets/views/PolicyAgreement.ets",
+      "pageSourceFile": "src/main/ets/login/views/PolicyAgreement.ets",
       "buildFunction": "PolicyAgreementBuilder"
     },
     {
       "name": "ModifyPasswordView",
-      "pageSourceFile": ":/projects/openAI/model-evaluation-testsuite/features/educationfeature/src/main/ets/views/ModifyPasswordView.ets",
+      "pageSourceFile": "src/main/ets/login/views/ModifyPasswordView.ets",
       "buildFunction": "ModifyPasswordViewBuilder"
     },
     {
       "name": "LogoutView",
-      "pageSourceFile": ":/projects/openAI/model-evaluation-testsuite/features/educationfeature/src/main/ets/views/LogoutView.ets",
+      "pageSourceFile": "src/main/ets/login/views/LogoutView.ets",
       "buildFunction": "LogoutViewBuilder"
     },
     {
       "name": "LogoutNextView",
-      "pageSourceFile": ":/projects/openAI/model-evaluation-testsuite/features/educationfeature/src/main/ets/views/LogoutNextView.ets",
+      "pageSourceFile": "src/main/ets/login/views/LogoutNextView.ets",
       "buildFunction": "LogoutNextViewBuilder"
+    },
+    {
+      "name": "MineSetPage",
+      "pageSourceFile": "src/main/ets/mine/views/MineSetPage.ets",
+      "buildFunction": "MineSetPageBuilder"
+    },
+    {
+      "name": "MineCoursePage",
+      "pageSourceFile": "src/main/ets/mine/views/MineCoursePage.ets",
+      "buildFunction": "MineCoursePageBuilder"
+    },
+    {
+      "name": "MineOnlineTestPage",
+      "pageSourceFile": "src/main/ets/mine/views/MineOnlineTestPage.ets",
+      "buildFunction": "MineOnlineTestPageBuilder"
+    },
+    {
+      "name": "MineErrorPage",
+      "pageSourceFile": "src/main/ets/mine/views/MineErrorPage.ets",
+      "buildFunction": "MineErrorPageBuilder"
+    },
+    {
+      "name": "MineTrainPage",
+      "pageSourceFile": "src/main/ets/mine/views/MineTrainPage.ets",
+      "buildFunction": "MineTrainPageBuilder"
+    },
+    {
+      "name": "MineModiPersonPage",
+      "pageSourceFile": "src/main/ets/mine/views/MineModiPersonPage.ets",
+      "buildFunction": "MineModiPersonPageBuilder"
+    },
+    {
+      "name": "MineStartTestPage",
+      "pageSourceFile": "src/main/ets/mine/views/MineStartTestPage.ets",
+      "buildFunction": "MineStartTestPageBuilder"
+    },
+    {
+      "name": "MineTestResPage",
+      "pageSourceFile": "src/main/ets/mine/views/MineTestResPage.ets",
+      "buildFunction": "MineTestResPageBuilder"
+    },
+    {
+      "name": "OnlineIndex",
+      "pageSourceFile": "src/main/ets/online/views/OnlineIndexView.ets",
+      "buildFunction": "OnlineIndexBuilder"
+    },
+    {
+      "name": "TrainDetailPage",
+      "pageSourceFile": "src/main/ets/train/pages/TrainDetailPage.ets",
+      "buildFunction": "TrainDetailPageBuilder"
+    },
+    {
+      "name": "ExaminationDetailPage",
+      "pageSourceFile": "src/main/ets/train/pages/ExaminationDetailPage.ets",
+      "buildFunction": "ExaminationDetailPageBuilder"
+    },
+    {
+      "name": "CourseDetailPage",
+      "pageSourceFile": "src/main/ets/train/pages/CourseDetailPage.ets",
+      "buildFunction": "CourseDetailPageBuilder"
     }
   ]
 }
