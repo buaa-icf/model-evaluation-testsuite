@@ -19,7 +19,7 @@ import { window } from '@kit.ArkUI';
 import { Logger } from '../common_utils/utils/Logger';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-export default class FoodfeatureAbility extends UIAbility {
+export default class EntryAbility extends UIAbility {
   onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
     hilog.info(0x0000, 'testTag', '%{public}s', 'Ability onCreate');
   }

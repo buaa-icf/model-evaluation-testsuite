@@ -32,79 +32,79 @@ export default zonesViewModel as ZonesViewModel;
 const defaultList: ZonesItem[] = [
   {
     id: 0,
-    moduleName: 'com.example.modletestcase',
+    moduleName: 'com.example.modelEvaluationSuite',
     abilityName: 'EducationFeatureAbility',
     thumbnail: $r('app.media.education')
   },
   {
     id: 1,
-    moduleName: 'com.example.modletestcase',
+    moduleName: 'com.example.modelEvaluationSuite',
     abilityName: 'HarmonymusicfeatureAbility',
     thumbnail: $r('app.media.music')
   },
   {
     id: 2,
-    moduleName: 'com.example.modletestcase',
-    abilityName: 'FoodfeatureAbility',
+    moduleName: 'com.example.modelEvaluationSuite',
+    abilityName: 'FoodFeatureAbility',
     thumbnail: $r('app.media.food')
   },
   {
     id: 3,
-    moduleName: 'com.example.modletestcase',
+    moduleName: 'com.example.modelEvaluationSuite',
     abilityName: 'InsurancedemofeatureAbility',
     thumbnail: $r('app.media.insurance')
   },
   {
     id: 4,
-    moduleName: 'com.example.modletestcase',
+    moduleName: 'com.example.modelEvaluationSuite',
     abilityName: 'MultiShoppingFeatureAbility',
     thumbnail: $r('app.media.shopping')
   },
   {
     id: 5,
-    moduleName: 'com.example.modletestcase',
+    moduleName: 'com.example.modelEvaluationSuite',
     abilityName: 'LifeFeatureAbility',
     thumbnail: $r('app.media.life')
   },
   {
     id: 6,
-    moduleName: 'com.example.modletestcase',
+    moduleName: 'com.example.modelEvaluationSuite',
     abilityName: 'NewssolutionFeatureAbility',
     thumbnail: $r('app.media.news')
   },
   {
     id: 7,
-    moduleName: 'com.example.modletestcase',
+    moduleName: 'com.example.modelEvaluationSuite',
     abilityName: 'PictureFeatureAbility',
     thumbnail: $r('app.media.picture')
   },
   {
     id: 8,
-    moduleName: 'com.example.modletestcase',
+    moduleName: 'com.example.modelEvaluationSuite',
     abilityName: 'SportshealthFeatureAbility',
     thumbnail: $r('app.media.sport')
   },
   {
     id: 9,
-    moduleName: 'com.example.modletestcase',
+    moduleName: 'com.example.modelEvaluationSuite',
     abilityName: 'IntegratofficeFeatureAbility',
     thumbnail: $r('app.media.office')
   },
   {
     id: 10,
-    moduleName: 'com.example.modletestcase',
+    moduleName: 'com.example.modelEvaluationSuite',
     abilityName: 'TouristparkFeatureAbility',
     thumbnail: $r('app.media.park')
   },
   {
     id: 11,
-    moduleName: 'com.example.modletestcase',
+    moduleName: 'com.example.modelEvaluationSuite',
     abilityName: 'MydemoFeatureAbility',
     thumbnail: $r('app.media.mydemo')
   },
   {
     id: 12,
-    moduleName: 'com.example.modletestcase',
+    moduleName: 'com.example.modelEvaluationSuite',
     abilityName: 'TravelsolutionFeatureAbility',
     thumbnail: $r('app.media.travel')
   }

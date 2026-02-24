@@ -63,8 +63,8 @@
       ]
     },
     {
-      "name": "foodfeature",
-      "srcPath": "./foodfeature",
+      "name": "foodFeature",
+      "srcPath": "./features/foodFeature",
       "targets": [
         {
           "name": "default",
