@@ -135,8 +135,8 @@
       ]
     },
     {
-      "name": "integratofficefeature",
-      "srcPath": "./integratofficefeature",
+      "name": "integrateOfficeFeature",
+      "srcPath": "./features/integrateOfficeFeature",
       "targets": [
         {
           "name": "default",

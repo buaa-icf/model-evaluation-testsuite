@@ -1,9 +1,9 @@
 {
   "module": {
-    "name": "integratofficefeature",
+    "name": "integrateOfficeFeature",
     "type": "feature",
     "description": "$string:module_desc",
-    "mainElement": "IntegratOfficeFeatureAbility",
+    "mainElement": "IntegrateOfficeFeatureAbility",
     "deviceTypes": [
       "phone",
       "tablet",
@@ -14,11 +14,11 @@
     "pages": "$profile:main_pages",
     "abilities": [
       {
-        "name": "IntegratofficeFeatureAbility",
-        "srcEntry": "./ets/integratofficefeatureability/IntegratofficefeatureAbility.ets",
-        "description": "$string:IntegratofficeFeatureAbility_desc",
+        "name": "IntegrateOfficeFeatureAbility",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "description": "$string:IntegrateOfficeFeatureAbility_desc",
         "icon": "$media:icon",
-        "label": "$string:IntegratofficeFeatureAbility_label",
+        "label": "$string:IntegrateOfficeFeatureAbility_label",
         "startWindowIcon": "$media:icon",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,

@@ -125,12 +125,12 @@
       "value": "通知"
     },
     {
-      "name": "IntegratofficeFeatureAbility_desc",
-      "value": "IntegratofficeFeatureAbility Description"
+      "name": "IntegrateOfficeFeatureAbility_desc",
+      "value": "Integrate Office Feature Description"
     },
     {
-      "name": "IntegratofficeFeatureAbility_label",
-      "value": "integratoffice"
+      "name": "IntegrateOfficeFeatureAbility_label",
+      "value": "integrate office"
     },
     {
       "name": "calendar_switch_full_size",

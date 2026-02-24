@@ -87,7 +87,7 @@ const defaultList: ZonesItem[] = [
   {
     id: 9,
     moduleName: 'com.example.modelEvaluationSuite',
-    abilityName: 'IntegratofficeFeatureAbility',
+    abilityName: 'IntegrateOfficeFeatureAbility',
     thumbnail: $r('app.media.office')
   },
   {
