@@ -1,0 +1,31 @@
+<!--
+  - /*
+  -  * Copyright (c) 2025 Huawei Device Co., Ltd.
+  -  * Licensed under the Apache License, Version 2.0 (the "License");
+  -  * you may not use this file except in compliance with the License.
+  -  * You may obtain a copy of the License at
+  -  *
+  -  *     http://www.apache.org/licenses/LICENSE-2.0
+  -  *
+  -  * Unless required by applicable law or agreed to in writing, software
+  -  * distributed under the License is distributed on an "AS IS" BASIS,
+  -  * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  -  * See the License for the specific language governing permissions and
+  -  * limitations under the License.
+  -  */
+  -->
+
+<svg width="24.000000" height="24.000000" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<clipPath id="clip38_9645">
+			<rect width="24.000000" height="24.000000" fill="white" fill-opacity="0"/>
+		</clipPath>
+	</defs>
+	<g clip-path="url(#clip38_9645)">
+		<path d="M10.69 1.3C11.51 0.9 12.48 0.9 13.3 1.3L19.73 4.41C20.5 4.79 21 5.57 21 6.43L21 11.25C21 16.51 17.64 21.11 12.75 22.79C12.3 22.94 11.75 22.96 11.31 22.81C6.41 21.13 3 16.51 3 11.25L3 6.43C3 5.57 3.49 4.79 4.26 4.41L10.69 1.3ZM17.75 8.19C17.46 7.9 16.98 7.9 16.69 8.19L10.93 13.95C10.84 14.02 10.67 14.04 10.58 13.95L7.81 11.18C7.52 10.92 7.03 10.9 6.75 11.18C6.46 11.47 6.46 11.95 6.75 12.24L9.52 15.01C10.21 15.65 11.33 15.68 12 15.01L17.75 9.25C18.01 8.96 18.03 8.47 17.75 8.19Z" fill="#000000" fill-opacity="1.000000" fill-rule="nonzero"/>
+		<path d="M13.3 1.3L19.73 4.41C20.5 4.79 21 5.57 21 6.43L21 11.25C21 16.51 17.64 21.11 12.75 22.79C12.3 22.94 11.75 22.96 11.31 22.81C6.41 21.13 3 16.51 3 11.25L3 6.43C3 5.57 3.49 4.79 4.26 4.41L10.69 1.3C11.51 0.9 12.48 0.9 13.3 1.3ZM16.69 8.19L10.93 13.95C10.84 14.02 10.67 14.04 10.58 13.95L7.81 11.18C7.52 10.92 7.03 10.9 6.75 11.18C6.46 11.47 6.46 11.95 6.75 12.24L9.52 15.01C10.21 15.65 11.33 15.68 12 15.01L17.75 9.25C18.01 8.96 18.03 8.47 17.75 8.19C17.46 7.9 16.98 7.9 16.69 8.19Z" stroke="#000000" stroke-opacity="0" stroke-width="1.000000"/>
+	</g>
+</svg>

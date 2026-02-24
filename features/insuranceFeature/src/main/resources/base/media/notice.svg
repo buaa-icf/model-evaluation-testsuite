@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  - /*
+  -  * Copyright (c) 2025 Huawei Device Co., Ltd.
+  -  * Licensed under the Apache License, Version 2.0 (the "License");
+  -  * you may not use this file except in compliance with the License.
+  -  * You may obtain a copy of the License at
+  -  *
+  -  *     http://www.apache.org/licenses/LICENSE-2.0
+  -  *
+  -  * Unless required by applicable law or agreed to in writing, software
+  -  * distributed under the License is distributed on an "AS IS" BASIS,
+  -  * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  -  * See the License for the specific language governing permissions and
+  -  * limitations under the License.
+  -  */
+  -->
+
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>编组 2备份</title>
+    <g id="爱唯宝贝" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="阅读备份" transform="translate(-326.000000, -32.000000)">
+            <g id="编组-2备份" transform="translate(326.000000, 32.000000)">
+                <rect id="矩形备份" fill="#FFFFFF" x="0" y="0" width="24" height="24" rx="2"></rect>
+                <g id="ic_public_message_point_border" transform="translate(2.000000, 4.000000)" stroke="#777777" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                    <path d="M3.38531056,12.1807704 C3.71257226,13.1016386 3.4189289,14.0767533 2.50438049,15.1061142 C1.13255786,16.6501556 5.71228212,15.2491258 7.49693725,14.0131228" id="path4"></path>
+                    <path d="M10,14.25 C15.1086339,14.25 19.25,11.1719577 19.25,7.375 C19.25,3.57804233 15.1086339,0.5 10,0.5 C4.89136608,0.5 0.75,3.57804233 0.75,7.375 C0.75,9.25557471 1.74864104,10.9387612 3.39,12.18" id="path5"></path>
+                    <path d="M5.75,7.9800103 C5.75524846,7.71313486 5.86512521,7.5 5.99990187,7.5 C6.13802725,7.5 6.25,7.72385765 6.25,8 C6.25,8.27614243 6.13802725,8.5 5.99990187,8.5 C5.86512858,8.5 5.75525396,8.2868758 5.75,8.02000969 M9.75,7.9800103 C9.75524846,7.71313486 9.86512521,7.5 9.99990188,7.5 C10.1380273,7.5 10.25,7.72385765 10.25,8 C10.25,8.27614243 10.1380273,8.5 9.99990188,8.5 C9.86512858,8.5 9.75525396,8.2868758 9.75,8.02000969 M13.75,7.9800103 C13.7552485,7.71313486 13.8651252,7.5 13.9999019,7.5 C14.1380273,7.5 14.25,7.72385765 14.25,8 C14.25,8.27614243 14.1380273,8.5 13.9999019,8.5 C13.8651286,8.5 13.755254,8.2868758 13.75,8.02000969" id="path8" fill="#191919" fill-rule="nonzero"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

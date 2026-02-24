@@ -183,8 +183,8 @@
       ]
     },
     {
-      "name": "insurancefeature",
-      "srcPath": "./insurancefeature",
+      "name": "insuranceFeature",
+      "srcPath": "./features/insuranceFeature",
       "targets": [
         {
           "name": "default",
