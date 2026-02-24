@@ -1,6 +1,6 @@
 {
   "module": {
-    "name": "educationfeature",
+    "name": "educationFeature",
     "type": "feature",
     "description": "$string:module_desc",
     "mainElement": "EducationFeatureAbility",
@@ -15,7 +15,7 @@
     "abilities": [
       {
         "name": "EducationFeatureAbility",
-        "srcEntry": "./ets/educationfeatureability/EducationFeatureAbility.ets",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
         "description": "$string:EducationFeatureAbility_desc",
         "icon": "$media:icon",
         "label": "$string:EducationFeatureAbility_label",

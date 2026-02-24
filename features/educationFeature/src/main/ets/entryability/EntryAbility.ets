@@ -21,7 +21,7 @@ import { AbilityConstant, Want } from '@kit.AbilityKit';
 
 const DOMAIN = 0x0000;
 
-export default class EducationFeatureAbility extends UIAbility {
+export default class EntryAbility extends UIAbility {
   onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
     hilog.info(DOMAIN, 'testTag', '%{public}s', 'Ability onCreate');
   }

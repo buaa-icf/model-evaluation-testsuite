@@ -39,8 +39,8 @@
       ]
     },
     {
-      "name": "educationfeature",
-      "srcPath": "./educationfeature",
+      "name": "educationFeature",
+      "srcPath": "./features/educationFeature",
       "targets": [
         {
           "name": "default",
