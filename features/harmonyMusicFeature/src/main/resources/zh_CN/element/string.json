@@ -2,7 +2,7 @@
   "string": [
     {
       "name": "module_desc",
-      "value": "module description"
+      "value": "模块描述"
     },
     {
       "name": "EntryAbility_desc",
@@ -13,20 +13,20 @@
       "value": "label"
     },
     {
-      "name": "EntryFormAbility_desc",
-      "value": "form_description"
-    },
-    {
-      "name": "EntryFormAbility_label",
-      "value": "form_label"
-    },
-    {
       "name": "App_name",
       "value": "小华音乐"
     },
     {
       "name": "MICROPHONE_REASON",
       "value": "用于录音"
+    },
+    {
+      "name": "EntryFormAbility_desc",
+      "value": "form_description"
+    },
+    {
+      "name": "EntryFormAbility_label",
+      "value": "form_label"
     },
     {
       "name": "widget_desc",
@@ -37,12 +37,12 @@
       "value": "widget"
     },
     {
-      "name": "HarmonymusicFeatureAbility_desc",
-      "value": "HarmonymusicFeatureAbility Description"
+      "name": "HarmonyMusicFeatureAbility_desc",
+      "value": "Harmony Music Feature Ability Description"
     },
     {
-      "name": "HarmonymusicFeatureAbility_label",
-      "value": "harmonymusic"
+      "name": "HarmonyMusicFeatureAbility_label",
+      "value": "Harmony Music Feature Ability"
     }
   ]
 }

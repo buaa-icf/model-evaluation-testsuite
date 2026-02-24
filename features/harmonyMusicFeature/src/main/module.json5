@@ -1,6 +1,6 @@
 {
   "module": {
-    "name": "harmonymusicfeature",
+    "name": "harmonyMusicFeature",
     "type": "feature",
     "description": "$string:module_desc",
     "mainElement": "HarmonyMusicFeatureAbility",
@@ -14,11 +14,11 @@
     "pages": "$profile:main_pages",
     "abilities": [
       {
-        "name": "HarmonymusicfeatureAbility",
-        "srcEntry": "./ets/harmonymusicfeatureability/HarmonymusicfeatureAbility.ets",
-        "description": "$string:HarmonymusicFeatureAbility_desc",
+        "name": "HarmonyMusicFeatureAbility",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "description": "$string:HarmonyMusicFeatureAbility_desc",
         "icon": "$media:icon",
-        "label": "$string:HarmonymusicFeatureAbility_label",
+        "label": "$string:HarmonyMusicFeatureAbility_label",
         "startWindowIcon": "$media:icon",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,

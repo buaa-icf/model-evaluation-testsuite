@@ -87,8 +87,8 @@
       ]
     },
     {
-      "name": "harmonymusicfeature",
-      "srcPath": "./harmonymusicfeature",
+      "name": "harmonyMusicFeature",
+      "srcPath": "./features/harmonyMusicFeature",
       "targets": [
         {
           "name": "default",

@@ -39,7 +39,7 @@ const defaultList: ZonesItem[] = [
   {
     id: 1,
     moduleName: 'com.example.modelEvaluationSuite',
-    abilityName: 'HarmonymusicfeatureAbility',
+    abilityName: 'HarmonyMusicFeatureAbility',
     thumbnail: $r('app.media.music')
   },
   {

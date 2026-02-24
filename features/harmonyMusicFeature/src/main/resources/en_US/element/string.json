@@ -35,6 +35,14 @@
     {
       "name": "widget_display_name",
       "value": "widget"
+    },
+    {
+      "name": "HarmonyMusicFeatureAbility_desc",
+      "value": "Harmony Music Feature Ability Description"
+    },
+    {
+      "name": "HarmonyMusicFeatureAbility_label",
+      "value": "Harmony Music Feature Ability"
     }
   ]
 }
