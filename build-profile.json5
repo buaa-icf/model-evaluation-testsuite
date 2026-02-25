@@ -75,8 +75,8 @@
       ]
     },
     {
-      "name": "mydemofeature",
-      "srcPath": "./mydemofeature",
+      "name": "pregnancyHealthFeature",
+      "srcPath": "./features/pregnancyHealthFeature",
       "targets": [
         {
           "name": "default",

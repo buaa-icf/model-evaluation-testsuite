@@ -1,9 +1,9 @@
 {
   "module": {
-    "name": "mydemofeature",
+    "name": "pregnancyHealthFeature",
     "type": "feature",
     "description": "$string:module_desc",
-    "mainElement": "MYDemoFeatureAbility",
+    "mainElement": "PregnancyHealthFeatureAbility",
     "deviceTypes": [
       "phone",
       "tablet",
@@ -14,11 +14,11 @@
     "pages": "$profile:main_pages",
     "abilities": [
       {
-        "name": "MydemoFeatureAbility",
-        "srcEntry": "./ets/mydemofeatureability/MydemofeatureAbility.ets",
-        "description": "$string:MydemoFeatureAbility_desc",
+        "name": "PregnancyHealthFeatureAbility",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "description": "$string:pregnancyHealthFeatureAbility_desc",
         "icon": "$media:startIcon",
-        "label": "$string:MydemoFeatureAbility_label",
+        "label": "$string:pregnancyHealthFeatureAbility_label",
         "startWindowIcon": "$media:startIcon",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,
