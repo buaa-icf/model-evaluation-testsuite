@@ -1,0 +1,608 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "tab_home",
+      "value": "首页"
+    },
+    {
+      "name": "tab_bodylevel",
+      "value": "健康测评"
+    },
+    {
+      "name": "tab_foot",
+      "value": "商城"
+    },
+    {
+      "name": "mine_personal_data",
+      "value": "我的设备"
+    },
+    {
+      "name": "body_data",
+      "value": "健康报告"
+    },
+    {
+      "name": "set_count_danger",
+      "value": "安全中心"
+    },
+    {
+      "name": "third_about",
+      "value": "第三方共享信息清单"
+    },
+    {
+      "name": "count_style",
+      "value": "账号模式"
+    },
+    {
+      "name": "user_personal_style",
+      "value": "用户隐私数据清单"
+    },
+    {
+      "name": "lanyan_style",
+      "value": "连接蓝牙"
+    },
+    {
+      "name": "back_count_style",
+      "value": "退出"
+    },
+    {
+      "name": "mine_check_updates",
+      "value": "检查更新"
+    },
+    {
+      "name": "mine_about",
+      "value": "关于"
+    },
+    {
+      "name": "permission_about",
+      "value": "权限设置"
+    },
+    {
+      "name": "new_about",
+      "value": "推送消息设置"
+    },
+    {
+      "name": "cache_about",
+      "value": "缓存清除"
+    },
+    {
+      "name": "opinion_about",
+      "value": "意见反馈"
+    },
+    {
+      "name": "new_ask_about",
+      "value": "消息与客服"
+    },
+    {
+      "name": "set_about",
+      "value": "设置"
+    },
+    {
+      "name": "personal_policy_about",
+      "value": "隐私政策"
+    },
+    {
+      "name": "user_policy_about",
+      "value": "用户协议"
+    },
+    {
+      "name": "clock_in",
+      "value": "打卡"
+    },
+    {
+      "name": "got_it",
+      "value": "知道了"
+    },
+    {
+      "name": "tab_achievement",
+      "value": "运动"
+    },
+    {
+      "name": "tab_find",
+      "value": "发现"
+    },
+    {
+      "name": "achievement",
+      "value": "我的成就"
+    },
+    {
+      "name": "tab_mine",
+      "value": "我的"
+    },
+    {
+      "name": "task_list",
+      "value": "任务管理"
+    },
+    {
+      "name": "no_task",
+      "value": "暂无任务，请添加任务"
+    },
+    {
+      "name": "task_morning",
+      "value": "早起"
+    },
+    {
+      "name": "task_apple",
+      "value": "吃健身餐"
+    },
+    {
+      "name": "task_water",
+      "value": "喝水"
+    },
+    {
+      "name": "task_smile",
+      "value": "每日晨跑"
+    },
+    {
+      "name": "task_brush",
+      "value": "引体向上"
+    },
+    {
+      "name": "task_night",
+      "value": "早睡"
+    },
+    {
+      "name": "task_done",
+      "value": "已完成"
+    },
+    {
+      "name": "task_achievement_level",
+      "value": "连续%d天达成"
+    },
+    {
+      "name": "already_open",
+      "value": "已开启"
+    },
+    {
+      "name": "target_setting",
+      "value": "目标计划"
+    },
+    {
+      "name": "open_reminder",
+      "value": "开启提醒"
+    },
+    {
+      "name": "remind_time",
+      "value": "提醒时间"
+    },
+    {
+      "name": "frequency",
+      "value": "提醒频率"
+    },
+    {
+      "name": "complete",
+      "value": "完成"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "confirm",
+      "value": "确认"
+    },
+    {
+      "name": "set_your_frequency",
+      "value": "请设置您的频率"
+    },
+    {
+      "name": "target_progress",
+      "value": "目标进度"
+    },
+    {
+      "name": "Helvetica",
+      "value": "Helvetica"
+    },
+    {
+      "name": "PingFangSC_Regular",
+      "value": "PingFangSC-Regular"
+    },
+    {
+      "name": "HarmonyHeiTi",
+      "value": "HarmonyHeiTi"
+    },
+    {
+      "name": "HarmonyHeiTi_Bold",
+      "value": "HarmonyHeiTi-Bold"
+    },
+    {
+      "name": "HarmonyHeiTi_Medium",
+      "value": "HarmonyHeiTi-Medium"
+    },
+    {
+      "name": "sure",
+      "value": "确定"
+    },
+    {
+      "name": "privacy_title",
+      "value": "请在“健康生活”权限管理中开启“XX”权限"
+    },
+    {
+      "name": "privacy_desc",
+      "value": "该功能支持XX…（功能介绍）"
+    },
+    {
+      "name": "jump_ad",
+      "value": " 跳过广告 %ds"
+    },
+    {
+      "name": "alert",
+      "value": "警告"
+    },
+    {
+      "name": "alert_message",
+      "value": "您的系统日期早于最新的打卡时间！"
+    },
+    {
+      "name": "alert_button",
+      "value": "退出"
+    },
+    {
+      "name": "agencyNoTask",
+      "value": "Go to Healthy Living to add tasks"
+    },
+    {
+      "name": "task_reason",
+      "value": "Used to publish/cancel task reminders"
+    },
+    {
+      "name": "empty",
+      "value": "empty"
+    },
+    {
+      "name": "login_page",
+      "value": "Login page"
+    },
+    {
+      "name": "login_more",
+      "value": "Log in to your account to use more services"
+    },
+    {
+      "name": "account",
+      "value": "Account"
+    },
+    {
+      "name": "password",
+      "value": "Password"
+    },
+    {
+      "name": "login",
+      "value": "Log in"
+    },
+    {
+      "name": "register_account",
+      "value": "Registering an Account"
+    },
+    {
+      "name": "forgot_password",
+      "value": "Forgot Password"
+    },
+    {
+      "name": "message_login",
+      "value": "SMS verification code login"
+    },
+    {
+      "name": "other_login_method",
+      "value": "Other login methods"
+    },
+    {
+      "name": "vertical_line",
+      "value": "  |  "
+    },
+    {
+      "name": "input_empty_tips",
+      "value": "The input cannot be empty."
+    },
+    {
+      "name": "login_success",
+      "value": "The login is successful."
+    },
+    {
+      "name": "my_love",
+      "value": "My favorite"
+    },
+    {
+      "name": "history_record",
+      "value": "History"
+    },
+    {
+      "name": "message",
+      "value": "Message"
+    },
+    {
+      "name": "shopping_cart",
+      "value": "Shopping cart"
+    },
+    {
+      "name": "my_goal",
+      "value": "My goal"
+    },
+    {
+      "name": "group",
+      "value": "Group"
+    },
+    {
+      "name": "favorites",
+      "value": "Favorites"
+    },
+    {
+      "name": "recycle_bin",
+      "value": "Recycle Bin"
+    },
+    {
+      "name": "rankings",
+      "value": "Rankings"
+    },
+    {
+      "name": "new_product_debut",
+      "value": "New product debut"
+    },
+    {
+      "name": "big_name_flash",
+      "value": "Big name flash"
+    },
+    {
+      "name": "find_good",
+      "value": "Find good things"
+    },
+    {
+      "name": "health_report",
+      "value": "健康报告"
+    },
+    {
+      "name": "heart_monitoring",
+      "value": "心率图"
+    },
+    {
+      "name": "more_big_names",
+      "value": "More Big Names"
+    },
+    {
+      "name": "push_notifications",
+      "value": "Push Notifications"
+    },
+    {
+      "name": "data_management",
+      "value": "Data Management"
+    },
+    {
+      "name": "menu_settings",
+      "value": "Menu Settings"
+    },
+    {
+      "name": "about",
+      "value": "About"
+    },
+    {
+      "name": "clear_cache",
+      "value": "Clear Cache"
+    },
+    {
+      "name": "mainPage_tabTitles_home",
+      "value": "Home"
+    },
+    {
+      "name": "mainPage_tabTitles_mine",
+      "value": "Mine"
+    },
+    {
+      "name": "mainPage_top",
+      "value": "身高测评"
+    },
+    {
+      "name": "mainPage_text_top",
+      "value": "Xiamen Station, we'll see you."
+    },
+    {
+      "name": "mainPage_new",
+      "value": "体重测评"
+    },
+    {
+      "name": "mainPage_text_new",
+      "value": "Xiamen Station, we'll see you."
+    },
+    {
+      "name": "mainPage_brand",
+      "value": "血压测评"
+    },
+    {
+      "name": "mainPage_text_brand",
+      "value": "More Big Names"
+    },
+    {
+      "name": "mainPage_found",
+      "value": "心率测评"
+    },
+    {
+      "name": "mainPage_text_found",
+      "value": "Xiamen Station, we'll see you."
+    },
+    {
+      "name": "setting_account_name",
+      "value": "Mr. Lee"
+    },
+    {
+      "name": "setting_account_email",
+      "value": "2000000@shenhua.cc"
+    },
+    {
+      "name": "setting_list_news",
+      "value": "Push Notifications"
+    },
+    {
+      "name": "setting_list_data",
+      "value": "Data Management"
+    },
+    {
+      "name": "setting_list_menu",
+      "value": "Menu Settings"
+    },
+    {
+      "name": "setting_list_about",
+      "value": "Clear Cache"
+    },
+    {
+      "name": "setting_list_storage",
+      "value": "清除缓存"
+    },
+    {
+      "name": "setting_list_privacy",
+      "value": "Privacy Agreement"
+    },
+    {
+      "name": "setting_button",
+      "value": "Logout"
+    },
+    {
+      "name": "home_list",
+      "value": "List"
+    },
+    {
+      "name": "setting_toggle",
+      "value": "switch"
+    },
+    {
+      "name": "home_page_text",
+      "value": "Hello World"
+    },
+    {
+      "name": "healthy_life_text",
+      "value": "Healthy Living"
+    },
+    {
+      "name": "healthy_life_introduce",
+      "value": "There's always a new way to play health."
+    },
+    {
+      "name": "advertising_text_title",
+      "value": "Skip %ds"
+    },
+    {
+      "name": "dialog_text_title",
+      "value": "Welcome To My App"
+    },
+    {
+      "name": "dialog_text_privacy_content",
+      "value": "We fully respect users' privacy rights and provide appropriate security protection measures for your personal information in accordance with legal requirements and mature security standards in the industry."
+    },
+    {
+      "name": "dialog_text_privacy_statement",
+      "value": "Privacy Agreement Protection Statement"
+    },
+    {
+      "name": "dialog_text_declaration_prompt",
+      "value": "(hereinafter referred to as \"this statement\") to help you understand how we collect, use, disclose, protect, store and transmit your personal data. Please read this statement carefully. If you have any questions, please let us know."
+    },
+    {
+      "name": "dialog_button_disagree",
+      "value": "Disagree"
+    },
+    {
+      "name": "dialog_button_agree",
+      "value": "Agree"
+    },
+    {
+      "name": "privacy_text_title",
+      "value": "Privacy Policy"
+    },
+    {
+      "name": "privacy_text_content",
+      "value": "This privacy notice describes the important parts of this statement, how the service processes your personal information, how you exercise your data subject rights, related data controllers, and how to contact the data controllers. If there is any inconsistency between the privacy notice and this statement, the privacy notice shall prevail. If not specified in the privacy notice, this statement shall prevail."
+    },
+    {
+      "name": "privacy_back",
+      "value": "Go Back"
+    },
+    {
+      "name": "register_page",
+      "value": "Register page"
+    },
+    {
+      "name": "phone_number",
+      "value": "Phone Number"
+    },
+    {
+      "name": "verify_code",
+      "value": "Verify Code"
+    },
+    {
+      "name": "register",
+      "value": "Register"
+    },
+    {
+      "name": "verify_login",
+      "value": "SMS verification code login"
+    },
+    {
+      "name": "change_one",
+      "value": "Change One"
+    },
+    {
+      "name": "verify_input_placeholder",
+      "value": "Please enter the verification code"
+    },
+    {
+      "name": "verify_wrong_hints",
+      "value": "Incorrect verification code. Please try again"
+    },
+    {
+      "name": "verify_hints",
+      "value": "To protect your network security, please enter the verification code"
+    },
+    {
+      "name": "verify_ok",
+      "value": "OK"
+    },
+    {
+      "name": "success",
+      "value": "Verification success"
+    },
+    {
+      "name": "success_login_hints",
+      "value": "The login page is automatically displayed in 2 seconds"
+    },
+    {
+      "name": "tab_bar_home",
+      "value": "首页"
+    },
+    {
+      "name": "tab_bar_card",
+      "value": "信用卡"
+    },
+    {
+      "name": "tab_bar_fortunes",
+      "value": "消息"
+    },
+    {
+      "name": "tab_bar_life",
+      "value": "我的"
+    },
+    {
+      "name": "tab_bar_mine",
+      "value": "我的"
+    },
+    {
+      "name": "new_auth_desc",
+      "value": "应用需要您的网络权限，请求数据"
+    },
+    {
+      "name": "sportsHealthFeatureAbility_desc",
+      "value": "SportshealthFeatureAbility Description"
+    },
+    {
+      "name": "sportsHealthFeatureAbility_label",
+      "value": "sportshealth"
+    }
+  ]
+}

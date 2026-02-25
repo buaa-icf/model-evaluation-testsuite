@@ -123,8 +123,8 @@
       ]
     },
     {
-      "name": "sportshealthfeature",
-      "srcPath": "./sportshealthfeature",
+      "name": "sportsHealthFeature",
+      "srcPath": "./features/sportsHealthFeature",
       "targets": [
         {
           "name": "default",
