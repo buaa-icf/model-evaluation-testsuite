@@ -33,12 +33,12 @@
       "value": "multishopping Feature Module"
     },
     {
-      "name": "MultishoppingFeatureAbility_desc",
-      "value": "MultishoppingFeatureAbility Description"
+      "name": "MultiShoppingFeatureAbility_desc",
+      "value": "Multi-shopping Feature Ability"
     },
     {
-      "name": "MultishoppingFeatureAbility_label",
-      "value": "multishopping"
+      "name": "MultiShoppingFeatureAbility_label",
+      "value": "multi-shopping"
     },
     {
       "name": "EntryAbility_desc",

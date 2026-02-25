@@ -1,11 +1,11 @@
 {
   "name": "multishoppingfeature",
   "version": "1.0.0",
-  "description": "multishoppingfeature feature module",
+  "description": "multi-shopping feature module",
   "main": "",
   "author": "",
   "license": "",
   "dependencies": {
-    "image_operation": "./har/image_operation.har"
+    "image_operation": "file:./har/image_operation.har"
   }
 }

@@ -1,6 +1,6 @@
 {
   "module": {
-    "name": "multishoppingfeature",
+    "name": "multiShoppingFeature",
     "type": "feature",
     "description": "$string:module_desc",
     "mainElement": "MultiShoppingFeatureAbility",
@@ -16,10 +16,10 @@
     "abilities": [
       {
         "name": "MultiShoppingFeatureAbility",
-        "srcEntry": "./ets/multishoppingfeatureability/MultiShoppingFeatureAbility.ets",
-        "description": "$string:MultishoppingFeatureAbility_desc",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "description": "$string:MultiShoppingFeatureAbility_desc",
         "icon": "$media:icon",
-        "label": "$string:MultishoppingFeatureAbility_label",
+        "label": "$string:MultiShoppingFeatureAbility_label",
         "startWindowIcon": "$media:icon",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,

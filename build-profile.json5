@@ -51,8 +51,8 @@
       ]
     },
     {
-      "name": "multishoppingfeature",
-      "srcPath": "./multishoppingfeature",
+      "name": "multiShoppingFeature",
+      "srcPath": "./features/multiShoppingFeature",
       "targets": [
         {
           "name": "default",

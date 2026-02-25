@@ -10,7 +10,7 @@
     },
     {
       "name": "CommodityDetailPage",
-      "pageSourceFile": "src/main/ets/commoditydetail/components/CommodityDetailPage.ets",
+      "pageSourceFile": "src/main/ets/commodityDetail/components/CommodityDetailPage.ets",
       "buildFunction": "CommodityDetailPageBuilder",
       "data": {
         "description" : "this is CommodityDetailPage"
@@ -50,14 +50,14 @@
     },
     {
       "name": "Payment",
-      "pageSourceFile": "src/main/ets/orderdetail/components/Payment.ets",
+      "pageSourceFile": "src/main/ets/orderDetail/components/Payment.ets",
       "buildFunction": "PaymentBuilder",
       "data": {
         "description" : "this is Payment"
       }
     },    {
       "name": "PayOrderPage",
-      "pageSourceFile": "src/main/ets/orderdetail/components/PayOrderPage.ets",
+      "pageSourceFile": "src/main/ets/orderDetail/components/PayOrderPage.ets",
       "buildFunction": "PayOrderPageBuilder",
       "data": {
         "description" : "this is PayOrderPage"
@@ -65,14 +65,14 @@
     },
     {
       "name": "ConfirmOrderPage",
-      "pageSourceFile": "src/main/ets/orderdetail/components/ConfirmOrderPage.ets",
+      "pageSourceFile": "src/main/ets/orderDetail/components/ConfirmOrderPage.ets",
       "buildFunction": "ConfirmOrderPageBuilder",
       "data": {
         "description" : "this is ConfirmOrderPage"
       }    },
     {
       "name": "OrderDetailListPage",
-      "pageSourceFile": "src/main/ets/orderdetail/components/OrderDetailListPage.ets",
+      "pageSourceFile": "src/main/ets/orderDetail/components/OrderDetailListPage.ets",
       "buildFunction": "OrderDetailListPageBuilder",
       "data": {
         "description" : "this is OrderDetailListPage"
