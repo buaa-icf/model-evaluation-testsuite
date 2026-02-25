@@ -99,8 +99,8 @@
       ]
     },
     {
-      "name": "newssolutionfeature",
-      "srcPath": "./newssolutionfeature",
+      "name": "newsSolutionFeature",
+      "srcPath": "./features/newsSolutionFeature",
       "targets": [
         {
           "name": "default",

@@ -1,6 +1,6 @@
 {
   "module": {
-    "name": "newssolutionfeature",
+    "name": "newsSolutionFeature",
     "type": "feature",
     "description": "$string:module_desc",
     "mainElement": "NewsSolutionFeatureAbility",
@@ -14,11 +14,11 @@
     "pages": "$profile:main_pages",
     "abilities": [
       {
-        "name": "NewssolutionFeatureAbility",
-        "srcEntry": "./ets/newssolutionfeatureability/NewssolutionfeatureAbility.ets",
-        "description": "$string:NewssolutionFeatureAbility_desc",
+        "name": "NewsSolutionFeatureAbility",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "description": "$string:NewsSolutionFeatureAbility_desc",
         "icon": "$media:icon",
-        "label": "$string:NewssolutionFeatureAbility_label",
+        "label": "$string:NewsSolutionFeatureAbility_label",
         "startWindowIcon": "$media:icon",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,

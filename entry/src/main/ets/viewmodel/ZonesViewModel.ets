@@ -69,7 +69,7 @@ const defaultList: ZonesItem[] = [
   {
     id: 6,
     moduleName: 'com.example.modelEvaluationSuite',
-    abilityName: 'NewssolutionFeatureAbility',
+    abilityName: 'NewsSolutionFeatureAbility',
     thumbnail: $r('app.media.news')
   },
   {
