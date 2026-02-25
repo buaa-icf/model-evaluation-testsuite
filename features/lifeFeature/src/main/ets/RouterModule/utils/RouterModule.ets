@@ -14,11 +14,38 @@
  */
 import { RouterModel } from '../model/RouterModel';
 import Logger from './Logger';
-import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+import { BuilderNameConstants } from '../constants/RouterConstants';
 
-function callHarInit(ns: ESObject, router: RouterModel) {
-  ns.harInit(router.builderName)
+function callHarInit(router: RouterModel) {
+  switch (router.builderName) {
+    case BuilderNameConstants.chequeSheet:
+      import("../../home/pages/ChequeSheetPage");
+      break;
+    case BuilderNameConstants.rentingHouse:
+      import("../../home/pages/RentingHousePage");
+      break;
+    case BuilderNameConstants.residencePermit:
+      import("../../home/pages/ResidencePermitPage");
+      break;
+    case BuilderNameConstants.socialSecurity:
+      import("../../home/pages/SocialSecurityPage");
+      break;
+    case BuilderNameConstants.credentials:
+      import("../../home/pages/CredentialsPage");
+      break;
+    case BuilderNameConstants.code:
+      import("../../home/pages/CodePage");
+      break;
+    case BuilderNameConstants.webPage:
+      import("../../network/components/mainpage/webPage");
+      break;
+    case BuilderNameConstants.loginPage:
+      import('../../mine/components/mainpage/LoginPage');
+      break;
+    default:
+      break;
+  }
 }
 
 export class RouterModule {
@@ -51,15 +78,14 @@ export class RouterModule {
 
   // Jumping to a Specified Page by Obtaining the Page Stack.
   public static async push(router: RouterModel): Promise<void> {
-    const harName = router.builderName.split('_')[0];
     // Dynamically import the page to be redirected to.
     // await import(harName).then((ns: ESObject): Promise<void> => ns.harInit(router.builderName));
-    import(harName).then((ns: ESObject) => {
-      callHarInit(ns, router)
+    try {
+      callHarInit(router)
       RouterModule.getRouter(router.routerName).pushPath({ name: router.builderName, param: router.param });
-    }).catch((err:BusinessError)=>{
-        hilog.info(0x0000,"ccTest",err.message)
-    })
+    } catch (err) {
+      hilog.info(0x0000,"ccTest",err.message)
+    }
   }
 
   // Obtain the page stack and pop it.

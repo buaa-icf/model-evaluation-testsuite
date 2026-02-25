@@ -21,7 +21,7 @@ import { buildRouterModel } from '../RouterModule/model/RouterModel';
 import { RouterModule } from '../RouterModule/utils/RouterModule';
 import { OfficePage } from '../office/page/Office';
 import { MessagePage } from '../message/pages/MessagePage';
-import { MyPage } from '../mine/page/MyPage'
+import { MyPage } from '../mine/page/MyPage';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
 

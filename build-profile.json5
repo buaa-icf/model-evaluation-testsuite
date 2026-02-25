@@ -159,8 +159,8 @@
       ]
     },
     {
-      "name": "lifefeature",
-      "srcPath": "./lifefeature",
+      "name": "lifeFeature",
+      "srcPath": "./features/lifeFeature",
       "targets": [
         {
           "name": "default",

@@ -1,6 +1,6 @@
 {
   "module": {
-    "name": "lifefeature",
+    "name": "lifeFeature",
     "type": "feature",
     "description": "$string:module_desc",
     "mainElement": "LifeFeatureAbility",
@@ -15,7 +15,7 @@
     "abilities": [
       {
         "name": "LifeFeatureAbility",
-        "srcEntry": "./ets/lifefeatureability/LifefeatureAbility.ets",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
         "description": "$string:LifeFeatureAbility_desc",
         "icon": "$media:icon",
         "label": "$string:LifeFeatureAbility_label",
