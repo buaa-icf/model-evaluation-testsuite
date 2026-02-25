@@ -1,0 +1,68 @@
+{
+  "module": {
+    "name": "travelSolutionFeature",
+    "type": "feature",
+    "description": "$string:module_desc",
+    "mainElement": "TravelSolutionFeatureAbility",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "name": "TravelSolutionFeatureAbility",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "description": "$string:travelSolutionFeatureAbility_desc",
+        "icon": "$media:icon",
+        "label": "$string:travelSolutionFeatureAbility_label",
+        "startWindowIcon": "$media:icon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "ohos.want.action.home"
+            ]
+          }
+        ]
+      }
+    ],
+    "metadata": [ // 地图需要配置如下信息，跟AGC上的项目对应的client_id对应
+      {
+        "name": "client_id",
+        "value": '111201063'  //配置为获取的Client ID
+      },
+      {
+        "name": "app_id",
+        "value": "5765880207854586663"
+      }
+    ],
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.INTERNET"
+      },
+      {
+        "name": "ohos.permission.APPROXIMATELY_LOCATION",
+        "reason": "$string:permission_location_approximately_reason",
+        "usedScene": {
+          "abilities": ["EntryAbility"]
+        }
+      },
+
+      {
+        "name": "ohos.permission.LOCATION",
+        "reason": "$string:permission_location_reason",
+        "usedScene": {
+          "abilities": ["EntryAbility"]
+        }
+      }
+    ]
+  }
+}

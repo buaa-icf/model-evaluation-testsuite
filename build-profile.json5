@@ -171,8 +171,8 @@
       ]
     },
     {
-      "name": "travelsolutionfeature",
-      "srcPath": "./travelsolutionfeature",
+      "name": "travelSolutionFeature",
+      "srcPath": "./features/travelSolutionFeature",
       "targets": [
         {
           "name": "default",

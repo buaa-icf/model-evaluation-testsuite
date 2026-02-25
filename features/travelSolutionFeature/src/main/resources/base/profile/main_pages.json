@@ -1,0 +1,13 @@
+{
+  "src": [
+    "pages/SplashPage",
+    "pages/MainPage",
+    "pages/WebPage",
+    "pages/Reservation",
+    "pages/AppointmentHistory",
+    "pages/AppSettingPage",
+    "pages/DrivingPage",
+    "cityCode/pages/PageCode",
+    "otherCityCode/pages/OtherCode"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "travelsolutionfeature",
+  "version": "1.0.0",
+  "description": "travel solution feature module",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "dayjs": "^1.11.11"
+  }
+}

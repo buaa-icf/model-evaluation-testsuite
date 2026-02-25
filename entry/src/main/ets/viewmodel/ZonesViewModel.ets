@@ -105,7 +105,7 @@ const defaultList: ZonesItem[] = [
   {
     id: 12,
     moduleName: 'com.example.modelEvaluationSuite',
-    abilityName: 'TravelsolutionFeatureAbility',
+    abilityName: 'TravelSolutionFeatureAbility',
     thumbnail: $r('app.media.travel')
   }
 ]
