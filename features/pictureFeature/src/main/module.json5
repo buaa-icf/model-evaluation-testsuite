@@ -1,6 +1,6 @@
 {
   "module": {
-    "name": "picturefeature",
+    "name": "pictureFeature",
     "type": "feature",
     "description": "$string:module_desc",
     "mainElement": "PictureFeatureAbility",
@@ -16,7 +16,7 @@
     "abilities": [
       {
         "name": "PictureFeatureAbility",
-        "srcEntry": "./ets/picturefeatureability/PicturefeatureAbility.ets",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
         "description": "$string:PictureFeatureAbility_desc",
         "icon": "$media:layered_image",
         "label": "$string:PictureFeatureAbility_label",

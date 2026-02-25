@@ -111,8 +111,8 @@
       ]
     },
     {
-      "name": "picturefeature",
-      "srcPath": "./picturefeature",
+      "name": "pictureFeature",
+      "srcPath": "./features/pictureFeature",
       "targets": [
         {
           "name": "default",

@@ -17,17 +17,17 @@
     },
     {
       "name": "OrderPage",
-      "pageSourceFile": "src/main/ets/Mine/view/OrderPage.ets",
+      "pageSourceFile": "src/main/ets/mine/view/OrderPage.ets",
       "buildFunction": "OrderPageBuilder"
     },
     {
       "name": "MinePage",
-      "pageSourceFile": "src/main/ets/Mine/view/MinePage.ets",
+      "pageSourceFile": "src/main/ets/mine/view/MinePage.ets",
       "buildFunction": "MinePageBuilder"
     },
     {
       "name": "ShootPage",
-      "pageSourceFile": "src/main/ets/Shoot/view/ShootPage.ets",
+      "pageSourceFile": "src/main/ets/shoot/view/ShootPage.ets",
       "buildFunction": "ShootPageBuilder"
     },
     {
