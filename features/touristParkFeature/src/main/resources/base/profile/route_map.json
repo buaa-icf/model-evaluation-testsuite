@@ -1,0 +1,84 @@
+{
+  "routerMap": [
+    {
+      "name": "LoginPage",
+      "pageSourceFile": "src/main/ets/accountCenter/components/LoginPage.ets",
+      "buildFunction": "LoginPageBuilder",
+      "data": {
+        "description": "this is MainPageBuilder"
+      }
+    },
+    {
+      "name": "Notice",
+      "pageSourceFile": "src/main/ets/home/components/Notice.ets",
+      "buildFunction": "NoticeBuilder",
+      "data": {
+        "description": "this is NoticeBuilder"
+      }
+    },
+    {
+      "name": "Home",
+      "pageSourceFile": "src/main/ets/home/components/Home.ets",
+      "buildFunction": "HomeBuilder",
+      "data": {
+        "description": "this is HomeBuilder"
+      }
+    },
+    {
+      "name": "MapPage",
+      "pageSourceFile": "src/main/ets/mapService/components/MapPage.ets",
+      "buildFunction": "MapPageBuilder",
+      "data": {
+        "description": "this is MapPageBuilder"
+      }
+    },
+    {
+      "name": "CardPage",
+      "pageSourceFile": "src/main/ets/parkService/components/CardPage.ets",
+      "buildFunction": "CardPageBuilder",
+      "data": {
+        "description": "this is CardPageBuilder"
+      }
+    },
+    {
+      "name": "TravelTips",
+      "pageSourceFile": "src/main/ets/parkService/components/TravelTips.ets",
+      "buildFunction": "TravelTipsBuilder",
+      "data": {
+        "description": "this is TravelTipsBuilder"
+      }
+    },
+    {
+      "name": "AppSettingPage",
+      "pageSourceFile": "src/main/ets/personalCenter/components/AppSettingPage.ets",
+      "buildFunction": "AppSettingPageBuilder",
+      "data": {
+        "description": "this is AppSettingPageBuilder"
+      }
+    },
+    {
+      "name": "AboutApp",
+      "pageSourceFile": "src/main/ets/personalCenter/components/AboutApp.ets",
+      "buildFunction": "AboutAppBuilder",
+      "data": {
+        "description": "this is AboutAppBuilder"
+      }
+    },
+    {
+      "name": "MessagePage",
+      "pageSourceFile": "src/main/ets/personalCenter/components/MessagePage.ets",
+      "buildFunction": "MessagePageBuilder",
+      "data": {
+        "description": "this is MessagePageBuilder"
+      }
+    },
+    {
+      "name": "PersonalCenter",
+      "pageSourceFile": "src/main/ets/personalCenter/components/PersonalCenter.ets",
+      "buildFunction": "PersonalCenterBuilder",
+      "data": {
+        "description": "this is PersonalCenterBuilder"
+      }
+    }
+  ]
+}

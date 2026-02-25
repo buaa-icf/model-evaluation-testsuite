@@ -147,8 +147,8 @@
       ]
     },
     {
-      "name": "touristparkfeature",
-      "srcPath": "./touristparkfeature",
+      "name": "touristParkFeature",
+      "srcPath": "./features/touristParkFeature",
       "targets": [
         {
           "name": "default",

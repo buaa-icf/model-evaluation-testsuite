@@ -19,9 +19,9 @@ import { BreakpointSystem } from '../common/utils/BreakpointSystem';
 import { StyleConstants } from '../common/constants/StyleConstants';
 import { buttonInfo, ButtonInfoModel } from '../viewmodel/MainPageData';
 import { Home } from '../home/components/Home';
-import { ParkVisiting } from '../ParkService/components/ParkVisiting';
-import { MapPage } from '../MapService/components/MapPage';
-import { Personal } from '../PersonalCenter/components/Personal';
+import { ParkVisiting } from '../parkService/components/ParkVisiting';
+import { MapPage } from '../mapService/components/MapPage';
+import { Personal } from '../personalCenter/components/Personal';
 
 @Entry
 @Component

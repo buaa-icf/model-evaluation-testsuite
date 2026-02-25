@@ -6,15 +6,15 @@
     },
     {
       "name": "module_desc",
-      "value": "touristpark Feature Module"
+      "value": "tourist park Feature Module"
     },
     {
-      "name": "TouristparkFeatureAbility_desc",
-      "value": "TouristparkFeatureAbility Description"
+      "name": "touristParkFeatureAbility_desc",
+      "value": "Tourist park FeatureAbility Description"
     },
     {
-      "name": "TouristparkFeatureAbility_label",
-      "value": "touristpark"
+      "name": "touristParkFeatureAbility_label",
+      "value": "tourist park"
     },
     {
       "name": "EntryAbility_desc",
