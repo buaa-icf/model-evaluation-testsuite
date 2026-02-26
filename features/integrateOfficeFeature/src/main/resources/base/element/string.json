@@ -5,14 +5,6 @@
       "value": "module description"
     },
     {
-      "name": "EntryAbility_desc",
-      "value": "description"
-    },
-    {
-      "name": "EntryAbility_label",
-      "value": "label"
-    },
-    {
       "name": "app_name",
       "value": "商务办公"
     },
@@ -125,11 +117,11 @@
       "value": "通知"
     },
     {
-      "name": "IntegrateOfficeFeatureAbility_desc",
+      "name": "integrate_office_feature_ability_desc",
       "value": "Integrate Office Feature Description"
     },
     {
-      "name": "IntegrateOfficeFeatureAbility_label",
+      "name": "integrate_office_feature_ability_label",
       "value": "integrate office"
     },
     {

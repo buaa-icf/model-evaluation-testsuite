@@ -28,42 +28,42 @@ const toDoInfoList: ToDoInfo[] = [
     id: 1,
     img: $r('app.media.mi_people'),
     title: '工具问卷调研1',
-    detail: 'Dtidudoeojh',
+    detail: '工具问卷调研1详细内容',
     time: '06/11'
   },
   {
     id: 2,
     img: $r('app.media.mi_people'),
     title: '工具问卷调研2',
-    detail: 'Dtidudoeojh',
+    detail: '工具问卷调研2详细内容',
     time: '06/11'
   },
   {
     id: 3,
     img: $r('app.media.mi_people'),
     title: '工具问卷调研3',
-    detail: 'Dtidudoeojh',
+    detail: '工具问卷调研3详细内容',
     time: '06/11'
   },
   {
     id: 4,
     img: $r('app.media.mi_people'),
     title: '工具问卷调研4',
-    detail: 'Dtidudoeojh',
+    detail: '工具问卷调研4详细内容',
     time: '06/11'
   },
   {
     id: 5,
     img: $r('app.media.mi_people'),
     title: '工具问卷调研5',
-    detail: 'Dtidudoeojh',
+    detail: '工具问卷调研5详细内容',
     time: '06/11'
   },
   {
     id: 6,
     img: $r('app.media.mi_people'),
     title: '工具问卷调研6',
-    detail: 'Dtidudoeojh',
+    detail: '工具问卷调研6详细内容',
     time: '06/11'
   },
 ];

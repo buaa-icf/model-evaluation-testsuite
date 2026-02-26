@@ -297,15 +297,21 @@ export struct Reminder {
             this.addSchedule(this.startTime, this.endTime);
             // 获取Preferences实例
             let options: preferences.Options = { name: 'mySchedule' };
-            this.dataPreferences = preferences.getPreferencesSync(this.context, options);
-            // 将数据写入缓存的Preferences实例
-            this.dataPreferences.putSync('schedule', this.scheduleData);
-            // 通过flush将Preferences实例持久化
-            this.dataPreferences.flush();
-            this.isSystemAddShow = false;
-            this.getUIContext().getPromptAction().showToast({
-              message: $r('app.string.calendar_switch_add_system_completed')
-            });
+            try {
+              this.dataPreferences = preferences.getPreferencesSync(this.context, options); // 将数据写入缓存的Preferences实例
+              this.dataPreferences.putSync('schedule', this.scheduleData);
+              // 通过flush将Preferences实例持久化
+              this.dataPreferences.flush().catch(() => {
+                hilog.error(0X0000, TAG, `Failed to flush preferences.`);
+              });
+              this.isSystemAddShow = false;
+              this.getUIContext().getPromptAction().showToast({
+                message: $r('app.string.calendar_switch_add_system_completed')
+              });
+            } catch (error) {
+              hilog.error(0X0000, TAG, `Failed to save schedule data. Code: ${error.code}, message: ${error.message}`);
+            }
+
           });
       }
       .width($r('app.string.calendar_switch_full_size'))

@@ -20,7 +20,7 @@ export struct NormalText {
   build() {
     Text(this.data)
       .fontSize('12fp')
-      .fontColor('#182431')
+      .fontColor($r('sys.color.font_primary'))
       .textAlign(TextAlign.Start)
       .lineHeight('21fp')
       .fontWeight(400)

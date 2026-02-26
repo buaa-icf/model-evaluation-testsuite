@@ -61,11 +61,15 @@ export default class EntryAbility extends UIAbility {
       hilog.info(0x0000, 'testTag', 'Succeeded in loading the content. Data: %{public}s', JSON.stringify(data) ?? '');
     });
 
-    let windowClass = windowStage.getMainWindowSync();
-    let statusHeight = windowClass.getWindowAvoidArea(window.AvoidAreaType.TYPE_SYSTEM).topRect.height;
-    let bottomHeight = windowClass.getWindowAvoidArea(window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR).bottomRect.height;
-    AppStorage.setOrCreate('bottomHeight', bottomHeight + 'px');
-    AppStorage.setOrCreate('statusHeight', statusHeight + 'px');
+    try {
+      let windowClass = windowStage.getMainWindowSync();
+      let statusHeight = windowClass.getWindowAvoidArea(window.AvoidAreaType.TYPE_SYSTEM).topRect.height;
+      let bottomHeight = windowClass.getWindowAvoidArea(window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR).bottomRect.height;
+      AppStorage.setOrCreate('bottomHeight', bottomHeight + 'px');
+      AppStorage.setOrCreate('statusHeight', statusHeight + 'px');
+    } catch (error) {
+      hilog.error(0x0000, 'testTag', 'Failed to get window avoid area. Cause: %{public}s', JSON.stringify(error) ?? '');
+    }
     AppStorage.setOrCreate('windowStage', windowStage);
     AppStorage.setOrCreate('dialogTime', 1000);
   }

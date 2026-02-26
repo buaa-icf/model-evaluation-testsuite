@@ -109,13 +109,11 @@ export struct SignInPage {
   getCurrentTime() {
     let currentDateTime = new Date();
     // 使用 Date 对象的方法获取当前时间的小时、分钟、秒等信息
-    let currentYear = currentDateTime.getFullYear();
     let currentMonth = currentDateTime.getMonth();
     let currentDate = currentDateTime.getDate();
     let currentWeek = currentDateTime.getDay();
     let currentHour = currentDateTime.getHours();
     let currentMinute = currentDateTime.getMinutes();
-    let currentSecond = currentDateTime.getSeconds();
     // 将获取到的时间信息进行组合
     this.currentTime = `${this.getFullString(currentHour)}:${this.getFullString(currentMinute)}`;
 
@@ -214,7 +212,7 @@ export struct SignInPage {
             .onClick(() => {
               this.pageInfos.pop();
             });
-          Image($r('app.media.kefu'))
+          Image($r('app.media.service'))
             .width(this.imageWH)
             .height(this.imageWH)
             .fillColor(Color.White);
@@ -314,7 +312,7 @@ export struct SignInPage {
                           Text(subItem.signType)
                             .fontColor('#2FAAFF');
                           Text(subItem.supplementSignInText)
-                            .fontColor('#FFFFFF')
+                            .fontColor($r('sys.color.white'))
                             .backgroundColor(subItem.isSupplementSignIn ? '#2FAAFF' : '#FB6B6C')
                             .padding({
                               top: 5,
@@ -359,7 +357,7 @@ export struct SignInPage {
 
         Row() {
           Row({ space: 5 }) {
-            Image($r('app.media.weizhi'))
+            Image($r('app.media.position'))
               .width(20)
               .height(20)
               .fillColor('#FB6B6C');

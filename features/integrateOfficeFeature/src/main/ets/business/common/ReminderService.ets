@@ -16,7 +16,7 @@
 import reminderAgent from '@ohos.reminderAgentManager';
 import notification from '@ohos.notificationManager';
 import { common } from '@kit.AbilityKit';
-import Logger from '../../common/dfx/components/Logger';
+import { Logger } from '../../common';
 
 class ReminderItem {
   id: number = 0;
@@ -64,13 +64,13 @@ export default class ReminderService {
    * @param reminderId number
    */
   public deleteReminder(reminderId: number) {
-    reminderAgent.cancelReminder(reminderId);
+    reminderAgent.cancelReminder(reminderId).catch(() => {
+      Logger.error('cancelReminder failed.');
+    });
   }
 
   private initReminder(item: ReminderItem): reminderAgent.ReminderRequestAlarm {
     let date: Date = new Date();
-    let hours: number = date.getHours();
-    let minutes: number = date.getMinutes();
     return {
       reminderType: 2, // 提醒类型为闹钟类型
       hour: item.hour, // 指明提醒的目标时刻

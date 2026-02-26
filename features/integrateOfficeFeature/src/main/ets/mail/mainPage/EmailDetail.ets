@@ -17,7 +17,7 @@ import { EmailDetailNavHeader } from '../components/EmailDetailNavHeader';
 import { EmailInfo, EmailInfoParam } from './Email';
 import { BottomDialog } from '../components/BottomDialog';
 import web_webview from '@ohos.web.webview';
-import LazyDataSource from '../../business/viewModel/LazyDataSource';
+import { LazyDataSource } from '../../business';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
 export interface ItemInfo {
@@ -47,7 +47,7 @@ export struct EmailDetail {
     alignment: DialogAlignment.Bottom,
   });
 
-  // 在自定义组件即将析构销毁时将dialogControlle置空
+  // 在自定义组件即将析构销毁时将dialogController置空
   aboutToDisappear() {
     this.dialogController = null;
   }
@@ -128,7 +128,7 @@ export struct EmailDetail {
                     .fontColor(Color.Gray)
                     .margin({ left: $r('app.float.padding'), right: $r('app.float.padding') });
 
-                  Text(' ' + 'menghaoran' + ' ')
+                  Text(' ' + 'Bob' + ' ')
                     .height(20)
                     .borderRadius(3)
                     .backgroundColor('#efefef');

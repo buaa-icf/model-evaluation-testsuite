@@ -75,8 +75,8 @@ export struct SelectRegionPage {
   }
 
   private collationData(regionRequestData: RegionRequestData, isProvinceRegion: boolean) {
-    let regionDatas = isProvinceRegion ? regionRequestData.lstRegionInfo[0] : regionRequestData.regionInfos;
-    this.regionInfo = regionDatas;
+    let regionData = isProvinceRegion ? regionRequestData.lstRegionInfo[0] : regionRequestData.regionInfos;
+    this.regionInfo = regionData;
     // todo 暂无数据处理
     this.indexList = [];
     this.regionDataGroupsList = [];

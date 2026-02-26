@@ -20,7 +20,7 @@ export struct IntroduceText {
     Text(this.data)
       .opacity(0.5)
       .fontSize('10fp')
-      .fontColor('#182431')
+      .fontColor($r('sys.color.font_primary'))
       .textAlign(TextAlign.Start)
       .lineHeight('21fp')
       .fontWeight(400);

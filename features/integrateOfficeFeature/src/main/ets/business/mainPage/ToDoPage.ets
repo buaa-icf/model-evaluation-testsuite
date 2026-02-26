@@ -88,7 +88,7 @@ export struct ToDoPage {
             .onClick(() => {
               this.pageInfos.pop();
             });
-          Image($r('app.media.kefu'))
+          Image($r('app.media.service'))
             .width(this.imageWH)
             .height(this.imageWH)
             .fillColor(Color.White);
@@ -129,7 +129,7 @@ export struct ToDoPage {
       Column() {
         this.NavDestinationHeaderBuilder();
         List() {
-          LazyForEach(this.data, (item: ToDoInfo, index: number) => {
+          LazyForEach(this.data, (item: ToDoInfo) => {
             ListItem() {
               this.ListItemBuilder(item);
             };
@@ -145,11 +145,8 @@ export struct ToDoPage {
     .width(BusinessConstants.FULL_WIDTH)
     .height(BusinessConstants.FULL_HEIGHT)
     .hideTitleBar(true)
-    .onReady((ctx: NavDestinationContext) => {
+    .onReady((_ctx: NavDestinationContext) => {
       // 在NavDestination中能够拿到传来的NavPathInfo和当前所处的NavPathStack
-      try {
-      } catch (e) {
-      }
     });
 
   }

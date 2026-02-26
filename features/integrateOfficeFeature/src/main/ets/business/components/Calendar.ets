@@ -168,13 +168,11 @@ export struct VariableCalendar {
   @State private endDate: Date = new Date(this.today.getFullYear() + 10, 11, 31); // 截止日期
   private weeks: string[] = ['日', '一', '二', '三', '四', '五', '六']; // 星期标题
   private panOption: PanGestureOptions = new PanGestureOptions({ direction: PanDirection.Left | PanDirection.Right });
-  private scroller: Scroller = new Scroller();
   @State currentYOffset: number = 0;
   @State calendarHeight: number = 320;
   @State offsetY: number = 0;
   @State offsetX: number = 0;
   @State secondOffsetY: number = 0;
-  private swiperController: SwiperController = new SwiperController();
   getSelectItem = (item: CJDateItem) => {
   };
   getYearAndMonth = (title: string) => {
@@ -194,7 +192,7 @@ export struct VariableCalendar {
       let temp = new CJDateItem(this.today);
       this.selectItem = temp;
     }
-    this.calcDatas();
+    this.calcData();
   }
 
   initAttr() {
@@ -221,18 +219,18 @@ export struct VariableCalendar {
   private preMonth() {
     this.dates = [];
     this.startDay.setMonth(this.startDay.getMonth() - 1);
-    this.calcDatas();
+    this.calcData();
   }
 
   //下一个月
   private nextMonth() {
     this.dates = [];
     this.startDay.setMonth(this.startDay.getMonth() + 1);
-    this.calcDatas();
+    this.calcData();
   }
 
   //具体计算
-  private calcDatas() {
+  private calcData() {
     const startDay = this.startDay;
     this.currMonth = startDay.getMonth();
     this.currYear = startDay.getFullYear();
@@ -266,11 +264,11 @@ export struct VariableCalendar {
     const count = endDay.getDate();
     const preCount = startDay.getDay();
     const nextCount = 6 - endDay.getDay();
-    const finilCount = count + preCount + nextCount;
+    const finalCount = count + preCount + nextCount;
     // 补齐上一个月
     tempDate.setDate(tempDate.getDate() - preCount);
     // 添加日期
-    for (let index = 0; index < finilCount; index++) {
+    for (let index = 0; index < finalCount; index++) {
       let item = new CJDateItem(
         tempDate,
         (index < preCount ? true : false) || this.startDate.getTime() > tempDate.getTime(),
@@ -333,7 +331,7 @@ export struct VariableCalendar {
       Column() {
         this.CusTopLayout();
         Row() {
-          ForEach(this.weeks, (item: string, index) => {
+          ForEach(this.weeks, (item: string) => {
             Text(item)
               .textAlign(TextAlign.Center)
               .fontColor('#9E9E9E')
@@ -349,7 +347,7 @@ export struct VariableCalendar {
       Column() {
 
         Flex({ wrap: FlexWrap.Wrap }) {
-          ForEach(this.dates, (item: CJDateItem, index: number) => {
+          ForEach(this.dates, (item: CJDateItem) => {
             CalenderCell({
               item: item,
               today: this.today.getTime(),

@@ -74,7 +74,7 @@ const conversationListData: ConversationDataInterface[] = [
     icon: $r('app.media.Ady')
   },
   {
-    name: 'Baiansy',
+    name: 'Mike',
     msg: '在吗',
     time: '星期一',
     icon: $r('app.media.Lily')

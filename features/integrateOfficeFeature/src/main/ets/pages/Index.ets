@@ -16,22 +16,10 @@
 import { scanBarcode, scanCore } from '@kit.ScanKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { BusinessError } from '@kit.BasicServicesKit';
-import { SelectRegionPage } from '../mine/mainPage/SelectRegionPage';
-import { InboxPage } from '../mail/mainPage/InboxPage';
-import { InformationPage } from '../mine/mainPage/InformationPage';
-import { CalendarPage } from '../business/mainPage/CalendarPage';
-import { SignInPage } from '../business/mainPage/SignInPage';
-import { EmailDetail } from '../mail/mainPage/EmailDetail';
-import { EmailPage } from '../mail/mainPage/EmailPage';
-import { ConversationDetail } from '../message/mainPage/ConversationDetail';
-import { PersonalSet } from '../message/mainPage/PersonalSet';
-import { MeetingPublish } from '../message/mainPage/MettingPublish';
-import { CreateChatPage } from '../message/mainPage/CreateChatPage';
-import { ToDoPage } from '../business/mainPage/ToDoPage';
-import { WebPage } from '../business/mainPage/WebPage';
-import { ConversationPage } from '../message/mainPage/ConversationPage';
-import { Email } from '../mail/mainPage/Email';
-import { BusinessPage } from '../business/mainPage/BusinessPage';
+import { SelectRegionPage, InformationPage } from '../mine';
+import { InboxPage, EmailDetail, EmailPage, Email } from '../mail';
+import { CalendarPage, SignInPage, ToDoPage, WebPage, BusinessPage } from '../business';
+import { ConversationDetail, PersonalSet, MeetingPublish, CreateChatPage, ConversationPage } from '../message';
 
 @Entry
 @Component
@@ -120,7 +108,7 @@ struct Index {
       Flex({ direction: FlexDirection.Column, justifyContent: FlexAlign.Center, alignItems: ItemAlign.Center }) {
         Column() {
           Row() {
-            Image($r('app.media.attenion')).width(20).height(20).margin({ left: $r('app.float.padding'), right: 5 });
+            Image($r('app.media.attention_star')).width(20).height(20).margin({ left: $r('app.float.padding'), right: 5 });
             Text(`添加关注`).fontSize(15);
           }
           .width('100%')
@@ -400,18 +388,25 @@ struct Index {
       enableMultiMode: true, // 是否开启多码识别，默认false。
       enableAlbum: true // 是否开启相册，默认true,  此参数只控制默认界面扫码能力中的相册扫码且只支持单码识别。
     };
-    try {
-      scanBarcode.startScanForResult(this.getUIContext().getHostContext(), options)
-        .then((result: scanBarcode.ScanResult) => {
-          // 收到扫码结果后返回
-          // 处理扫码结果
-          this.showScanResult(result);
-        })
-        .catch((error: BusinessError) => {
-          hilog.error(0x0001, this.TAG, 'Promise error: %{public}s', JSON.stringify(error));
-        });
-    } catch (error) {
-      hilog.error(0x0001, this.TAG, 'failReason: %{public}s', JSON.stringify(error));
+    if (canIUse("SystemCapability.Multimedia.Scan.ScanBarcode")) {
+      try {
+        scanBarcode.startScanForResult(this.getUIContext().getHostContext(), options)
+          .then((result: scanBarcode.ScanResult) => {
+            // 收到扫码结果后返回
+            // 处理扫码结果
+            this.showScanResult(result);
+          })
+          .catch((error: BusinessError) => {
+            hilog.error(0x0001, this.TAG, 'Promise error: %{public}s', JSON.stringify(error));
+          });
+      } catch (error) {
+        hilog.error(0x0001, this.TAG, 'failReason: %{public}s', JSON.stringify(error));
+      }
+    } else {
+      this.getUIContext().getPromptAction().showToast({
+        message: '当前设备不支持扫码功能',
+        duration: 3000
+      });
     }
   }
 

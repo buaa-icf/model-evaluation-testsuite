@@ -14,8 +14,8 @@
  */
 
 //邮件
-import LazyDataSource from '../../business/viewModel/LazyDataSource';
-import { PageSearch } from '../../mine/components/PageSearch';
+import { LazyDataSource } from '../../business';
+import { PageSearch } from '../../mine';
 
 export interface EmailInfo {
   sender: string;
@@ -28,9 +28,9 @@ export class EmailInfoParam {
   index: number = 0;
   infoList: LazyDataSource<EmailInfo> = new LazyDataSource();
 
-  constructor(index_: number, infolist_: LazyDataSource<EmailInfo>) {
+  constructor(index_: number, infoList: LazyDataSource<EmailInfo>) {
     this.index = index_;
-    this.infoList = infolist_;
+    this.infoList = infoList;
   }
 }
 
@@ -101,7 +101,6 @@ export struct Email {
       Column() {
         PageSearch();
         List() {
-
           ListItemGroup() {
             LazyForEach(this.infoList, (item: EmailInfo, index: number) => {
               ListItem() {

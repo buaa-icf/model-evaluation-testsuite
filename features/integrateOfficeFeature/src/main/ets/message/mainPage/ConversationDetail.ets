@@ -28,7 +28,11 @@ export struct ConversationDetail {
 
   aboutToAppear(): void {
     let windowStage = AppStorage.get('windowStage') as window.WindowStage;
-    windowStage.getMainWindowSync().getUIContext().setKeyboardAvoidMode(KeyboardAvoidMode.RESIZE);
+    try {
+      windowStage.getMainWindowSync().getUIContext().setKeyboardAvoidMode(KeyboardAvoidMode.RESIZE);
+    } catch (error) {
+      console.error('设置键盘避让模式失败:', error);
+    }
   }
 
   build() {

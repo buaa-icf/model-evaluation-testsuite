@@ -95,19 +95,26 @@ export struct HomeTopSearch {
             enableMultiMode: true, // 是否开启多码识别，默认false。
             enableAlbum: true // 是否开启相册，默认true,  此参数只控制默认界面扫码能力中的相册扫码且只支持单码识别。
           };
-          try {
-            scanBarcode.startScanForResult(this.getUIContext().getHostContext(), options)
-              .then((result: scanBarcode.ScanResult) => {
-                // 收到扫码结果后返回
-                hilog.info(0x0001, this.TAG, 'Promise scan result: %{public}s', JSON.stringify(result));
-                // 处理扫码结果
-                this.showScanResult(result);
-              })
-              .catch((error: BusinessError) => {
-                hilog.error(0x0001, this.TAG, 'Promise error: %{public}s', JSON.stringify(error));
-              });
-          } catch (error) {
-            hilog.error(0x0001, this.TAG, 'failReason: %{public}s', JSON.stringify(error));
+          if (canIUse("SystemCapability.Multimedia.Scan.ScanBarcode")) {
+            try {
+              scanBarcode.startScanForResult(this.getUIContext().getHostContext(), options)
+                .then((result: scanBarcode.ScanResult) => {
+                  // 收到扫码结果后返回
+                  hilog.info(0x0001, this.TAG, 'Promise scan result: %{public}s', JSON.stringify(result));
+                  // 处理扫码结果
+                  this.showScanResult(result);
+                })
+                .catch((error: BusinessError) => {
+                  hilog.error(0x0001, this.TAG, 'Promise error: %{public}s', JSON.stringify(error));
+                });
+            } catch (error) {
+              hilog.error(0x0001, this.TAG, 'failReason: %{public}s', JSON.stringify(error));
+            }
+          } else {
+            this.getUIContext().getPromptAction().showToast({
+              message: '当前设备不支持扫码功能',
+              duration: 3000
+            });
           }
         });
       }.padding(5);

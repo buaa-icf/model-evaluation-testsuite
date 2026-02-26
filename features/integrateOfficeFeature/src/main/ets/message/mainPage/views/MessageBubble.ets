@@ -99,7 +99,7 @@ export struct MessageBubble {
             .margin({ right: '10vp' });
           Text('奶茶')
             .fontSize('12fp')
-            .fontColor('#182431')
+            .fontColor($r('sys.color.font_primary'))
             .textAlign(TextAlign.Start)
             .fontWeight(400);
         }
@@ -107,7 +107,7 @@ export struct MessageBubble {
 
         Text(this.content)
           .fontSize('12fp')
-          .fontColor('#182431')
+          .fontColor($r('sys.color.font_primary'))
           .textAlign(TextAlign.Start)
           .fontWeight(400)
           .margin({ bottom: '8vp' })
@@ -165,7 +165,7 @@ export struct MessageBubble {
         .fontSize(12)
         .fontWeight(400)
         .lineHeight('21vp')
-        .fontColor('#182431')
+        .fontColor($r('sys.color.font_primary'))
         .copyOption(CopyOptions.LocalDevice);
     }
   }

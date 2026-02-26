@@ -48,7 +48,7 @@ export struct EmailPage {
   @State Radio1Check: boolean = false;
 
   @Builder
-  oneline(item: IItem) {
+  oneLine(item: IItem) {
     Row() {
       Text(item.title).width(55);
       TextInput({ text: item.value, placeholder: item.placeholder })
@@ -74,12 +74,12 @@ export struct EmailPage {
         Column() {
           EmailSendNavHeader();
           ForEach(this.itemList, (item: IItem) => {
-            this.oneline(item);
+            this.oneLine(item);
           });
 
           TextArea({ placeholder: '输入正文' })
             .placeholderFont({ size: '16fp' })
-            .fontColor('#182431')
+            .fontColor($r('sys.color.font_primary'))
             .placeholderColor(Color.Gray)
             .height('140vp')
             .fontSize('16fp')

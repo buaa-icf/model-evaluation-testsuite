@@ -125,7 +125,7 @@ export struct CalendarPage {
             .onClick(() => {
               this.pageInfos.pop();
             });
-          Image($r('app.media.kefu'))
+          Image($r('app.media.service'))
             .width(this.imageWH)
             .height(this.imageWH)
             .fillColor(Color.White);

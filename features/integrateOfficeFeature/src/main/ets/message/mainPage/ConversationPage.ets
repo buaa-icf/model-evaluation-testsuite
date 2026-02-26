@@ -15,8 +15,8 @@
 
 import { ConversationDataInterface, conversationListData } from '../viewModel/ConversationViewModel';
 import { ConversationItem } from './views/conversation/ConversationItem';
-import LazyDataSource from '../../business/viewModel/LazyDataSource';
-import { PageSearch } from '../../mine/components/PageSearch';
+import { LazyDataSource } from '../../business';
+import { PageSearch } from '../../mine';
 
 @Component
 export struct ConversationPage {
