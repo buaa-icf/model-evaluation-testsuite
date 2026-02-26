@@ -13,10 +13,10 @@
  * limitations under the License.
  */
 
-import { FoodCategory } from '../feature_food/components/FoodCategory';
-import { HomeComponent } from '../feature_home/components/HomeComponent';
-import { MineComponent } from '../feature_mine/components/MineComponent';
-import { PageOrderList } from '../feature_order/components/PageOrderList';
+import { FoodCategory } from '../food';
+import { HomeComponent } from '../home';
+import { MineComponent } from '../mine';
+import { PageOrderList } from '../order';
 
 @Observed
 class TabModel {
@@ -38,9 +38,9 @@ export function MainPageBuilder() {
   MainPage();
 }
 
-@Component
 @Entry
-export struct MainPage {
+@Component
+struct MainPage {
   @StorageLink('selectedIndex') selectedIndex: number = 0;
   @State isFoodCategoryOnShow: boolean = false;
   bottomRectHeight: string = AppStorage.get<number>('bottomRectHeight') + 'px';

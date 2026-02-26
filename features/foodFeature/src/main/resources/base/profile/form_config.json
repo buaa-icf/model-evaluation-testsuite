@@ -2,8 +2,8 @@
   "forms": [
     {
       "name": "FoodDemo",
-      "displayName": "$string:FoodDemo_display_name",
-      "description": "$string:FoodDemo_desc",
+      "displayName": "$string:Food_demo_display_name",
+      "description": "$string:Food_demo_desc",
       "src": "./ets/pages/FoodCard.ets",
       "uiSyntax": "arkts",
       "window": {

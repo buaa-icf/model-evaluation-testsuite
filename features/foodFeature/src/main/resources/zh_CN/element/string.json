@@ -5,27 +5,27 @@
       "value": "模块描述"
     },
     {
-      "name": "FoodfeatureAbility_desc",
+      "name": "food_feature_ability_desc",
       "value": "description"
     },
     {
-      "name": "FoodfeatureAbility_label",
+      "name": "food_feature_ability_label",
       "value": "餐饮店"
     },
     {
-      "name": "foodformability_desc",
+      "name": "food_form_ability_desc",
       "value": "form_description"
     },
     {
-      "name": "foodformability_label",
+      "name": "food_form_ability_label",
       "value": "form_label"
     },
     {
-      "name": "FoodDemo_desc",
+      "name": "Food_demo_desc",
       "value": "This is a service widget."
     },
     {
-      "name": "FoodDemo_display_name",
+      "name": "Food_demo_display_name",
       "value": "FoodDemo"
     },
     {
@@ -35,6 +35,14 @@
     {
       "name": "page_show",
       "value": "page from package"
+    },
+    {
+      "name": "shared_desc",
+      "value": "description"
+    },
+    {
+      "name": "data_is_null_msg",
+      "value": "数据为空，请重新填写数据！"
     }
   ]
 }

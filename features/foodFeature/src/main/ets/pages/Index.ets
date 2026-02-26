@@ -13,9 +13,7 @@
  * limitations under the License.
  */
 
-import { NavRouterMap } from '../router_manage/commons/NavRouterMap';
-import { RouterModule } from '../router_manage/models/RouterModule';
-import { NavStackMap } from '../router_manage/commons/NavStackMap';
+import { NavRouterMap, RouterModule, NavStackMap } from '../routerManage';
 
 @Entry
 @Component

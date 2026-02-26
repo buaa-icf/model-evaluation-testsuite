@@ -10,7 +10,7 @@
     },
     {
       "name": "PageFoodDetail",
-      "pageSourceFile": "src/main/ets/feature_food/pages/PageFoodDetail.ets",
+      "pageSourceFile": "src/main/ets/food/pages/PageFoodDetail.ets",
       "buildFunction": "PageFoodDetailBuilder",
       "data": {
         "description": "this is PageFoodDetail"
@@ -18,7 +18,7 @@
     },
     {
       "name": "PageTakeOut",
-      "pageSourceFile": "src/main/ets/feature_home/pages/PageTakeOut.ets",
+      "pageSourceFile": "src/main/ets/home/pages/PageTakeOut.ets",
       "buildFunction": "PageTakeOutBuilder",
       "data": {
         "description": "this is PageTakeOut"
@@ -26,7 +26,7 @@
     },
     {
       "name": "PageAddAddress",
-      "pageSourceFile": "src/main/ets/feature_home/pages/PageAddAddress.ets",
+      "pageSourceFile": "src/main/ets/home/pages/PageAddAddress.ets",
       "buildFunction": "PageAddAddressBuilder",
       "data": {
         "description": "this is PageAddAddress"
@@ -34,7 +34,7 @@
     },
     {
       "name": "PageShopList",
-      "pageSourceFile": "src/main/ets/feature_map/pages/PageShopList.ets",
+      "pageSourceFile": "src/main/ets/map/pages/PageShopList.ets",
       "buildFunction": "PageShopListBuilder",
       "data": {
         "description": "this is PageShopList"
@@ -42,7 +42,7 @@
     },
     {
       "name": "PageOrderPreview",
-      "pageSourceFile": "src/main/ets/feature_order/pages/PageOrderPreview.ets",
+      "pageSourceFile": "src/main/ets/order/pages/PageOrderPreview.ets",
       "buildFunction": "PageOrderPreviewBuilder",
       "data": {
         "description": "this is PageOrderPreview"

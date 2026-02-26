@@ -17,8 +17,8 @@
       {
         "name": "FoodFeatureAbility",
         "srcEntry": "./ets/entryability/EntryAbility.ets",
-        "description": "$string:FoodfeatureAbility_desc",
-        "label": "$string:FoodfeatureAbility_label",
+        "description": "$string:food_feature_ability_desc",
+        "label": "$string:food_feature_ability_label",
         "startWindowIcon": "$media:startIcon",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,
@@ -37,9 +37,9 @@
     "extensionAbilities": [
       {
         "name": "FoodFormAbility",
-        "srcEntry": "./ets/foodformability/FoodFormAbility.ets",
-        "label": "$string:foodformability_label",
-        "description": "$string:foodformability_desc",
+        "srcEntry": "./ets/entryformability/EntryFormAbility.ets",
+        "label": "$string:food_form_ability_label",
+        "description": "$string:food_form_ability_desc",
         "type": "form",
         "metadata": [
           {

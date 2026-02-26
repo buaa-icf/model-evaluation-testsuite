@@ -5,27 +5,27 @@
       "value": "module description"
     },
     {
-      "name": "FoodfeatureAbility_desc",
+      "name": "food_feature_ability_desc",
       "value": "description"
     },
     {
-      "name": "FoodfeatureAbility_label",
+      "name": "food_feature_ability_label",
       "value": "餐饮店"
     },
     {
-      "name": "foodformability_desc",
+      "name": "food_form_ability_desc",
       "value": "form_description"
     },
     {
-      "name": "foodformability_label",
+      "name": "food_form_ability_label",
       "value": "form_label"
     },
     {
-      "name": "FoodDemo_desc",
+      "name": "Food_demo_desc",
       "value": "This is a service widget."
     },
     {
-      "name": "FoodDemo_display_name",
+      "name": "Food_demo_display_name",
       "value": "FoodDemo"
     },
     {
