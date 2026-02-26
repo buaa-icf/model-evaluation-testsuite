@@ -13,8 +13,7 @@
  * limitations under the License.
  */
 
-import { ResManager } from '../../basic/resources/ResManager';
-import { StyleConstants } from '../../basic/constants/StyleConstants';
+import { ResManager, StyleConstants } from '../../basic';
 import { MineOnlineTestModel } from '../viewmodel/MineOnlineTestModel';
 import { testList } from '../viewmodel/MineLocalData';
 
@@ -70,7 +69,7 @@ export struct MineOnlineTestPage {
           bottom: { anchor: '__container__', align: VerticalAlign.Bottom },
         })
         .fontWeight(FontWeight.Normal)
-        .fontColor('aaaaaa')
+        .fontColor('#aaaaaa')
         .fontSize(12)
         .id('timer')
         .offset({
@@ -84,7 +83,7 @@ export struct MineOnlineTestPage {
           right: { anchor: '__container__', align: HorizontalAlign.End },
         })
         .fontWeight(FontWeight.Normal)
-        .fontColor('aaaaaa')
+        .fontColor('#aaaaaa')
         .fontSize(12)
         .id('nums')
         .offset({

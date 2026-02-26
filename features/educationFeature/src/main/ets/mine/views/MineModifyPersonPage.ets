@@ -13,11 +13,10 @@
  * limitations under the License.
  */
 
-import { ResManager } from '../../basic/resources/ResManager';
-import { StyleConstants } from '../../basic/constants/StyleConstants';
+import { ResManager, StyleConstants } from '../../basic';
 
 @Component
-export struct MineModiPersonPage {
+export struct MineModifyPersonPage {
   districtTownSelected: number[] = []; //所在区镇所选索引
   @State phone: string = '';
   @State name: string = '';
@@ -33,14 +32,14 @@ export struct MineModiPersonPage {
   districtTownList: string[] = ['杭州市', '宁波市', '温州市'];
   pathStack: NavPathStack = AppStorage.get('pathStack') as NavPathStack;
 
-  onConfirm(selectedValues: string[], selectedindexs: number[]) {
+  onConfirm(selectedValues: string[], selectedIndex: number[]) {
     if (selectedValues?.length === 0) {
       let arr = ['辽宁省', '沈阳市', '沈河区'];
       this.districtTown = arr.join(' ');
       this.districtTownSelected = [0, 0, 0];
     } else {
       this.districtTown = (selectedValues as string[])?.join(' ');
-      this.districtTownSelected = selectedindexs;
+      this.districtTownSelected = selectedIndex;
     }
   }
 
@@ -334,7 +333,7 @@ export struct MineModiPersonPage {
 
 @Extend(TextInput)
 function textBgColorStyle() {
-  .backgroundColor('eeeeeeee');
+  .backgroundColor('#eeeeee');
 }
 
 @Extend(Row)
@@ -356,6 +355,6 @@ function listItemStyle() {
 }
 
 @Builder
-export function MineModiPersonPageBuilder() {
-  MineModiPersonPage();
+export function MineModifyPersonPageBuilder() {
+  MineModifyPersonPage();
 }

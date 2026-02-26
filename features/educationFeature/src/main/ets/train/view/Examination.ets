@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import TrainConstants from '../common/constants/TrainConstants';
+import TrainConstants from '../constants/TrainConstants';
 import { ExaminationInfo, ExaminationList } from '../viewmodel/TrainInfoModel';
 import { ItemRestriction, SegmentButton, SegmentButtonOptions, SegmentButtonTextItem } from '@kit.ArkUI';
 
@@ -122,6 +122,6 @@ export struct ExaminationComponent {
     .borderRadius(this.getUIContext().px2vp(12 * 3.5));
   }
 
-  private onClickItem = () => {
+  public onClickItem = () => {
   };
 }

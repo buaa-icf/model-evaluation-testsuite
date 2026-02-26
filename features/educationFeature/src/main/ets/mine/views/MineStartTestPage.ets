@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { StyleConstants } from '../../basic/constants/StyleConstants';
+import { StyleConstants } from '../../basic';
 import { ERROR_MODELS } from '../viewmodel/MineLocalData';
 import { AnswerModel, MineErrorModel } from '../viewmodel/MineErrorModel';
 import { LogoutDialog } from './LogoutDialog';
@@ -114,7 +114,7 @@ export struct MineStartTestPage {
               .format(this.format)
               .fontColor(Color.Black)
               .fontSize(30)
-              .onTimer((utc: number, elapsedTime: number) => {
+              .onTimer((_utc: number, elapsedTime: number) => {
                 this.elapsedTime = this.count - elapsedTime * 1000;
                 if (elapsedTime * 1000 === this.count) {
                   //倒计时结束
@@ -246,7 +246,7 @@ export struct MineStartTestPage {
       }.width(StyleConstants.FULL_WIDTH)
       .height(StyleConstants.FULL_HEIGHT);
     }
-    .title('考试标题xxxxx')
+    .title('考试标题')
     .backgroundColor('#F1F3F5')
     .padding({
       top: this.getUIContext().px2vp(this.topRectHeight),

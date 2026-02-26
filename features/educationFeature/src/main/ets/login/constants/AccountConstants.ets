@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { AccountTable } from '../../viewmodel/ConstantsInterface';
+import { AccountTable } from '../viewmodel/ConstantsInterface';
 import { relationalStore } from '@kit.ArkData';
 
 /**

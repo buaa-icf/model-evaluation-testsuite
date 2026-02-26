@@ -15,9 +15,7 @@
 
 import { MineSetListModel } from '../viewmodel/MineSetListModel';
 import { setListModels } from '../viewmodel/MineLocalData';
-import Logger from '../../basic/utils/Logger';
-import { ResManager } from '../../basic/resources/ResManager';
-import { StyleConstants } from '../../basic/constants/StyleConstants';
+import { Logger, ResManager, StyleConstants } from '../../basic';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { LogoutDialog } from './LogoutDialog';
 import fs from '@ohos.file.fs';
@@ -101,6 +99,8 @@ export struct MineSetPage {
           Logger.error(TAG, `failed to clear cache,message is ${(e as BusinessError).message}`);
         }
       }
+    }).catch((err: BusinessError) => {
+      Logger.error(TAG, `failed to list cache files,message is ${err.message}`);
     });
   }
 

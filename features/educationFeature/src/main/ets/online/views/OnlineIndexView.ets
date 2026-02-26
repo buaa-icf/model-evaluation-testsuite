@@ -13,8 +13,7 @@
  * limitations under the License.
  */
 
-import { ResManager } from '../../basic/resources/ResManager';
-import { StyleConstants } from '../../basic/constants/StyleConstants';
+import { ResManager, StyleConstants } from '../../basic';
 import { OnlineListModel } from '../viewmodel/OnlineListModel';
 import { onlineList } from '../viewmodel/OnlineLocalData';
 

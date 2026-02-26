@@ -15,7 +15,7 @@
 
 import { common } from '@kit.AbilityKit';
 import { industryTypeList } from '../viewmodel/AccountInfo';
-import { AccountCommonConstants } from '../common/constants/AccountConstants';
+import { AccountCommonConstants } from '../constants/AccountConstants';
 import DistrictTownDialog from '../dialog/DistrictTownDialog';
 
 
@@ -44,8 +44,8 @@ export struct RegisterView {
         cancel: () => {
           this.onCancel();
         },
-        confirm: (selectedValues: string[], selectedindexs: number[]) => {
-          this.onConfirm(selectedValues, selectedindexs);
+        confirm: (selectedValues: string[], selectedIndex: number[]) => {
+          this.onConfirm(selectedValues, selectedIndex);
         },
         selected: this.districtTownSelected
       }),
@@ -58,13 +58,11 @@ export struct RegisterView {
 
   async aboutToAppear() {
     //页面防止截屏
-    let myWindow = this.context.windowStage.getMainWindowSync();
-    myWindow.setWindowPrivacyMode(true);
+    this.setWindowPrivacy()
   }
 
   aboutToDisappear(): void {
-    let myWindow = this.context.windowStage.getMainWindowSync();
-    myWindow.setWindowPrivacyMode(false);
+    this.setWindowPrivacy(false)
   }
 
   onCancel() {
@@ -83,6 +81,18 @@ export struct RegisterView {
     }
   }
 
+  setWindowPrivacy(isPrivacyMode: boolean = true): void {
+    try {
+      let myWindow = this.context.windowStage.getMainWindowSync();
+      myWindow.setWindowPrivacyMode(isPrivacyMode).catch((err: BusinessError) => {
+        // 设置窗口隐私模式失败，记录错误信息
+        console.error('设置窗口隐私模式失败:', err);
+      });
+    } catch (err) {
+      // 获取主窗口失败，记录错误信息
+      console.error('获取主窗口失败:', err);
+    }
+  }
   build() {
     Row() {
       NavDestination() {
@@ -505,9 +515,9 @@ function blueTextStyle() {
 }
 
 function isRegisterClickable(phone: string, verifyCode: string, password: string, confirmPassword: string, name: string,
-  idCard: string, districtTown: string, company: string, industryType: string, isAggree: boolean): boolean {
+  idCard: string, districtTown: string, company: string, industryType: string, isAgree: boolean): boolean {
   return phone !== '' && verifyCode !== '' && password !== '' && confirmPassword !== '' && name !== '' &&
-    idCard !== '' && districtTown !== '' && company !== '' && industryType !== '' && isAggree;
+    idCard !== '' && districtTown !== '' && company !== '' && industryType !== '' && isAgree;
 }
 
 @Builder

@@ -237,27 +237,27 @@
       "value": "设置"
     },
     {
-      "name": "mine_set_grxx",
+      "name": "mine_set_info",
       "value": "信息修改"
     },
     {
-      "name": "mine_set_xgmm",
+      "name": "mine_set_password",
       "value": "修改密码"
     },
     {
-      "name": "mine_set_ysxy",
+      "name": "mine_set_privacy",
       "value": "隐私协议"
     },
     {
-      "name": "mine_set_qchc",
+      "name": "mine_clear_cache",
       "value": "清除缓存"
     },
     {
-      "name": "mine_set_zxzh",
+      "name": "mine_deregister_account",
       "value": "注销账号"
     },
     {
-      "name": "mine_set_tcdl",
+      "name": "mine_logout",
       "value": "退出登录"
     },
     {

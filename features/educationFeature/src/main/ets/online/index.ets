@@ -12,7 +12,4 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-
-export function add(a: number, b: number) {
-  return a + b;
-}
+export { OnlineIndex as OnlineIndexView } from './views/OnlineIndexView';

@@ -14,7 +14,7 @@
  *
  */
 
-import { ResManager } from '../../basic/resources/ResManager';
+import { ResManager } from '../../basic';
 import { ERROR_MODELS } from '../viewmodel/MineLocalData';
 import { MineErrorModel } from '../viewmodel/MineErrorModel';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -30,7 +30,7 @@ export struct MineErrorPage {
       Flex({ direction: FlexDirection.Row, justifyContent: FlexAlign.SpaceBetween }) {
         Text($r('app.string.question'))
           .fontWeight(FontWeight.Normal)
-          .fontColor('#ffffff')
+          .fontColor($r('sys.color.white'))
           .width(80)
           .height(25)
           .borderRadius(5)

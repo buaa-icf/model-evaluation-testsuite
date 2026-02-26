@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import TrainConstants from '../common/constants/TrainConstants';
+import TrainConstants from '../constants/TrainConstants';
 import { IntroInfoEnum, IntroObj } from '../viewmodel/TrainInfoModel';
 
 interface ListItemType {

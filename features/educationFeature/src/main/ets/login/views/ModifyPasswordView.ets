@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { ResManager } from '../common/resources/ResManager';
+import { ResManager } from '../resources/ResManager';
 import { StyleConstants } from '../constants/StyleConstants';
 import { common } from '@kit.AbilityKit';
 
@@ -26,13 +26,24 @@ export struct ModifyPasswordView {
 
   async aboutToAppear() {
     //页面防止截屏
-    let myWindow = this.context.windowStage.getMainWindowSync();
-    myWindow.setWindowPrivacyMode(true);
+    this.setWindowPrivacy()
   }
 
   aboutToDisappear(): void {
-    let myWindow = this.context.windowStage.getMainWindowSync();
-    myWindow.setWindowPrivacyMode(false);
+    this.setWindowPrivacy(false)
+  }
+
+  setWindowPrivacy(isPrivacyMode: boolean = true): void {
+    try {
+      let myWindow = this.context.windowStage.getMainWindowSync();
+      myWindow.setWindowPrivacyMode(isPrivacyMode).catch((err: BusinessError) => {
+        // 设置窗口隐私模式失败，记录错误信息
+        console.error('设置窗口隐私模式失败:', err);
+      });
+    } catch (err) {
+      // 获取主窗口失败，记录错误信息
+      console.error('获取主窗口失败:', err);
+    }
   }
 
   build() {

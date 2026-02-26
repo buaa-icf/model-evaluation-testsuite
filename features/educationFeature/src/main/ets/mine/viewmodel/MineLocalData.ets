@@ -23,34 +23,34 @@ import { MineErrorModel } from './MineErrorModel';
 const setListModels: MineSetListModel[][] = [
   [
     new MineSetListModel(
-      $r('app.string.mine_set_grxx'),
+      $r('app.string.mine_set_info'),
       '0',
-      'MineModiPersonPage'
+      'MineModifyPersonPage'
     ),
     new MineSetListModel(
-      $r('app.string.mine_set_xgmm'),
+      $r('app.string.mine_set_password'),
       '1',
       'ModifyPasswordView'
     ),
   ],
   [
     new MineSetListModel(
-      $r('app.string.mine_set_ysxy'),
+      $r('app.string.mine_set_privacy'),
       '2',
       'PolicyAgreement'
     ),
     new MineSetListModel(
-      $r('app.string.mine_set_qchc'),
+      $r('app.string.mine_clear_cache'),
       '3',
       '/clear'
     ),
     new MineSetListModel(
-      $r('app.string.mine_set_zxzh'),
+      $r('app.string.mine_deregister_account'),
       '4',
       'LogoutView'
     ),
     new MineSetListModel(
-      $r('app.string.mine_set_tcdl'),
+      $r('app.string.mine_logout'),
       '5',
       '/logout'
     ),

@@ -13,10 +13,8 @@
  * limitations under the License.
  */
 
-import { ResManager } from '../../basic/resources/ResManager';
-import { StyleConstants } from '../../basic/constants/StyleConstants';
-import { TrainList } from '../../train/viewmodel/TrainInfoModel';
-import { TrainListPage } from '../../train/view/TrainListPage';
+import { ResManager, StyleConstants } from '../../basic';
+import { TrainList, TrainListPage } from '../../train';
 
 @Component
 export struct MineTrainPage {

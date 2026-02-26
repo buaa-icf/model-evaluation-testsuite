@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { ResManager } from '../common/resources/ResManager';
+import { ResManager } from '../resources/ResManager';
 
 @Component
 struct LogoutNextView {
@@ -44,7 +44,7 @@ struct LogoutNextView {
               .height('40vp')
               .backgroundColor(Color.White)
               .borderWidth(1)
-              .borderColor('eeeeee')
+              .borderColor('#eeeeee')
               .borderRadius(5);
             Button('获取验证码', { type: ButtonType.Normal, stateEffect: true })
               .width('25%')

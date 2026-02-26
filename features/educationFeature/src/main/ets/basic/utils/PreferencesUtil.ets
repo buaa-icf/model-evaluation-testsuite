@@ -55,15 +55,20 @@ class PreferencesUtil {
   }
 
   //删除指定key
-  async deletePreferenceskey(name: string, key: string) {
+  async deletePreferencesKey(name: string, key: string) {
     if (!this.preMap.has(name)) {
       return;
     }
     let pref = this.preMap.get(name) as dataPreferences.Preferences;
-    //删除
-    pref.deleteSync(key);
-    //刷盘
-    await pref.flush();
+    try {
+      //删除
+      pref.deleteSync(key);
+      //刷盘
+      await pref.flush();
+    } catch (error) {
+      Logger.error(TAG, `failed to delete/flash preference,message is ${(error as BusinessError).message}`);
+    }
+
   }
 }
 

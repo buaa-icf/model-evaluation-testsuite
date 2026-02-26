@@ -15,7 +15,7 @@
 
 import media from '@ohos.multimedia.media';
 import { BusinessError } from '@ohos.base';
-import Logger from '../../basic/utils/Logger';
+import { Logger } from '../../basic';
 
 const TAG = '[VideoPlayer]';
 
@@ -56,7 +56,9 @@ export struct AVPlayerDemo {
       this.avPlayer.off('seekDone');
       this.avPlayer.off('error');
       this.avPlayer.off('stateChange');
-      this.avPlayer.release();
+      this.avPlayer.release().catch(() => {
+        Logger.error(TAG, 'Failed to release avplayer.');
+      });
     }
   }
 
@@ -267,7 +269,9 @@ export struct AVPlayerDemo {
 
     // error回调监听函数,当avPlayer在操作过程中出现错误时调用 reset接口触发重置流程
     avPlayer.on('error', () => {
-      avPlayer.reset(); // 调用reset重置资源，触发idle状态
+      avPlayer.reset().catch((error: BusinessError) => {
+        Logger.error(TAG, `Failed to reset avplayer.Cause:${error.message}`);
+      }); // 调用reset重置资源，触发idle状态
     });
 
     // 状态机变化回调函数
@@ -283,7 +287,9 @@ export struct AVPlayerDemo {
         case 'initialized': // avplayer 设置播放源后触发该状态上报
           this.reset();
           avPlayer.surfaceId = this.surfaceID;
-          avPlayer.prepare();
+          avPlayer.prepare().catch((error: BusinessError) => {
+            Logger.error(TAG, `Failed to perpare avplayer.Cause:${error.message}`);
+          });
           break;
         case 'prepared': // prepare调用成功后上报该状态机
           this.flag = true;
@@ -293,7 +299,9 @@ export struct AVPlayerDemo {
           avPlayer.seek(1, media.SeekMode.SEEK_PREV_SYNC);
           avPlayer.videoScaleType = media.VideoScaleType.VIDEO_SCALE_TYPE_FIT;
           this.curSpeedIdx = 1;
-          avPlayer.play();
+          avPlayer.play().catch((error: BusinessError) => {
+            Logger.error(TAG, `Failed to play avplayer.Cause:${error.message}`);
+          });
           break;
         case 'playing': // play成功调用后触发该状态机上报
           this.isPlay = true;
@@ -342,25 +350,34 @@ export struct AVPlayerDemo {
       this.currentStringTime = '00:00';
       this.avPlayer.seek(1, media.SeekMode.SEEK_PREV_SYNC);
     }
-    this.avPlayer.play();
+    this.avPlayer.play().catch((error: BusinessError) => {
+      Logger.error(TAG, `Failed to play avplayer.Cause:${error.message}`);
+    });
+
   }
 
   iconOnclick() {
     if (this.isPlay === true) {
-      this.avPlayer?.pause();
+      this.avPlayer?.pause().catch((error: BusinessError) => {
+        Logger.error(TAG, `Failed to pause avplayer.Cause:${error.message}`);
+      });
       this.isPlay = false;
       this.isOpacity = false;
       return;
     }
     if (this.flag === true) {
-      this.avPlayer?.play();
+      this.avPlayer?.play().catch((error: BusinessError) => {
+        Logger.error(TAG, `Failed to play avplayer.Cause:${error.message}`);
+      });
       this.isPlay = true;
       this.isOpacity = true;
     } else {
       // The scheduled task determines whether the video loading is complete.
       let intervalFlag = setInterval(() => {
         if (this.flag === true) {
-          this.avPlayer?.play();
+          this.avPlayer?.play().catch((error: BusinessError) => {
+            Logger.error(TAG, `Failed to play avplayer.Cause:${error.message}`);
+          });
           this.isPlay = true;
           this.isOpacity = true;
           clearInterval(intervalFlag);
@@ -413,7 +430,9 @@ export struct AVPlayerDemo {
     if (this.avPlayer) {
       if (this.isPlay) {
         this.isPlay = false;
-        this.avPlayer.pause();
+        this.avPlayer.pause().catch((error: BusinessError) => {
+          Logger.error(TAG, `Failed to pause avplayer.Cause:${error.message}`);
+        });
       } else {
         this.play();
       }
@@ -460,15 +479,21 @@ export struct AVPlayerDemo {
       this.currentIndex = 0;
     }
     if (this.avPlayer) {
-      this.avPlayer.reset();
+      this.avPlayer.reset().catch((error: BusinessError) => {
+        Logger.error(TAG, `Failed to reset avplayer.Cause:${error.message}`);
+      });
     }
   }
 
   stopPlay() {
     if (this.avPlayer) {
-      this.avPlayer.stop();
+      this.avPlayer.stop().catch((error: BusinessError) => {
+        Logger.error(TAG, `Failed to stop avplayer.Cause:${error.message}`);
+      });
       this.reset();
-      this.avPlayer.reset();
+      this.avPlayer.reset().catch((error: BusinessError) => {
+        Logger.error(TAG, `Failed to reset avplayer.Cause:${error.message}`);
+      });
       this.avPlayer.seek(1, media.SeekMode.SEEK_NEXT_SYNC);
     }
   }

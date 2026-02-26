@@ -12,11 +12,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-
-import {TrainPage} from '../train/pages/Index';
-import { MinePage } from '../mine/views/MinePage';
-import { OnlineIndex as OnlineIndexView } from '../online/views/OnlineIndexView';
-import { HomeView } from '../home/views/HomeView';
+  
+import { TrainPage } from '../train';
+import { MinePage } from '../mine';
+import { OnlineIndexView } from '../online';
+import { HomeView } from '../home';
 import { CustomTabBar } from './Tab';
 
 @Entry

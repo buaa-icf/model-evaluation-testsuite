@@ -78,7 +78,7 @@ export struct HomeView {
             top: $r('app.float.scroll_margin_top')
           })
           .scrollBar(BarState.Off)
-          .onWillScroll((xOffset: number, yOffset: number) => {
+          .onWillScroll((_xOffset: number, yOffset: number) => {
             this.offsetValue = this.offsetValue - yOffset;
             if (this.offsetValue > 0) {
               this.offsetValue = 0;
@@ -150,7 +150,10 @@ export struct HomeView {
           .backgroundColor($r('app.color.business_background'))
           .onClick(() => {
             let pathInfo: NavPathInfo = new NavPathInfo('IconPage', '');
-            this.pathStack.pushDestination(pathInfo, true);
+            this.pathStack.pushDestination(pathInfo, true).catch((err: BusinessError) => {
+              // 处理导航错误，例如显示错误提示或重定向到错误页面
+              console.error(`Navigation to the target page failed, error: ${err.message}`);
+            });
           });
         }
       }, (item: BusinessInfo, index: number) => index + JSON.stringify(item));

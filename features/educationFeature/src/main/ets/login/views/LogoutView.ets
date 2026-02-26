@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { ResManager } from '../common/resources/ResManager';
+import { ResManager } from '../resources/ResManager';
 
 
 @Component

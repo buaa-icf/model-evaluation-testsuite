@@ -76,9 +76,9 @@
       "buildFunction": "MineTrainPageBuilder"
     },
     {
-      "name": "MineModiPersonPage",
-      "pageSourceFile": "src/main/ets/mine/views/MineModiPersonPage.ets",
-      "buildFunction": "MineModiPersonPageBuilder"
+      "name": "MineModifyPersonPage",
+      "pageSourceFile": "src/main/ets/mine/views/MineModifyPersonPage.ets",
+      "buildFunction": "MineModifyPersonPageBuilder"
     },
     {
       "name": "MineStartTestPage",

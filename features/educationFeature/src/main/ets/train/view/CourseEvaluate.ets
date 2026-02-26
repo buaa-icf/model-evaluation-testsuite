@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import TrainConstants from '../common/constants/TrainConstants';
+import TrainConstants from '../constants/TrainConstants';
 import { CourseEvaluateInfo, CourseEvaluateList } from '../viewmodel/TrainInfoModel';
 
 @Component

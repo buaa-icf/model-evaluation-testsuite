@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { AccountCommonConstants } from '../common/constants/AccountConstants';
+import { AccountCommonConstants } from '../constants/AccountConstants';
 
 @Preview
 @CustomDialog

@@ -12,7 +12,12 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+export { TrainPage } from './pages/Index';
 
-export function add(a: number, b: number) {
-  return a + b;
-}
+export { TrainListPage } from './view/TrainListPage';
+
+export { TrainList } from './viewmodel/TrainInfoModel';
+
+export { NavInfo } from './viewmodel/NavInfoModel';
+
+export { IdInfo } from './viewmodel/NavInfoModel';

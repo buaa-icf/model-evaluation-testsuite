@@ -13,8 +13,7 @@
  * limitations under the License.
  */
 
-import { TrainList } from '../../train/viewmodel/TrainInfoModel';
-import { TrainListPage } from '../../train/view/TrainListPage';
+import { TrainList, TrainListPage } from '../../train';
 
 @Component
 export struct SecondView {

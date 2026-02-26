@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import TrainConstants from '../common/constants/TrainConstants';
+import TrainConstants from '../constants/TrainConstants';
 import { TrainInfo, TrainList } from '../viewmodel/TrainInfoModel';
 import { IntroductionComponent } from '../view/Introduction';
 import { ExaminationComponent } from '../view/Examination';
@@ -190,7 +190,7 @@ export struct TrainDetailPage {
       .width(TrainConstants.FULL_WIDTH)
       .height(TrainConstants.FULL_HEIGHT);
     }
-    .backgroundColor('#F1F3F5')
+    .backgroundColor($r('sys.color.point_color_checked'))
     .title(this.title)
     .padding({ top: this.getUIContext().px2vp(this.topRectHeight) })
     .onReady((ctx: NavDestinationContext) => {

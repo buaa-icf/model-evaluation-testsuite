@@ -39,34 +39,37 @@ export default class EntryAbility extends UIAbility {
       }
       hilog.info(DOMAIN, 'testTag', 'Succeeded in loading the content.');
     });
-    let windowClass: window.Window = windowStage.getMainWindowSync();
+    try {
+      let windowClass: window.Window = windowStage.getMainWindowSync();
+      let isLayoutFullScreen = true;
+      windowClass.setWindowLayoutFullScreen(isLayoutFullScreen).then(() => {
+        hilog.info(DOMAIN, 'testTag', 'Succeeded in setting the window layout to full-screen mode.');
+      }).catch((err: BusinessError) => {
+        hilog.error(DOMAIN, 'testTag',
+          'Failed to set the window layout to full-screen mode. Cause:' + JSON.stringify(err));
+      });
 
-    let isLayoutFullScreen = true;
-    windowClass.setWindowLayoutFullScreen(isLayoutFullScreen).then(() => {
-      hilog.info(DOMAIN, 'testTag', 'Succeeded in setting the window layout to full-screen mode.');
-    }).catch((err: BusinessError) => {
-      hilog.error(DOMAIN, 'testTag',
-        'Failed to set the window layout to full-screen mode. Cause:' + JSON.stringify(err));
-    });
+      let type = window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR;
+      let avoidArea = windowClass.getWindowAvoidArea(type);
+      let bottomRectHeight = avoidArea.bottomRect.height;
+      AppStorage.setOrCreate('bottomRectHeight', bottomRectHeight);
 
-    let type = window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR;
-    let avoidArea = windowClass.getWindowAvoidArea(type);
-    let bottomRectHeight = avoidArea.bottomRect.height;
-    AppStorage.setOrCreate('bottomRectHeight', bottomRectHeight);
-
-    type = window.AvoidAreaType.TYPE_SYSTEM;
-    avoidArea = windowClass.getWindowAvoidArea(type);
-    let topRectHeight = avoidArea.topRect.height;
-    AppStorage.setOrCreate('topRectHeight', topRectHeight);
-    windowClass.on('avoidAreaChange', (data) => {
-      if (data.type === window.AvoidAreaType.TYPE_SYSTEM) {
-        let topRectHeight = data.area.topRect.height;
-        AppStorage.setOrCreate('topRectHeight', topRectHeight);
-      } else if (data.type === window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR) {
-        let bottomRectHeight = data.area.bottomRect.height;
-        AppStorage.setOrCreate('bottomRectHeight', bottomRectHeight);
-      }
-    });
+      type = window.AvoidAreaType.TYPE_SYSTEM;
+      avoidArea = windowClass.getWindowAvoidArea(type);
+      let topRectHeight = avoidArea.topRect.height;
+      AppStorage.setOrCreate('topRectHeight', topRectHeight);
+      windowClass.on('avoidAreaChange', (data) => {
+        if (data.type === window.AvoidAreaType.TYPE_SYSTEM) {
+          let topRectHeight = data.area.topRect.height;
+          AppStorage.setOrCreate('topRectHeight', topRectHeight);
+        } else if (data.type === window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR) {
+          let bottomRectHeight = data.area.bottomRect.height;
+          AppStorage.setOrCreate('bottomRectHeight', bottomRectHeight);
+        }
+      });
+    } catch (error) {
+      hilog.error(DOMAIN, 'testTag', 'Failed to set window layout or get avoid area. Cause: %{public}s', error.message);
+    }
   }
 
   onWindowStageDestroy(): void {

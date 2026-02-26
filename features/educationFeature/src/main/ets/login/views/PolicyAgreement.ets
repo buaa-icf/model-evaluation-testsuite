@@ -14,7 +14,7 @@
  */
 
 import web_webview from '@ohos.web.webview';
-import { ResManager } from '../common/resources/ResManager';
+import { ResManager } from '../resources/ResManager';
 
 @Component
 export struct PolicyAgreement {
