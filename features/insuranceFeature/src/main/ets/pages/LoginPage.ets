@@ -16,8 +16,8 @@
  */
 
 import common from '@ohos.app.ability.common'
-import { WindowUtils } from '../commons/basic/utils/WindowUtils'
-import { LoginComponent } from '../account/components/LoginComponent'
+import { WindowUtils } from '../commons'
+import { LoginComponent } from '../account'
 
 @Entry
 @Component

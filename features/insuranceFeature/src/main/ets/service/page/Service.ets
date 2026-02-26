@@ -15,8 +15,7 @@
  *
  */
 
-import { StyleConstants } from '../../commons/basic/constants/StyleConstants';
-import { RouterMange } from '../../commons/router/utils/RouterMange';
+import { StyleConstants, RouterMange } from '../../commons';
 import ItemData from '../model/ItemData';
 import mainViewModel from '../model/MainViewModel';
 

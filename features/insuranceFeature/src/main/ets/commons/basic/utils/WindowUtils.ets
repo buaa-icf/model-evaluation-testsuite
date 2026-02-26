@@ -27,7 +27,13 @@ export class WindowUtils {
   static setWindowPrivacyModeInPage(context: common.UIAbilityContext, isFlag: boolean) {
 
     window.getLastWindow(context).then((lastWindow) => {
-      lastWindow.setWindowPrivacyMode(isFlag);
+      lastWindow.setWindowPrivacyMode(isFlag).catch(() => {
+        // 设置隐私模式失败时的错误处理逻辑
+        console.error("Failed to set window privacy mode");
+      });
+    }).catch(() => {
+      // 获取窗口失败时的错误处理逻辑
+      console.error("Failed to get the last window");
     })
   }
 }

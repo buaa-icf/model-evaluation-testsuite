@@ -25,7 +25,7 @@
  */
 
 import { CustomKeyboard } from './CustomKeyboard';
-import { Logger } from '../../commons/basic/utils/Logger';
+import { Logger } from '../../commons';
 import {
   EKeyType,
   EKeyboardType,
@@ -114,38 +114,38 @@ export struct LoginComponent {
 
   build() {
     Column() {
-      Image($r('app.media.customsafekeyboard_avatar'))
-        .width($r('app.integer.customsafekeyboard_avatar_weight'))
-        .height($r('app.integer.customsafekeyboard_avatar_height'))
-        .margin({ top: $r('app.integer.customsafekeyboard_row_height') })
+      Image($r('app.media.custom_safe_keyboard_avatar'))
+        .width($r('app.integer.custom_safe_keyboard_avatar_weight'))
+        .height($r('app.integer.custom_safe_keyboard_avatar_height'))
+        .margin({ top: $r('app.integer.custom_safe_keyboard_row_height') })
         .objectFit(ImageFit.Fill);
 
-      Text($r('app.string.customsafekeyboard_account_name'))
-        .fontSize($r('app.integer.customsafekeyboard_text_font_size'))
-        .margin({ top: $r('app.integer.customsafekeyboard_common_margin_padding') })
+      Text($r('app.string.custom_safe_keyboard_account_name'))
+        .fontSize($r('app.integer.custom_safe_keyboard_text_font_size'))
+        .margin({ top: $r('app.integer.custom_safe_keyboard_common_margin_padding') })
         .fontWeight('bold');
 
       TextInput({
         text: this.inputValue,
-        placeholder: $r('app.string.customsafekeyboard_placeholder'),
+        placeholder: $r('app.string.custom_safe_keyboard_placeholder'),
         controller: this.controller
       })
         .type(InputType.Password)
         .customKeyboard(this.customKeyboardBuilder())
-        .height($r('app.integer.customsafekeyboard_text_input_height'))
-        .width($r('app.integer.customsafekeyboard_login_button_width'))
-        .margin({ top: $r('app.integer.customsafekeyboard_common_margin_padding') })
-        .fontSize($r('app.integer.customsafekeyboard_text_input_fontSize'))
+        .height($r('app.integer.custom_safe_keyboard_text_input_height'))
+        .width($r('app.integer.custom_safe_keyboard_login_button_width'))
+        .margin({ top: $r('app.integer.custom_safe_keyboard_common_margin_padding') })
+        .fontSize($r('app.integer.custom_safe_keyboard_text_input_fontSize'))
         .fontWeight('regular')
-        .backgroundColor('#FFFFFF');
+        .backgroundColor($r('sys.color.white'));
 
-      Button($r('app.string.customsafekeyboard_login_button_label'))
+      Button($r('app.string.custom_safe_keyboard_login_button_label'))
         .type(ButtonType.Capsule)
         .opacity(this.inputValue ? 1 : 0.4)
-        .fontSize($r('app.integer.customsafekeyboard_login_button_font_size'))
-        .width($r('app.integer.customsafekeyboard_login_button_width'))
-        .height($r('app.integer.customsafekeyboard_login_button_height'))
-        .margin({ top: $r('app.integer.customsafekeyboard_login_button_margin') })
+        .fontSize($r('app.integer.custom_safe_keyboard_login_button_font_size'))
+        .width($r('app.integer.custom_safe_keyboard_login_button_width'))
+        .height($r('app.integer.custom_safe_keyboard_login_button_height'))
+        .margin({ top: $r('app.integer.custom_safe_keyboard_login_button_margin') })
         .backgroundColor('#EA2D4F')
         .onClick(() => {
           if (this.inputValue?.length === 0) {
@@ -153,7 +153,7 @@ export struct LoginComponent {
           }
           this.controller.stopEditing();
           this.getUIContext().getPromptAction().showToast({
-            message: $r('app.string.customsafekeyboard_login_success'),
+            message: $r('app.string.custom_safe_keyboard_login_success'),
             duration: 1000
           });
           this.timeOutId = setTimeout(() => {
@@ -165,8 +165,8 @@ export struct LoginComponent {
         });
     }
     .backgroundColor('#F1F3F5')
-    .width($r('app.string.customsafekeyboard_one_hundred_percent'))
-    .height($r('app.string.customsafekeyboard_one_hundred_percent'))
-    .padding($r('app.integer.customsafekeyboard_common_margin_padding'));
+    .width($r('app.string.custom_safe_keyboard_one_hundred_percent'))
+    .height($r('app.string.custom_safe_keyboard_one_hundred_percent'))
+    .padding($r('app.integer.custom_safe_keyboard_common_margin_padding'));
   }
 }

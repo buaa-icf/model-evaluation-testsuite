@@ -15,7 +15,7 @@
  *
  */
 
-import { RouterMange } from '../commons/router/utils/RouterMange'
+import { RouterMange } from '../commons'
 import { searchSwiper } from '../viewmodel/HomeData'
 import { RecommendsInfo } from './RecommendsInfo'
 import { AllBusiness } from './AllBusiness'
@@ -52,7 +52,7 @@ export struct Home {
               Column() {
                 Text(item)
                   .fontSize($r('app.float.small_font_size'))
-                  .fontColor('#000000')
+                  .fontColor($r('sys.color.black'))
                   .opacity(0.6)
               }
               .alignItems(HorizontalAlign.Start)

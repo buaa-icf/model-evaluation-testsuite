@@ -113,7 +113,7 @@ export struct InsuranceTabs {
     }
     .width('95%')
     .backgroundColor(Color.White)
-    .borderRadius('8vp')
+    .borderRadius($r('sys.float.popup_border_radius'))
     .margin({ left: 8, right: 12 })
   }
 }
@@ -150,7 +150,7 @@ function PreferredItemColum(item: PreferredItem) {
   Row() {
     Image(item.img)
       .width(94)
-      .borderRadius('8vp')
+      .borderRadius($r('sys.float.popup_border_radius'))
     Column() {
       Text(item.title)
         .width('100%')

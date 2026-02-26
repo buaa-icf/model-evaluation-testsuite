@@ -54,7 +54,7 @@ export struct ReferralLink {
   cardStyle(){
     .width('100%')
     .backgroundColor(Color.White)
-    .borderRadius('8vp')
+    .borderRadius($r('sys.float.popup_border_radius'))
     .margin({ bottom: '12vp' })
   }
 

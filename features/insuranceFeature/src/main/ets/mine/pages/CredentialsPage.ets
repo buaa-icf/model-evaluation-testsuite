@@ -37,20 +37,32 @@ export struct CredentialsPage {
   build() {
     NavDestination() {
       Column() {
-        CardRecognition({
-          // 此处选择身份证类型作为示例 AUTO为自动识别
-          supportType: CardType.CARD_ID,
-          cardSide: CardSide.FRONT,
-          callback: ((params: CardRecognitionResult) => {
-            if (params.code === 200) {
-              let front = params.cardInfo?.front;
-              this.cardId = front?.idNumber;
-              this.cardName = front?.name;
-              this.pathStack.popToName('AuthenticationPage', new Info(this.cardId, this.cardName));
-            }
-          })
-        }).onDisAppear(() => {
-        });
+        if (canIUse("SystemCapability.AI.Component.CardRecognition")) {
+          CardRecognition({
+            // 此处选择身份证类型作为示例 AUTO为自动识别
+            supportType: CardType.CARD_ID,
+            cardSide: CardSide.FRONT,
+            callback: ((params: CardRecognitionResult) => {
+              if (params.code === 200) {
+                let front = params.cardInfo?.front;
+                this.cardId = front?.idNumber;
+                this.cardName = front?.name;
+                this.pathStack.popToName('AuthenticationPage', new Info(this.cardId, this.cardName));
+              }
+            })
+          }).onDisAppear(() => {
+          });
+        } else {
+          Column() {
+            Text('当前设备不支持证件识别功能')
+              .fontSize(16)
+              .fontColor(Color.Grey)
+              .margin({ bottom: 20 });
+          }
+          .width('100%')
+          .height('100%')
+          .justifyContent(FlexAlign.Center);
+        }
       }
       .width('100%')
       .height('100%')

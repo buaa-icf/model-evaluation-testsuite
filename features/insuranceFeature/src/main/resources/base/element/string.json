@@ -5,11 +5,11 @@
       "value": "module description"
     },
     {
-      "name": "EntryAbility_desc",
+      "name": "entry_ability_desc",
       "value": "description"
     },
     {
-      "name": "EntryAbility_label",
+      "name": "entry_ability_label",
       "value": "Insurance"
     },
     {
@@ -289,31 +289,31 @@
       "value": "2024-01-01"
     },
     {
-      "name": "customsafekeyboard_keyboard_title",
+      "name": "custom_safe_keyboard_title",
       "value": "<安全键盘>"
     },
     {
-      "name": "customsafekeyboard_keyboard_submit",
+      "name": "custom_safe_keyboard_submit",
       "value": "关闭"
     },
     {
-      "name": "customsafekeyboard_one_hundred_percent",
+      "name": "custom_safe_keyboard_one_hundred_percent",
       "value": "100%"
     },
     {
-      "name": "customsafekeyboard_account_name",
+      "name": "custom_safe_keyboard_account_name",
       "value": "176****8888"
     },
     {
-      "name": "customsafekeyboard_login_button_label",
+      "name": "custom_safe_keyboard_login_button_label",
       "value": "登录"
     },
     {
-      "name": "customsafekeyboard_login_success",
+      "name": "custom_safe_keyboard_login_success",
       "value": "登录成功"
     },
     {
-      "name": "customsafekeyboard_placeholder",
+      "name": "custom_safe_keyboard_placeholder",
       "value": "请输入密码"
     },
     {

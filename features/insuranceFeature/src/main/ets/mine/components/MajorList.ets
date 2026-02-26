@@ -15,7 +15,7 @@
  *
  */
 
-import { CommonConstants } from '../../commons/basic/constants/CommonConstants';
+import { CommonConstants } from '../../commons';
 import { majorInfo } from '../model/MajorModel';
 import { MajorConstants } from '../constants/MajorConstants';
 

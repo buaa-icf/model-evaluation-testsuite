@@ -15,7 +15,7 @@
  *
  */
 
-import { StyleConstants } from '../commons/basic/constants/StyleConstants'
+import { StyleConstants } from '../commons'
 import {
   recommendInsuranceItem,
   recommendInsuranceList,
@@ -27,7 +27,7 @@ export struct InsuranceRecommendation{
   cardStyle(){
     .width('100%')
     .backgroundColor(Color.White)
-    .borderRadius('8vp')
+    .borderRadius($r('sys.float.popup_border_radius'))
     .margin({ bottom: '12vp' })
   }
 
@@ -53,7 +53,7 @@ export struct InsuranceRecommendation{
 
       Column() {
         List() {
-          ForEach(recommendInsuranceList, (item: recommendInsuranceItem, index: number) => {
+          ForEach(recommendInsuranceList, (item: recommendInsuranceItem) => {
             ListItem() {
               Column() {
                 Flex({justifyContent: FlexAlign.Start, alignItems: ItemAlign.Start}) {

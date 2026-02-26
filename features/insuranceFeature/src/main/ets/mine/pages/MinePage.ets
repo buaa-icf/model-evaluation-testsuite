@@ -15,10 +15,7 @@
  *
  */
 
-import { NavItem } from '../../commons/basic/components/NavItem';
-import { CommonConstants } from '../../commons/basic/constants/CommonConstants';
-import { Nav, navInfo } from '../../commons/basic/model/NavModel';
-import { RouterMange } from '../../commons/router/utils/RouterMange';
+import { NavItem, CommonConstants, Nav, navInfo, RouterMange } from '../../commons';
 import { HeaderConstants } from '../constants/HeaderConstants';
 import { Major, majorInfo } from '../model/MajorModel';
 import { MajorList } from '../components/MajorList';
@@ -65,7 +62,7 @@ export struct MinePage {
   navBuilder() {
     Column({ space: CommonConstants.PUBLIC_SPACE }) {
       List() {
-        ForEach(this.navSList, (item: navInfo, index: number) => {
+        ForEach(this.navSList, (item: navInfo) => {
           ListItem() {
             NavItem({ itemData: item })
           }
@@ -113,7 +110,7 @@ export struct MinePage {
 
             Row() {
               Text('签到')
-                .fontColor('#FFFFFF')
+                .fontColor($r('sys.color.white'))
                 .fontSize(18)
                 .fontWeight(FontWeight.Bold)
                 .padding(CommonConstants.MAIN_PADDING / 3)
@@ -177,7 +174,7 @@ export struct MinePage {
                         Text('查看更多权益 >')
                           .fontSize(12)
                           .fontWeight(400)
-                          .fontColor('fffaa107')
+                          .fontColor('#fffaa107')
                       }
                       .width('80%')
                       .justifyContent(FlexAlign.End)

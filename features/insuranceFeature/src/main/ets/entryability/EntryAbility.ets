@@ -50,14 +50,19 @@ export default class EntryAbility extends UIAbility {
         });
       // 2. 获取布局避让遮挡的区域
       // 以导航条避让为例
-      const avoidArea = windowClass.getWindowAvoidArea(window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR);
-      const bottomRectHeight = avoidArea.bottomRect.height; // 获取到导航条区域的高度
-      AppStorage.setOrCreate('bottomRectHeight', bottomRectHeight);
+      try {
+        const avoidArea = windowClass.getWindowAvoidArea(window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR);
+        const bottomRectHeight = avoidArea.bottomRect.height; // 获取到导航条区域的高度
+        AppStorage.setOrCreate('bottomRectHeight', bottomRectHeight);
 
-      const cutoutArea = windowClass.getWindowAvoidArea(window.AvoidAreaType.TYPE_CUTOUT);
-      const topRectHeight = cutoutArea.topRect.height; // 获取到状态栏的高度
-      AppStorage.setOrCreate('topRectHeight', topRectHeight);
-      hilog.info(0x0000, 'testTag', 'Succeeded in loading the content.');
+        const cutoutArea = windowClass.getWindowAvoidArea(window.AvoidAreaType.TYPE_CUTOUT);
+        const topRectHeight = cutoutArea.topRect.height; // 获取到状态栏的高度
+        AppStorage.setOrCreate('topRectHeight', topRectHeight);
+        hilog.info(0x0000, 'testTag', 'Succeeded in loading the content.');
+      } catch (error) {
+        hilog.error(0x0000, 'testTag', 'Failed to set the window layout to avoid area. Cause: %{public}s',
+          JSON.stringify(error) ?? '');
+      }
     });
   }
 

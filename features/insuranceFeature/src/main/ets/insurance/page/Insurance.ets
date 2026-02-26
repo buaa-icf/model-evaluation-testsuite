@@ -15,9 +15,8 @@
  *
  */
 
-import { StyleConstants } from '../../commons/basic/constants/StyleConstants'
-import { RouterMange } from '../../commons/router/utils/RouterMange'
-import insuranceModel from '../model/InsuranceModel'
+import { StyleConstants, RouterMange } from '../../commons';
+import insuranceModel from '../model/InsuranceModel';
 import { InsuranceTabs } from './InsuranceTabs';
 import { SolutionSwiper } from './SolutionSwiper';
 import ItemData from '../model/ItemData';
@@ -68,7 +67,7 @@ function SearchBuilder(top: number) {
   }
   .width('100%')
   .backgroundColor(Color.White)
-  .borderRadius('8vp')
+  .borderRadius($r('sys.float.popup_border_radius'))
   .margin({ bottom: 12 })
   .padding({ top: top, left: 20 })
 }
@@ -123,7 +122,7 @@ function ThirdGridBuilder(items: ItemData[]) {
         Column() {
           Image(thirdItem.img)
             .height('86%')
-            .borderRadius('8vp')
+            .borderRadius($r('sys.float.popup_border_radius'))
           Text(thirdItem.title)
             .fontSize(12)
             .textOverflow({ overflow: TextOverflow.Ellipsis })
@@ -148,5 +147,5 @@ function ThirdGridBuilder(items: ItemData[]) {
   .rowsTemplate('1fr 1fr')
   .margin({ bottom: '0vp' })
   .backgroundColor(Color.White)
-  .borderRadius('8vp')
+  .borderRadius($r('sys.float.popup_border_radius'))
 }

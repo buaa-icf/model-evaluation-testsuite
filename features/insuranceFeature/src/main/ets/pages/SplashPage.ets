@@ -15,8 +15,7 @@
  *
  */
 
-import { Logger } from '../commons/basic/utils/Logger';
-import { StyleConstants } from '../commons/basic/constants/StyleConstants';
+import { Logger, StyleConstants } from '../commons';
 import { PageConstants } from '../constants/PageConstants';
 
 @Entry

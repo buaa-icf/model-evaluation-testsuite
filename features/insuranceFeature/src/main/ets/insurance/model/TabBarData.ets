@@ -19,7 +19,7 @@
 import { TabBarDataType } from './DataType';
 
 // TarBar数据
-export const TABINFO: TabBarDataType[] = [
+export const TAB_INFO: TabBarDataType[] = [
   new TabBarDataType(0, '成年人方案'),
   new TabBarDataType(1, '父母方案'),
   new TabBarDataType(2, '孩子方案')

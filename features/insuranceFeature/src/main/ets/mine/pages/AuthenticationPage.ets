@@ -15,9 +15,7 @@
  *
  */
 
-import { PageHeaderComp } from '../../commons/basic/components/PageHeaderComp';
-import { CommonConstants } from '../../commons/basic/constants/CommonConstants';
-import { RouterMange } from '../../commons/router/utils/RouterMange';
+import { PageHeaderComp, CommonConstants, RouterMange } from '../../commons';
 import { HeaderConstants } from '../constants/HeaderConstants';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -98,10 +96,10 @@ export struct AuthenticationPage {
             .onClick(() => {
               let tmp = new Info()
               RouterMange.entryHapRouter.pushPathByName('CredentialsPage', tmp, (popInfo) => {
-                this.idNum1 = (popInfo.result as Info).id
-                this.name1 = (popInfo.result as Info).name
-                hilog.info(0x0000, '', 'test ABC' + this.idNum1)
-                hilog.info(0x0000, '', 'test ABCD' + this.name1)
+                this.idNum1 = (popInfo.result as Info).id;
+                this.name1 = (popInfo.result as Info).name;
+                hilog.info(0x0000, '', 'first test' + this.idNum1);
+                hilog.info(0x0000, '', 'second test' + this.name1);
               })
             })
         }

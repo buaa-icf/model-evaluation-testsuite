@@ -19,19 +19,11 @@ import abilityAccessCtrl, { Permissions } from '@ohos.abilityAccessCtrl';
 import common from '@ohos.app.ability.common';
 import { BusinessError } from '@ohos.base';
 import geoLocationManager from '@ohos.geoLocationManager';
-import { StyleConstants } from '../commons/basic/constants/StyleConstants';
-import { BreakpointConstants } from '../commons/basic/constants/BreakpointConstants';
-import { BreakpointSystem } from '../commons/basic/utils/BreakpointSystem';
-import { Logger } from '../commons/basic/utils/Logger';
-import { RouterMange } from '../commons/router/utils/RouterMange';
-import { MinePage } from '../mine/pages/MinePage';
-import { SettingsPage } from '../mine/pages/SettingsPage';
-import { CredentialsPage } from '../mine/pages/CredentialsPage';
-import { AuthenticationPage } from '../mine/pages/AuthenticationPage';
-import { SearchPage } from '../tools/components/SearchPage';
-import { Service } from '../service/page/Service';
-import { ServiceDetail } from '../service/page/ServiceDetail';
-import { Insurance } from '../insurance/page/Insurance';
+import { StyleConstants, BreakpointConstants, BreakpointSystem, Logger, RouterMange } from '../commons';
+import { MinePage, SettingsPage, CredentialsPage, AuthenticationPage } from '../mine';
+import { SearchPage } from '../tools';
+import { Service, ServiceDetail } from '../service';
+import { Insurance } from '../insurance';
 import { PageConstants } from '../constants/PageConstants';
 import { buttonInfo, ButtonInfoModel } from '../viewmodel/MainPageData';
 import { Home } from '../components/Home';
@@ -57,10 +49,14 @@ struct MainPage {
       const grantStatus: Array<number> = data.authResults;
       if (grantStatus?.length > 0 && grantStatus[0] === 0) {
         // 0 用户授权，可以继续访问目标操作
-        const isAvailable = geoLocationManager.isGeocoderAvailable();
-        Logger.info(`isGeocoderAvailable: ${isAvailable}`)
-        if (!isAvailable) {
-          return;
+        try {
+          const isAvailable = geoLocationManager.isGeocoderAvailable();
+          Logger.info(`isGeocoderAvailable: ${isAvailable}`)
+          if (!isAvailable) {
+            return;
+          }
+        } catch (error) {
+          Logger.error(`Geocoder availability check failed: ${error.message}`);
         }
         // 获取本地经纬度
         const requestInfo: geoLocationManager.CurrentLocationRequest = {

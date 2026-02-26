@@ -23,7 +23,7 @@ export struct FunctionGrid {
   build() {
     Column() {
       Grid() {
-        ForEach(Function.getFunctionGrid(), (item:functionInfo, index?: number) => {
+        ForEach(Function.getFunctionGrid(), (item:functionInfo) => {
           GridItem() {
             Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center  }) {
               Image(item.icon)

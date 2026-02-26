@@ -15,9 +15,8 @@
  *
  */
 
-import { StyleConstants } from '../../commons/basic/constants/StyleConstants';
-import { RouterMange } from '../../commons/router/utils/RouterMange';
-import { topSearchesItem, topSearchesData } from '../model/SearchPageData'
+import { StyleConstants, RouterMange } from '../../commons';
+import { topSearchesItem, topSearchesData } from '../../tools'
 import { JSON } from '@kit.ArkTS'
 @Preview
 @Component
@@ -83,7 +82,7 @@ export struct SearchPage {
       }
       Row() {
         Flex({justifyContent: FlexAlign.Start, wrap: FlexWrap.Wrap}) {
-          ForEach(topSearchesData, (item: topSearchesItem, index: number) => {
+          ForEach(topSearchesData, (item: topSearchesItem) => {
             Text(item.title)
               .fontSize('14fp')
               .width(98)

@@ -15,8 +15,7 @@
  *
  */
 
-import { PageHeaderComp } from '../../commons/basic/components/PageHeaderComp';
-import { CommonConstants } from '../../commons/basic/constants/CommonConstants';
+import { PageHeaderComp, CommonConstants } from '../../commons';
 
 interface item {
   title: string

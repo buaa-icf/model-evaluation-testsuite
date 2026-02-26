@@ -15,12 +15,12 @@
  *
  */
 
-import { StyleConstants } from '../../commons/basic/constants/StyleConstants';
+import { StyleConstants } from '../../commons';
 import { TabBarDataType } from '../model/DataType';
 import insuranceModel from '../model/InsuranceModel'
 import PreferredDes from '../model/PreferredDes';
 import SolutionItem from '../model/SolutionItem';
-import { TABINFO } from '../model/TabBarData';
+import { TAB_INFO } from '../model/TabBarData';
 import { LengthMetrics } from '@kit.ArkUI';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -31,13 +31,13 @@ export struct SolutionSwiper {
 
   build() {
     Stack({ alignContent: Alignment.Bottom }) {
-      Image($r('app.media.fangan'))
+      Image($r('app.media.solution_bg'))
         .objectFit(ImageFit.Fill)
 
       PreferredBuilder({ curIndex: $curIndex })
         .height('85%')
       Swiper(this.swiperController) {
-        ForEach(insuranceModel.getSolutionItem(), (item: SolutionItem, index?: number) => {
+        ForEach(insuranceModel.getSolutionItem(), (item: SolutionItem) => {
           Stack({ alignContent: Alignment.Top }) {
             Image(item.img1)
               .borderRadius('12vp')
@@ -71,7 +71,7 @@ export struct SolutionSwiper {
               }
 
               Flex({ wrap: FlexWrap.NoWrap }) {
-                ForEach(item.advantage, (preferred: PreferredDes, index?: number) => {
+                ForEach(item.advantage, (preferred: PreferredDes) => {
                   Flex({ direction: FlexDirection.Column }) {
                     Text(preferred.des1)
                       .fontSize(14)
@@ -127,7 +127,7 @@ struct PreferredBuilder {
       alignItems: ItemAlign.Center,
       space: { main: LengthMetrics.px(50), cross: LengthMetrics.px(50) }
     }) {
-      ForEach(TABINFO, (item: TabBarDataType, tabIndex: number) => {
+      ForEach(TAB_INFO, (item: TabBarDataType, tabIndex: number) => {
         // 单独一个TabBar组件
         TabItem({
           tabBarIndex: tabIndex,
@@ -147,7 +147,7 @@ struct TabItem {
   build() {
     Column() {
       Button() {
-        Text(TABINFO[this.tabBarIndex].title)
+        Text(TAB_INFO[this.tabBarIndex].title)
           .fontSize(9)
           .fontColor(this.curIndex === this.tabBarIndex ? Color.Red : Color.Gray)
       }

@@ -112,13 +112,17 @@ export class InsuranceModel {
 
   getMap(): HashMap<Resource, PreferredItem[]> {
     let hashMap: HashMap<Resource, PreferredItem[]> = new HashMap();
-    hashMap.set($r('app.string.hot_selling'), this.hotSellData)
-    hashMap.set($r('app.string.new_products'), this.newProductData)
-    hashMap.set($r('app.string.property'), this.propertyData)
-    hashMap.set($r('app.string.healthcare'), this.healthcareData)
-    hashMap.set($r('app.string.pensions'), this.pensionsData)
-    hashMap.set($r('app.string.travel'), this.travelData)
-    hashMap.set($r('app.string.serious_illness'), this.seriousIllnessData)
+    try {
+      hashMap.set($r('app.string.hot_selling'), this.hotSellData)
+      hashMap.set($r('app.string.new_products'), this.newProductData)
+      hashMap.set($r('app.string.property'), this.propertyData)
+      hashMap.set($r('app.string.healthcare'), this.healthcareData)
+      hashMap.set($r('app.string.pensions'), this.pensionsData)
+      hashMap.set($r('app.string.travel'), this.travelData)
+      hashMap.set($r('app.string.serious_illness'), this.seriousIllnessData)
+    } catch (error) {
+      console.error('Error occurred while setting data into hashMap:', error);
+    }
     return hashMap;
   }
 
@@ -144,12 +148,12 @@ export class InsuranceModel {
 
   getSolutionItem(): Array<SolutionItem> {
     let solutionItems: SolutionItem[] = [
-      new SolutionItem('职场人方案', $r('app.media.fa_img1'), $r('app.media.my_top_bg'), $r('app.media.kthead'),
+      new SolutionItem('职场人方案', $r('app.media.fa_img1'), $r('app.media.my_top_bg'), $r('app.media.solution_avatar'),
         '公司白领、爱旅行',
         this.getSolutionAd()),
-      new SolutionItem('中老年人方案', $r('app.media.fa_img1'), $r('app.media.my_top_bg'), $r('app.media.kthead'),
+      new SolutionItem('中老年人方案', $r('app.media.fa_img1'), $r('app.media.my_top_bg'), $r('app.media.solution_avatar'),
         '保障退休父母晚年安康', this.getSolutionAd2()),
-      new SolutionItem('儿童方案', $r('app.media.fa_img1'), $r('app.media.my_top_bg'), $r('app.media.kthead'),
+      new SolutionItem('儿童方案', $r('app.media.fa_img1'), $r('app.media.my_top_bg'), $r('app.media.solution_avatar'),
         '好奇心强，爱运动', this.getSolutionAd3()),
     ];
     return solutionItems;

@@ -15,7 +15,7 @@
  *
  */
 
-import { StyleConstants } from '../commons/basic/constants/StyleConstants'
+import { StyleConstants } from '../commons'
 import {
   TabItemModel,
   headlinesTabs,
@@ -33,7 +33,7 @@ export struct Headlines {
   cardStyle(){
     .width('100%')
     .backgroundColor(Color.White)
-    .borderRadius('8vp')
+    .borderRadius($r('sys.float.popup_border_radius'))
     .margin({ bottom: '12vp' })
   }
 
@@ -57,7 +57,7 @@ export struct Headlines {
   @Builder
   headlinesContent() {
     List({ space: 20, initialIndex: 0 }) {
-      ForEach(headlinesDataList, (item: headlinesDataItem, index: number) => {
+      ForEach(headlinesDataList, (item: headlinesDataItem) => {
         ListItem() {
           Flex() {
             Column() {

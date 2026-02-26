@@ -28,7 +28,7 @@ export struct AllBusiness{
   cardStyle(){
     .width('100%')
     .backgroundColor(Color.White)
-    .borderRadius('8vp')
+    .borderRadius($r('sys.float.popup_border_radius'))
     .margin({ bottom: '12vp' })
   }
 
@@ -36,7 +36,7 @@ export struct AllBusiness{
     Row() {
       Swiper() {
         List({ space: '12vp' }) {
-          ForEach(allButtonsPart, (item: ButtonInfoModel, index?: number) => {
+          ForEach(allButtonsPart, (item: ButtonInfoModel) => {
             ListItem() {
               Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center  }) {
                 Image(item.img)
@@ -62,7 +62,7 @@ export struct AllBusiness{
         .lanes(5)
 
         List({ space: '12vp' }) {
-          ForEach(allButtonsPart, (item: ButtonInfoModel, index?: number) => {
+          ForEach(allButtonsPart, (item: ButtonInfoModel) => {
             ListItem() {
               Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center  }) {
                 Image(item.img)
@@ -88,7 +88,7 @@ export struct AllBusiness{
         .lanes(5)
 
         List({ space: '12vp' }) {
-          ForEach(allButtonsOthers, (item: ButtonInfoModel, index?: number) => {
+          ForEach(allButtonsOthers, (item: ButtonInfoModel) => {
             ListItem() {
               Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center  }) {
                 Image(item.img)
@@ -123,7 +123,7 @@ export struct AllBusiness{
           .itemHeight(8)
           .selectedItemWidth(12)
           .selectedItemHeight(8)
-          .color('#e5e5e5')
+          .color($r('sys.color.comp_foreground_primary'))
           .selectedColor('#ff4b37')
           .maxDisplayCount(3)
       )

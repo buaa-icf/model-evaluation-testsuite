@@ -26,7 +26,7 @@ export struct RecommendsInfo{
   build() {
     Column() {
       Flex({justifyContent: FlexAlign.SpaceAround}) {
-        ForEach(recommendsButtons, (item: ButtonInfoModel, index?: number) => {
+        ForEach(recommendsButtons, (item: ButtonInfoModel) => {
           Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center  }) {
             Image(item.img)
               .width('40vp')

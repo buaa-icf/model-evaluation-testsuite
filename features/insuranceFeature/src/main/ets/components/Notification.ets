@@ -22,14 +22,14 @@ export struct Notification{
   cardStyle(){
     .width('100%')
     .backgroundColor(Color.White)
-    .borderRadius('8vp')
+    .borderRadius($r('sys.float.popup_border_radius'))
     .margin({ bottom: '12vp' })
   }
 
   build() {
     Row() {
       Flex({ wrap: FlexWrap.NoWrap}) {
-        Image($r('app.media.zjdyh'))
+        Image($r('app.media.message'))
           .width('16vp')
           .height('16vp')
           .margin({
@@ -37,7 +37,7 @@ export struct Notification{
           })
         Text($r('app.string.notification_content'))
           .fontSize(14)
-          .fontColor('#000000')
+          .fontColor($r('sys.color.black'))
           .opacity(0.9)
           .maxLines(1)
           .textOverflow({ overflow: TextOverflow.Ellipsis})

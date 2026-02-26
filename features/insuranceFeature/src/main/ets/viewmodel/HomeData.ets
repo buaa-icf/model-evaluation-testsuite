@@ -30,29 +30,29 @@ export class ButtonInfoModel {
 export const recommendsButtons: ButtonInfoModel[] = [
   {
     index: 0,
-    img: $r('app.media.cbd'),
+    img: $r('app.media.check_insurance_policies'),
     title: $r('app.string.check_insurance_policy')
   },
   {
     index: 1,
-    img: $r('app.media.cxxb'),
+    img: $r('app.media.car_insurance_renewal'),
     title: $r('app.string.car_insurance_renewal')
   },
   {
     index: 2,
-    img: $r('app.media.fsnn'),
+    img: $r('app.media.happiness_icon'),
     title: $r('app.string.fu_shou_year')
   },
   {
     index: 3,
-    img: $r('app.media.fayl'),
+    img: $r('app.media.high_end_medical_treatment'),
     title: $r('app.string.high_end_medical_treatment')
   }
 ]
 
 export const allButtonsPart: ButtonInfoModel[] = [
   {
-    img: $r('app.media.cxxf'),
+    img: $r('app.media.car_insurance_calc'),
     title: $r('app.string.all_button_title_1')
   },
   {
@@ -60,27 +60,27 @@ export const allButtonsPart: ButtonInfoModel[] = [
     title: $r('app.string.all_button_title_2')
   },
   {
-    img: $r('app.media.bdbg'),
+    img: $r('app.media.policy_change'),
     title: $r('app.string.all_button_title_3')
   },
   {
-    img: $r('app.media.dljy'),
+    img: $r('app.media.road_rescue'),
     title: $r('app.string.all_button_title_4')
   },
   {
-    img: $r('app.media.xryl'),
+    img: $r('app.media.new_gift'),
     title: $r('app.string.all_button_title_5')
   },
   {
-    img: $r('app.media.bed'),
+    img: $r('app.media.guaranteed_e_loan'),
     title: $r('app.string.all_button_title_6')
   },
   {
-    img: $r('app.media.lctz'),
+    img: $r('app.media.financial_investment'),
     title: $r('app.string.all_button_title_7')
   },
   {
-    img: $r('app.media.qdyl'),
+    img: $r('app.media.check_gift'),
     title: $r('app.string.all_button_title_8')
   },
   {
@@ -88,14 +88,14 @@ export const allButtonsPart: ButtonInfoModel[] = [
     title: $r('app.string.all_button_title_9')
   },
   {
-    img: $r('app.media.jkpc'),
+    img: $r('app.media.health_test'),
     title: $r('app.string.all_button_title_10')
   }
 ]
 
 export const allButtonsOthers: ButtonInfoModel[] = [
   {
-    img: $r('app.media.xsm'),
+    img: $r('app.media.new_citizen'),
     title: $r('app.string.all_button_title_11')
   },
   {
@@ -107,31 +107,31 @@ export const allButtonsOthers: ButtonInfoModel[] = [
     title: $r('app.string.all_button_title_13')
   },
   {
-    img: $r('app.media.bxjggb'),
+    img: $r('app.media.insurance_price'),
     title: $r('app.string.all_button_title_14')
   },
   {
-    img: $r('app.media.nxfw'),
+    img: $r('app.media.car_insurance_service'),
     title: $r('app.string.all_button_title_15')
   },
   {
-    img: $r('app.media.wdfw'),
+    img: $r('app.media.outlet_service'),
     title: $r('app.string.all_button_title_16')
   },
   {
-    img: $r('app.media.jktt'),
+    img: $r('app.media.health_news'),
     title: $r('app.string.all_button_title_17')
   },
   {
-    img: $r('app.media.shjf'),
+    img: $r('app.media.life_charge'),
     title: $r('app.string.all_button_title_18')
   },
   {
-    img: $r('app.media.yycw'),
+    img: $r('app.media.reserved_parking_space'),
     title: $r('app.string.all_button_title_11')
   },
   {
-    img: $r('app.media.gdfw'),
+    img: $r('app.media.new_people'),
     title: $r('app.string.all_button_title_11')
   }
 ]
