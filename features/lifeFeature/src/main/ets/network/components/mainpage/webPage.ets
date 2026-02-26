@@ -14,9 +14,7 @@
  */
 
 import { webview } from '@kit.ArkWeb';
-import { BuilderNameConstants, RouterNameConstants } from '../../../RouterModule/constants/RouterConstants';
-import { buildRouterModel } from '../../../RouterModule/model/RouterModel';
-import { RouterModule } from '../../../RouterModule/utils/RouterModule';
+import { BuilderNameConstants, RouterNameConstants, RouterModule } from '../../../routerModule';
 
 @Builder
 export function webPageBuilder() {
@@ -35,7 +33,12 @@ struct WebPage {
           controller: this.webController,
           src: this.url
         }).onControllerAttached(() => {
-          this.webController.loadUrl(this.url)
+          try {
+            this.webController.loadUrl(this.url)
+          } catch (error) {
+            console.error(error.message);
+          }
+
         })
       }.width('100%').height('100%')
     }

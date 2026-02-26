@@ -47,11 +47,11 @@ export struct TopPage {
   @Builder
   InfoBuilder() {
     Row({ space: 10 }) {
-      Image($rawfile('avatar.PNG')).width(60)
+      Image($rawfile('avatar.png')).width(60)
       Column() {
         Row() {
           Text($r('app.string.my_name')).fontSize(20).fontColor(Color.White).fontWeight(FontWeight.Bold)
-          Image($rawfile('image.png.PNG')).width(40)
+          Image($rawfile('image.png')).width(40)
         }.justifyContent(FlexAlign.SpaceEvenly)
 
         Row() {

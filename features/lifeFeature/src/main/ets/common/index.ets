@@ -13,15 +13,4 @@
  * limitations under the License.
  */
 
-import SocialSecurityData, { Category } from './SocialSecurityData';
-
-export class SocialSecurityModel {
-  getBillsData(): SocialSecurityData {
-    let getSocialSecurityDataData: SocialSecurityData = new SocialSecurityData('某某', 'xxxxxx公司', true, '1321231321',
-      [new Category($r('app.media.ic_public_person'), '公积金账户', 30000),
-        new Category($r('app.media.ic_public_home'), '住房补贴', 3000)])
-    return getSocialSecurityDataData;
-  }
-}
-
-export default new SocialSecurityModel();
+export { default as CommonConstants } from './constants/CommonConstants';

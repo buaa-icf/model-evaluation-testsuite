@@ -16,8 +16,7 @@
 import { image } from '@kit.ImageKit';
 import { CallbackParam, CardRecognition, CardType } from '@kit.VisionKit'
 import fs from '@ohos.file.fs';
-import { BuilderNameConstants } from '../../RouterModule/constants/RouterConstants';
-import { RouterModule } from '../../RouterModule/utils/RouterModule';
+import { BuilderNameConstants, RouterModule } from '../../routerModule';
 
 @Builder
 export function CredentialsBuilder() {
@@ -172,7 +171,6 @@ struct CredentialsPage {
               this.chooseImage = await imageSource.createPixelMap()
               if (params.cardInfo?.front !== undefined && params.cardType) {
                 this.cardDataSource.push(params.cardInfo?.front);
-                this.cardType = cardTypeString(params.cardType)
                 this.name = this.cardDataSource[0].name;
                 this.idNumber = this.cardDataSource[0].idNumber;
               }

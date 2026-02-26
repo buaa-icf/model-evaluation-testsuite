@@ -15,9 +15,7 @@
 
 import { AegAesCbc } from '@hw-agconnect/petal-aegis';
 import { webview } from '@kit.ArkWeb';
-import { BuilderNameConstants, RouterNameConstants } from '../../../RouterModule/constants/RouterConstants';
-import { buildRouterModel } from '../../../RouterModule/model/RouterModel';
-import { RouterModule } from '../../../RouterModule/utils/RouterModule';
+import { BuilderNameConstants, RouterNameConstants, RouterModule } from '../../../routerModule';
 import { BusinessError } from '@kit.BasicServicesKit';
 
 @Extend(Text)
@@ -48,7 +46,7 @@ struct LoginPage {
     Flex() {
       Column({ space: 15 }) {
         Column() {
-          Image($r('app.media.ic_bottomsheet_close'))
+          Image($r('app.media.ic_bottom_sheet_close'))
             .width(this.getUIContext().px2vp(40 * 3.5))
             .height(this.getUIContext().px2vp(40 * 3.5))
             .onClick(() => {

@@ -16,9 +16,9 @@
       {
         "name": "LifeFeatureAbility",
         "srcEntry": "./ets/entryability/EntryAbility.ets",
-        "description": "$string:LifeFeatureAbility_desc",
+        "description": "$string:life_feature_ability_desc",
         "icon": "$media:icon",
-        "label": "$string:LifeFeatureAbility_label",
+        "label": "$string:life_feature_ability_label",
         "startWindowIcon": "$media:icon",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,

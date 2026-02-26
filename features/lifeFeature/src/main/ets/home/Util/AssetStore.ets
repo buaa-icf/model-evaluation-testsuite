@@ -21,7 +21,7 @@
  *
  * 此处示例是一个空实现
  *
- * Asset Stroe Kit 参考链接官方文档 https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/asset-store-kit-overview-V5
+ * Asset Store Kit 参考链接官方文档 https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/asset-store-kit-overview-V5
  */
 
 import { asset } from '@kit.AssetStoreKit';

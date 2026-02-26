@@ -14,8 +14,7 @@
  */
 
 import { webview } from '@kit.ArkWeb'
-import { BuilderNameConstants } from '../../RouterModule/constants/RouterConstants'
-import { RouterModule } from '../../RouterModule/utils/RouterModule'
+import { BuilderNameConstants, RouterModule } from '../../routerModule'
 
 @Builder
 export function ResidencePermitBuilder() {
@@ -53,7 +52,7 @@ export struct ResidencePermitPage {
         .margin({ top: 30 })
         .justifyContent(FlexAlign.SpaceBetween)
         .padding({ left: 12, right: 12 })
-        .backgroundColor('#FFFFFF')
+        .backgroundColor($r('sys.color.white'))
 
         Text($r('app.string.service_processing'))
           .fontSize(18)
@@ -82,7 +81,7 @@ export struct ResidencePermitPage {
         .margin({ top: 8 })
         .justifyContent(FlexAlign.SpaceBetween)
         .padding({ left: 12, right: 12 })
-        .backgroundColor('#FFFFFF')
+        .backgroundColor($r('sys.color.white'))
 
         Row() {
           Row() {
@@ -107,7 +106,7 @@ export struct ResidencePermitPage {
         .margin({ top: 12 })
         .justifyContent(FlexAlign.SpaceBetween)
         .padding({ left: 12, right: 12 })
-        .backgroundColor('#FFFFFF')
+        .backgroundColor($r('sys.color.white'))
       }
       .padding({ left: 16, right: 16 })
       .alignItems(HorizontalAlign.Start)

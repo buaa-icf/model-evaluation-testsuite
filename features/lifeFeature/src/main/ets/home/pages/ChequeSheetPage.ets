@@ -13,11 +13,10 @@
  * limitations under the License.
  */
 
-import BillsModel from '../viewmodle/BillsModel'
-import BillsData from '../viewmodle/BillsData'
-import CommonConstants from '../../common/constants/CommonConstants'
-import { BuilderNameConstants } from '../../RouterModule/constants/RouterConstants'
-import { RouterModule } from '../../RouterModule/utils/RouterModule'
+import BillsModel from '../viewmodel/BillsModel'
+import BillsData from '../viewmodel/BillsData'
+import { CommonConstants } from '../../common'
+import { BuilderNameConstants, RouterModule } from '../../routerModule'
 
 @Builder
 export function ChequeSheetBuilder() {

@@ -37,7 +37,7 @@ struct SecurityCenter {
       }).id('backIcon').onClick(() => {
         router.back();
       })
-      Text($r('app.string.forgot_password')).fontSize(30).fontColor('#ffffff').alignSelf(ItemAlign.Center).alignRules({
+      Text($r('app.string.forgot_password')).fontSize(30).fontColor($r('sys.color.white')).alignSelf(ItemAlign.Center).alignRules({
         middle: { anchor: '__container__', align: HorizontalAlign.Center },
       })
     }

@@ -16,7 +16,7 @@
 import { TabBarDataType } from './DataType';
 
 // TarBar数据
-export const TABINFO: TabBarDataType[] = [
+export const TAB_INFO: TabBarDataType[] = [
   new TabBarDataType(0, $r('app.string.custom_tab_home'), $r('app.media.home_selected'),
     $r('app.media.ic_public_home_filled')),
   new TabBarDataType(1, $r('app.string.custom_tab_news'), $r('app.media.appstore_selected'),

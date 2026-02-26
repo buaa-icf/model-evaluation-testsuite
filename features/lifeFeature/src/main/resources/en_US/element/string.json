@@ -5,11 +5,11 @@
       "value": "module description"
     },
     {
-      "name": "LifeFeatureAbility_desc",
+      "name": "life_feature_ability_desc",
       "value": "description"
     },
     {
-      "name": "LifeFeatureAbility_label",
+      "name": "life_feature_ability_label",
       "value": "label"
     },
     {
@@ -273,7 +273,7 @@
       "value": "Document"
     },
     {
-      "name": "customer_serive",
+      "name": "customer_service",
       "value": "Customer Service"
     },
     {

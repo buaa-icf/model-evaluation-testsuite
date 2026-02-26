@@ -19,8 +19,6 @@ import ItemData from './ItemData';
  * Binds data to components and provides interfaces.
  */
 export class MainViewModel {
-
-
   /**
    * Get data of the first grid.
    *
@@ -28,8 +26,10 @@ export class MainViewModel {
    */
   getFirstGridData(): Array<ItemData> {
     let gridFirstData: ItemData[] = [
-      new ItemData($r('app.string.account'), $r('app.media.ic_contacts_business_cards_filled')),
-      new ItemData($r('app.string.security'), $r("app.media.ic_public_security_filled")),
+      new ItemData($r('app.string.scan'), $r('app.media.scan'), 'scan'),
+      new ItemData($r('app.string.code'), $r('app.media.id'), 'Code'),
+      new ItemData($r('app.string.credentials'), $r('app.media.cards_filled'), 'Credentials'),
+      new ItemData($r('app.string.customer_service'), $r('app.media.service'), 'customer'),
     ];
     return gridFirstData;
   }
@@ -41,9 +41,14 @@ export class MainViewModel {
    */
   getSecondGridData(): Array<ItemData> {
     let secondGridData: ItemData[] = [
-      new ItemData($r('app.string.house'), $r("app.media.apartment_renta")),
-      new ItemData($r('app.string.Hos'), $r("app.media.ic_contacts_Medical")),
-      new ItemData($r('app.string.Car'), $r("app.media.Vehicle_management_office")),
+      new ItemData($r('app.string.Social_security'), $r('app.media.social'), 'SocialSecurity'),
+      new ItemData($r('app.string.cheque_sheet'), $r('app.media.sheet'), 'ChequeSheet'),
+      new ItemData($r('app.string.residence_permit'), $r('app.media.permit'), 'ResidencePermit'),
+      new ItemData($r('app.string.ticket'), $r('app.media.ic_public_notes'), 'ticket'),
+      new ItemData($r('app.string.house'), $r('app.media.house'), 'RentingHouse'),
+      new ItemData($r('app.string.Exit_Entry'), $r('app.media.exit'), 'ExitEntry'),
+      new ItemData($r('app.string.Shopping'), $r('app.media.shop'), 'Shopping'),
+      new ItemData($r('app.string.More'), $r('app.media.more'), 'More')
     ];
     return secondGridData;
   }
@@ -56,27 +61,13 @@ export class MainViewModel {
    */
   getThirdGridData(): Array<ItemData> {
     let thirdGridData: ItemData[] = [
-      new ItemData($r('app.string.Social_security'), $r('app.media.My_Social_Security')),
-      new ItemData($r('app.string.Card_case'), $r('app.media.My_Card_Case')),
-      new ItemData($r('app.string.credit'), $r('app.media.credit_reporting')),
+      new ItemData($r('app.string.mainPage_top'), $r('app.media.fig1')),
+      new ItemData($r('app.string.mainPage_new'), $r('app.media.fig2')),
+      new ItemData($r('app.string.mainPage_brand'), $r('app.media.fig1')),
+      new ItemData($r('app.string.mainPage_found'), $r('app.media.fig2'))
     ];
     return thirdGridData;
   }
-
-  /**
-   * Get data of the third grid.
-   *
-   * @return {Array<PageResource>} secondGridData.
-   */
-  getFourthGridData(): Array<ItemData> {
-    let fourthGridData: ItemData[] = [
-      new ItemData($r('app.string.ID_card'), $r('app.media.ic_bpit_id_square_bottom2')),
-      new ItemData($r('app.string.driver'), $r("app.media.ic_public_car_square_bottom2")),
-      new ItemData($r('app.string.marriage'), $r("app.media.ic_public_heart_square_bottom2")),
-    ];
-    return fourthGridData;
-  }
-
 }
 
 export default new MainViewModel();

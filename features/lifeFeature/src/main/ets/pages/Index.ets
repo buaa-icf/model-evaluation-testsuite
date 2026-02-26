@@ -13,15 +13,13 @@
  * limitations under the License.
  */
 
-import { TABINFO } from '../model/TabBarData';
+import { TAB_INFO } from '../model/TabBarData';
 import { TabBarDataType } from '../model/DataType';
-import { HomePage } from '../home/pages/HomePage'
-import { BuilderNameConstants, RouterNameConstants } from '../RouterModule/constants/RouterConstants';
-import { buildRouterModel } from '../RouterModule/model/RouterModel';
-import { RouterModule } from '../RouterModule/utils/RouterModule';
-import { OfficePage } from '../office/page/Office';
-import { MessagePage } from '../message/pages/MessagePage';
-import { MyPage } from '../mine/page/MyPage';
+import { HomePage } from '../home';
+import { BuilderNameConstants, RouterNameConstants, buildRouterModel, RouterModule } from '../routerModule';
+import { OfficePage } from '../office';
+import { MessagePage } from '../message';
+import { MyPage } from '../mine';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
 
@@ -107,7 +105,7 @@ export struct TabView {
   }
 
   @Builder
-  customTabbar(tabIndex: number) {
+  customTabBar(tabIndex: number) {
     TabItem({
       tabBarIndex: tabIndex,
       selectedIndex: $selectedIndex,
@@ -123,7 +121,7 @@ struct CustomTabBar {
   build() {
     Flex({ direction: FlexDirection.Row, justifyContent: FlexAlign.SpaceAround, alignItems: ItemAlign.Center }) {
       // 数据量比较少的情况下推荐使用ForEach，遇到数据量比较多的场景，如列表场景、瀑布流场景等，推荐使用LazyForEach(https://docs.openharmony.cn/pages/v4.0/zh-cn/application-dev/quick-start/arkts-rendering-control-lazyforeach.md/)
-      ForEach(TABINFO, (item: TabBarDataType, tabIndex: number) => {
+      ForEach(TAB_INFO, (item: TabBarDataType, tabIndex: number) => {
         // 单独一个TabBar组件
         TabItem({
           tabBarIndex: tabIndex,
@@ -142,12 +140,12 @@ struct TabItem {
 
   build() {
     Column({ space: 2 }) {
-      Image(this.selectedIndex === this.tabBarIndex ? TABINFO[this.tabBarIndex].selectedIcon :
-      TABINFO[this.tabBarIndex].defaultIcon)// TODO：知识点：使用interpolation属性对图片进行插值，使图片显示得更清晰
+      Image(this.selectedIndex === this.tabBarIndex ? TAB_INFO[this.tabBarIndex].selectedIcon :
+      TAB_INFO[this.tabBarIndex].defaultIcon)// TODO：知识点：使用interpolation属性对图片进行插值，使图片显示得更清晰
         .interpolation(ImageInterpolation.High)
         .width(24)
         .height(24)
-      Text(TABINFO[this.tabBarIndex].title)
+      Text(TAB_INFO[this.tabBarIndex].title)
         .fontSize(10)
         .fontWeight(500)
         .fontColor(this.selectedIndex === this.tabBarIndex ? $r('app.color.custom_tab_selected_text_color') :

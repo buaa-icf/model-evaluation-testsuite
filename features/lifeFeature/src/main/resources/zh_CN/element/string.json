@@ -5,11 +5,11 @@
       "value": "模块描述"
     },
     {
-      "name": "LifeFeatureAbility_desc",
+      "name": "life_feature_ability_desc",
       "value": "description"
     },
     {
-      "name": "LifeFeatureAbility_label",
+      "name": "life_feature_ability_label",
       "value": "便捷生活"
     },
     {
@@ -253,7 +253,7 @@
       "value": "证件"
     },
     {
-      "name": "customer_serive",
+      "name": "customer_service",
       "value": "客服"
     },
     {

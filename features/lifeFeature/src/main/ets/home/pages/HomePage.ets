@@ -13,19 +13,16 @@
  * limitations under the License.
  */
 
-import CommonConstants from '../../common/constants/CommonConstants'
-import mainViewModel from '../viewmodle/MainViewModel'
-import ItemData from '../viewmodle/ItemData'
+import { CommonConstants } from '../../common'
+import mainViewModel from '../viewmodel/MainViewModel'
+import ItemData from '../viewmodel/ItemData'
+import { UtilTools } from '../util/UtilTools'
+import { GlobalContext } from '../util/GlobalContext'
 import { scanBarcode, scanCore } from '@kit.ScanKit';
 import { image } from '@kit.ImageKit';
-// 导入默认界面需要的日志模块和错误码模块
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { BusinessError } from '@kit.BasicServicesKit';
-import { BuilderNameConstants, RouterNameConstants } from '../../RouterModule/constants/RouterConstants'
-import { buildRouterModel } from '../../RouterModule/model/RouterModel'
-import { RouterModule } from '../../RouterModule/utils/RouterModule'
-import { UtilTools } from '../Util/UtilTools'
-import { GlobalContext } from '../Util/GlobalContext'
+import { BuilderNameConstants, RouterNameConstants, buildRouterModel, RouterModule } from '../../routerModule'
 
 let context = getContext(this)
 
@@ -134,14 +131,21 @@ export struct HomePage {
                 enableAlbum: true
               };
               // 可调用getContext接口获取当前页面关联的UIAbilityContext
-              scanBarcode.startScanForResult(context, options).then((result: scanBarcode.ScanResult) => {
-                // 收到扫码结果后返回
-                hilog.info(0x0001, '[Scan CPSample]',
-                  `Succeeded in getting ScanResult by promise with options, result is ${JSON.stringify(result)}`);
-              }).catch((error: BusinessError) => {
-                hilog.error(0x0001, '[Scan CPSample]',
-                  `Failed to get ScanResult by promise with options. Code:${error.code}, message: ${error.message}`);
-              });
+              if (canIUse("SystemCapability.Multimedia.Scan.ScanBarcode")) {
+                scanBarcode.startScanForResult(context, options).then((result: scanBarcode.ScanResult) => {
+                  // 收到扫码结果后返回
+                  hilog.info(0x0001, '[Scan CPSample]',
+                    `Succeeded in getting ScanResult by promise with options, result is ${JSON.stringify(result)}`);
+                }).catch((error: BusinessError) => {
+                  hilog.error(0x0001, '[Scan CPSample]',
+                    `Failed to get ScanResult by promise with options. Code:${error.code}, message: ${error.message}`);
+                });
+              } else {
+                this.getUIContext().getPromptAction().showToast({
+                  message: '当前设备不支持扫码功能',
+                  duration: 3000
+                });
+              }
               break;
             case 'Code':
               UtilTools.getIns().creatQR().then((px: image.PixelMap | undefined) => {
