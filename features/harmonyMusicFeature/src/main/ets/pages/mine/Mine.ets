@@ -15,10 +15,10 @@
  *
  */
 
-import { SONGS } from '../../constants/MusicConstants';
-import { SongItemType, SongItemTypeModel } from '../../models/Index';
-import { PlayStateType } from '../../models/PlayState';
-import AVPlayerManager from '../../utils/AVPlayerManager';
+import { SONGS } from '../../constants';
+import { SongItemType, SongItemTypeModel } from '../../models';
+import { PlayStateType } from '../../models';
+import { AVPlayerManager } from '../../utils';
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 
@@ -246,8 +246,16 @@ struct SongCard {
   rand = cryptoFramework.createRandom();
 
   aboutToAppear() {
-    this.showList = SONGS.map(item => new SongItemTypeModel(item))
-      .sort(() => this.rand.generateRandomSync(1).data[0] * 100 / 255 - 0.5);
+    try {
+      this.showList = SONGS.map(item => new SongItemTypeModel(item))
+        .sort(() => this.rand.generateRandomSync(1).data[0] * 100 / 255 - 0.5);
+    } catch (error) {
+      // 记录错误信息
+      console.error('An error occurred while initializing the song list:', error);
+      // 设置默认歌曲列表或空数组
+      this.showList = [];
+    }
+
   }
 
   build() {

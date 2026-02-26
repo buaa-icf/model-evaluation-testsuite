@@ -15,9 +15,9 @@
  *
  */
 
-import { FAVORITE_LIST } from '../../constants/MusicConstants';
-import { SongItemType } from '../../models/Index';
-import AVPlayerManager from '../../utils/AVPlayerManager';
+import { FAVORITE_LIST } from '../../constants';
+import { SongItemType } from '../../models';
+import { AVPlayerManager } from '../../utils';
 
 @Entry
 @Component
@@ -30,7 +30,7 @@ struct Like {
         Column() {
           // 简介
           Row({ space: 12 }) {
-            Image($r('app.media.ic_ilike'))
+            Image($r('app.media.ic_i_like'))
               .width('32%')
               .aspectRatio(1)
               .objectFit(ImageFit.Cover)
@@ -42,7 +42,7 @@ struct Like {
                 .fontSize(19);
               Text('xxxx')
                 .fontSize(14)
-                .fontColor('#ffffff');
+                .fontColor($r('sys.color.white'));
             }
             .alignItems(HorizontalAlign.Start)
             .justifyContent(FlexAlign.Start);
@@ -57,7 +57,7 @@ struct Like {
                 Image($r('app.media.ic_like_icon'))
                   .width(17);
                 Text('分享')
-                  .fontColor('#ffffff')
+                  .fontColor($r('sys.color.white'))
                   .fontSize(15);
               }
               .width('30%')
@@ -73,7 +73,7 @@ struct Like {
                 Image($r('app.media.ic_like_icon'))
                   .width(17);
                 Text('评论')
-                  .fontColor('#ffffff')
+                  .fontColor($r('sys.color.white'))
                   .fontSize(15);
               }
               .width('30%')
@@ -89,7 +89,7 @@ struct Like {
                 Image($r('app.media.ic_like_icon'))
                   .width(17);
                 Text('收藏')
-                  .fontColor('#ffffff')
+                  .fontColor($r('sys.color.white'))
                   .fontSize(15);
               }
               .width('30%')
@@ -116,7 +116,7 @@ struct Like {
               Image($r('app.media.ic_play_wp'))
                 .width('120px')
                 .height('120px')
-                .fillColor('#000000');
+                .fillColor($r('sys.color.black'));
               Text(`播放全部 ${FAVORITE_LIST.songs.length}`)
                 .fontColor(Color.Black)
                 .fontWeight(FontWeight.Bold)
@@ -141,7 +141,7 @@ struct Like {
                         Text(item.name)
                           .fontSize(17)
                           .fontWeight(FontWeight.Medium)
-                          .fontColor('#000000');
+                          .fontColor($r('sys.color.black'));
                         Row() {
                           Image($r('app.media.ic_sq'))
                             .width('50px');
@@ -193,7 +193,7 @@ struct Like {
     .width('100%')
     .height('100%')
     .backdropBlur(70.68) // 对背景进行模糊
-    .backgroundImage($r('app.media.ic_ilike'))
+    .backgroundImage($r('app.media.ic_i_like'))
     .backgroundImageSize({ width: '100%', height: '100%' })
     .padding({
       top: AppStorage.get<number>('topHeight')

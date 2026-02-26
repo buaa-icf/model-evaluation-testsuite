@@ -16,7 +16,7 @@
  */
 
 import AvSession from '@ohos.multimedia.avsession';
-import { SongItemType } from '../models/Music';
+import { SongItemType } from '../models';
 import AVPlayerManager from './AVPlayerManager';
 
 export default class AVSessionManager {

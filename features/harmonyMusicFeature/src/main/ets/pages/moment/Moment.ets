@@ -15,9 +15,9 @@
  *
  */
 
-import { MOMENT_LIST } from '../../constants/MusicConstants';
-import { MomentListType } from '../../models/Index';
-import AVPlayerManager from '../../utils/AVPlayerManager';
+import { MOMENT_LIST } from '../../constants';
+import { MomentListType } from '../../models';
+import { AVPlayerManager } from '../../utils';
 
 @Entry
 @Component
@@ -27,7 +27,7 @@ struct Moment {
       Row() {
         Text('动态')
           .fontSize(28)
-          .fontColor('#000000')
+          .fontColor($r('sys.color.black'))
           .fontWeight(FontWeight.Bold);
       }
       .padding({ left: 14, top: 14, bottom: 16 })
@@ -50,7 +50,7 @@ struct Moment {
 
                       Column() {
                         Text(item.author)
-                          .fontColor('#000000')
+                          .fontColor($r('sys.color.black'))
                           .fontSize(14);
                         // 内容
                         Text(item.comment)
@@ -76,7 +76,7 @@ struct Moment {
 
                   Row() {
                     Text(item.content)
-                      .fontColor('#000000')
+                      .fontColor($r('sys.color.black'))
                       .fontSize(13);
                   }
                   .width('100%')
@@ -92,7 +92,7 @@ struct Moment {
                       .margin({ left: 12 });
                     Column({ space: 10 }) {
                       Text(item.song.name)
-                        .fontColor('#000000')
+                        .fontColor($r('sys.color.black'))
                         .fontWeight(FontWeight.Medium)
                         .fontSize(15);
                       Text(item.song.author)
@@ -108,7 +108,7 @@ struct Moment {
                     Image($r('app.media.ic_play_wp'))
                       .width('80px')
                       .height('80px')
-                      .fillColor('#000000')
+                      .fillColor($r('sys.color.black'))
                       .alignSelf(ItemAlign.Center)
                       .margin({ right: 12 });
                   }
@@ -125,13 +125,13 @@ struct Moment {
                   Row({ space: 20 }) {
                     Image($r('app.media.ic_love'))
                       .width('33%')
-                      .fillColor('#ffffff');
+                      .fillColor($r('sys.color.white'));
                     Image($r('app.media.ic_comment'))
                       .width('33%')
-                      .fillColor('#ffffff');
+                      .fillColor($r('sys.color.white'));
                     Image($r('app.media.ic_share'))
                       .width('33%')
-                      .fillColor('#ffffff');
+                      .fillColor($r('sys.color.white'));
                   }
                   .width('100%')
                   .layoutWeight(1)

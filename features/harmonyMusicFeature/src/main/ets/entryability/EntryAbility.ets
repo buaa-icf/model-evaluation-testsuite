@@ -18,11 +18,10 @@
 import { UIAbility } from '@kit.AbilityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { window } from '@kit.ArkUI';
-import AVPlayerManager from '../utils/AVPlayerManager';
-import AVSessionManager from '../utils/AVSessionManager';
+import { AVPlayerManager, AVSessionManager } from '../utils';
 import rpc from '@ohos.rpc';
-import { SONG_KEY } from '../constants/Index';
-import SongManager from '../utils/SongManager';
+import { SONG_KEY } from '../constants';
+import { SongManager } from '../utils';
 
 class Params implements rpc.Parcelable {
   unmarshalling(dataIn: rpc.MessageSequence): boolean {
@@ -66,24 +65,33 @@ export default class EntryAbility extends UIAbility {
   onWindowStageCreate(windowStage: window.WindowStage): void {
     windowStage.loadContent('pages/Index')
       .then(async () => {
-        let win = windowStage.getMainWindowSync();
-        let uiContext = win.getUIContext();
-        win.setWindowLayoutFullScreen(true);
-        AppStorage.setOrCreate(
-          'topHeight',
-          uiContext.px2vp(win.getWindowAvoidArea(window.AvoidAreaType.TYPE_SYSTEM).topRect.height)
-        );
-        AppStorage.setOrCreate(
-          'bottomHeight',
-          uiContext.px2vp(win.getWindowAvoidArea(window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR).bottomRect.height)
-        );
-        AVPlayerManager.uiContext = uiContext;
-        AVPlayerManager.init();
-        AVSessionManager.init(this.context);
-        SongManager.context = this.context;
-        AVPlayerManager.currentSong = await SongManager.getSong(); // 获去缓存的音乐信息
-        AppStorage.setOrCreate(SONG_KEY, AVPlayerManager.currentSong); // 更新到全局状态
-      });
+        try {
+          let win = windowStage.getMainWindowSync();
+          let uiContext = win.getUIContext();
+          win.setWindowLayoutFullScreen(true).catch(() => {
+            hilog.error(0x0000, 'testTag', '%{public}s', 'Failed to set window layout to full screen.');
+          });
+          AppStorage.setOrCreate(
+            'topHeight',
+            uiContext.px2vp(win.getWindowAvoidArea(window.AvoidAreaType.TYPE_SYSTEM).topRect.height)
+          );
+          AppStorage.setOrCreate(
+            'bottomHeight',
+            uiContext.px2vp(win.getWindowAvoidArea(window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR).bottomRect.height)
+          );
+          AVPlayerManager.uiContext = uiContext;
+          AVPlayerManager.init();
+          AVSessionManager.init(this.context);
+          SongManager.context = this.context;
+          AVPlayerManager.currentSong = await SongManager.getSong(); // 获去缓存的音乐信息
+          AppStorage.setOrCreate(SONG_KEY, AVPlayerManager.currentSong); // 更新到全局状态
+        } catch (error) {
+          hilog.error(0x0000, 'testTag', '%{public}s', `Error occurred: ${error.message}`);
+        }
+      }).catch((error: BusinessError) => {
+      hilog.error(0x0000, 'testTag', '%{public}s', `Failed to load content: ${error.message}`);
+    });
+
   }
 
   onWindowStageDestroy(): void {

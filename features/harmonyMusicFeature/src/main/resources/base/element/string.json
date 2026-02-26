@@ -5,22 +5,6 @@
       "value": "module description"
     },
     {
-      "name": "EntryAbility_desc",
-      "value": "description"
-    },
-    {
-      "name": "EntryAbility_label",
-      "value": "label"
-    },
-    {
-      "name": "EntryFormAbility_desc",
-      "value": "form_description"
-    },
-    {
-      "name": "EntryFormAbility_label",
-      "value": "form_label"
-    },
-    {
       "name": "App_name",
       "value": "小华音乐"
     },
@@ -37,11 +21,11 @@
       "value": "widget"
     },
     {
-      "name": "HarmonyMusicFeatureAbility_desc",
+      "name": "harmony_music_feature_ability_desc",
       "value": "Harmony Music Feature Ability Description"
     },
     {
-      "name": "HarmonyMusicFeatureAbility_label",
+      "name": "harmony_music_feature_ability_label",
       "value": "Harmony Music Feature Ability"
     }
   ]

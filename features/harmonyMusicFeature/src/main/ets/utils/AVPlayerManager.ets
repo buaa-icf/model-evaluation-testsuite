@@ -16,9 +16,9 @@
  */
 
 import { media } from '@kit.MediaKit';
-import { SONG_KEY } from '../constants/Index';
-import { SongItemType } from '../models/Music';
-import { PlayStateType } from '../models/PlayState';
+import { SONG_KEY } from '../constants';
+import { SongItemType } from '../models';
+import { PlayStateType } from '../models';
 import AVSessionManager from './AVSessionManager';
 import { wantAgent } from '@kit.AbilityKit';
 import { backgroundTaskManager } from '@kit.BackgroundTasksKit';

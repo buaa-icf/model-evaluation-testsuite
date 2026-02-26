@@ -12,13 +12,31 @@
     "deliveryWithInstall": true,
     "installationFree": false,
     "pages": "$profile:main_pages",
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.KEEP_BACKGROUND_RUNNING"
+      },
+      {
+        "name": "ohos.permission.INTERNET"
+      },
+      {
+        "name": 'ohos.permission.MICROPHONE',
+        "reason": "$string:MICROPHONE_REASON",
+        "usedScene": {
+          "abilities": [
+            "EntryAbility"
+          ],
+          "when": "always"
+        }
+      }
+    ],
     "abilities": [
       {
         "name": "HarmonyMusicFeatureAbility",
         "srcEntry": "./ets/entryability/EntryAbility.ets",
-        "description": "$string:HarmonyMusicFeatureAbility_desc",
+        "description": "$string:harmony_music_feature_ability_desc",
         "icon": "$media:icon",
-        "label": "$string:HarmonyMusicFeatureAbility_label",
+        "label": "$string:harmony_music_feature_ability_label",
         "startWindowIcon": "$media:icon",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,

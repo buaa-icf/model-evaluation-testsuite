@@ -15,9 +15,9 @@
  *
  */
 
-import { SONG_KEY } from '../constants/Index';
-import { PlayStateType } from '../models/PlayState';
-import AVPlayerManager from '../utils/AVPlayerManager';
+import { SONG_KEY } from '../constants';
+import { PlayStateType } from '../models';
+import { AVPlayerManager } from '../utils';
 
 @Component
 struct PlayerNav {
@@ -35,10 +35,10 @@ struct PlayerNav {
           });
         Column() {
           Text(this.playState.name)
-            .fontColor('#000000');
+            .fontColor($r('sys.color.black'));
           Text(this.playState.author)
             .fontSize(12)
-            .fontColor('#000000');
+            .fontColor($r('sys.color.black'));
         }.alignItems(HorizontalAlign.Start);
       }.height('100%')
       .alignItems(VerticalAlign.Center);
@@ -60,7 +60,7 @@ struct PlayerNav {
           .width(20)
           .height(20)
           .aspectRatio(1)
-          .fillColor('#000000')
+          .fillColor($r('sys.color.black'))
           .margin(12);
       }.height('100%');
     }

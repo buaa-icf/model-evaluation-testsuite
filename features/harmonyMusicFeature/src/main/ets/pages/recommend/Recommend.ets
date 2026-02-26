@@ -15,8 +15,8 @@
  *
  */
 
-import { DAILY_RECOMMEND, RECOMMEND_LIST } from '../../constants/MusicConstants';
-import { RecommendDailyType, RecommendListType } from '../../models/Music';
+import { DAILY_RECOMMEND, RECOMMEND_LIST } from '../../constants';
+import { RecommendDailyType, RecommendListType } from '../../models';
 
 @Entry
 @Component
@@ -51,7 +51,7 @@ struct Recommend {
         Row() {
           Text('推荐')
             .fontSize(28)
-            .fontColor('#000000')
+            .fontColor($r('sys.color.black'))
             .fontWeight(FontWeight.Bold);
           Image($r('app.media.ic_recommend'))
             .width('140px')
@@ -93,7 +93,7 @@ struct Recommend {
                     Image($r('app.media.ic_song'))
                       .width('60px')
                       .height('60px')
-                      .fillColor('#000000')
+                      .fillColor($r('sys.color.black'))
                       .margin({ left: '10px' });
                     Text(item.title)
                       .width('100%')
@@ -138,7 +138,7 @@ struct Recommend {
                     Text(item.type)
                       .fontSize(20)
                       .fontWeight(FontWeight.Bold)
-                      .fontColor('#ffffff')
+                      .fontColor($r('sys.color.white'))
                       .margin({ left: '20px' })
                       .textOverflow({
                         overflow: TextOverflow.Ellipsis
@@ -161,7 +161,7 @@ struct Recommend {
                   Image($r('app.media.ic_play_wg'))
                     .width('117px')
                     .height('120px')
-                    .fillColor('#000000');
+                    .fillColor($r('sys.color.black'));
                 }
                 .flexGrow(1)
                 .width('100%')
@@ -219,7 +219,7 @@ struct Recommend {
                         Image($r('app.media.ic_play_wb'))
                           .width('70px')
                           .height('70px')
-                          .fillColor('#000000')
+                          .fillColor($r('sys.color.black'))
                           .margin({ left: '30px', bottom: '20px' });
                         Text(item.count)
                           .width('100%')
@@ -242,7 +242,7 @@ struct Recommend {
                       .textAlign(TextAlign.Start)
                       .fontSize(15)
                       .fontWeight(FontWeight.Regular)
-                      .fontColor('#000000')
+                      .fontColor($r('sys.color.black'))
                       .maxLines(2)
                       .textOverflow({
                         overflow: TextOverflow.Ellipsis

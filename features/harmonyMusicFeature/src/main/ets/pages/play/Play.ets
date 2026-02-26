@@ -16,10 +16,10 @@
  */
 
 import { AnimatorResult } from '@ohos.animator';
-import { SongItemType } from '../../models/Music';
-import { PlayStateType } from '../../models/PlayState';
-import { SONG_KEY } from '../../constants/Index';
-import AVPlayerManager from '../../utils/AVPlayerManager';
+import { SongItemType } from '../../models';
+import { PlayStateType } from '../../models';
+import { SONG_KEY } from '../../constants';
+import { AVPlayerManager } from '../../utils';
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 @Entry
@@ -78,11 +78,19 @@ struct Play {
   changeAnimate() {
     if (this.playState.isPlay) {
       // 播放状态
-      this.randomColor = `rgb(${Math.floor(this.rand.generateRandomSync(1).data[0] * 100 / 255 * 256)},
+      try {
+        this.randomColor = `rgb(${Math.floor(this.rand.generateRandomSync(1).data[0] * 100 / 255 * 256)},
       ${Math.floor(this.rand.generateRandomSync(1).data[0] * 100 / 255 * 256)},
       ${Math.floor(this.rand.generateRandomSync(1).data[0] * 100 / 255 * 256)})`;
-      this.randomShakenX = 2 - this.rand.generateRandomSync(1).data[0] * 100 / 255 * 4;
-      this.randomShakenY = 2 - this.rand.generateRandomSync(1).data[0] * 100 / 255 * 4;
+        this.randomShakenX = 2 - this.rand.generateRandomSync(1).data[0] * 100 / 255 * 4;
+        this.randomShakenY = 2 - this.rand.generateRandomSync(1).data[0] * 100 / 255 * 4;
+      } catch (error) {
+        console.error('Error generating random values:', error);
+        this.randomColor = 'rgb(0,0,0)';
+        this.randomShakenX = 0;
+        this.randomShakenY = 0;
+      }
+
       this.animatorResult.play();
     } else {
       this.randomColor = 'rbg(0,0,0)';

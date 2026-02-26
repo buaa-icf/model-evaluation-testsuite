@@ -52,7 +52,7 @@ export interface MomentListType {
   song: SongItemType;
 }
 
-export interface PaihangListType {
+export interface RankingListType {
   img: string;
   title1: string;
   title2: string;
@@ -138,7 +138,7 @@ export class MomentListTypeModel implements MomentListType {
   }
 }
 
-export class PaihangListTypeModel implements PaihangListType {
+export class RankingListTypeModel implements RankingListType {
   img: string = '';
   title1: string = '';
   title2: string = '';
@@ -150,7 +150,7 @@ export class PaihangListTypeModel implements PaihangListType {
   song3: string = '';
   author3: string = '';
 
-  constructor(model: PaihangListType) {
+  constructor(model: RankingListType) {
     this.img = model.img;
     this.title1 = model.title1;
     this.title2 = model.title2;

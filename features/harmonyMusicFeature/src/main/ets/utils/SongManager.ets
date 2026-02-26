@@ -17,7 +17,7 @@
 
 import { Context } from '@kit.AbilityKit';
 import { preferences } from '@kit.ArkData';
-import { PlayStateType } from '../models/PlayState';
+import { PlayStateType } from '../models';
 
 export default class SongManager {
   static context: Context;
@@ -31,8 +31,13 @@ export default class SongManager {
   // 更新音乐
   static async updateSong(song: string) {
     let store = SongManager.getStore();
-    store.putSync('song_cache_key', song);
-    await store.flush();
+    try {
+      store.putSync('song_cache_key', song);
+      await store.flush();
+    } catch (error) {
+      console.error('存储歌曲信息失败:', error);
+    }
+
   }
 
   static async getSong() {

@@ -15,8 +15,8 @@
  *
  */
 
-import { PAIHANG_LIST } from '../../constants/Index';
-import { PaihangListType } from '../../models/Index';
+import { RANKING_LIST } from '../../constants';
+import { RankingListType } from '../../models';
 
 @Entry
 @Component
@@ -45,15 +45,15 @@ struct Find {
         Row() {
           Text('排行榜')
             .fontSize(28)
-            .fontColor('#000000')
+            .fontColor($r('sys.color.black'))
             .fontWeight(FontWeight.Bold);
           Stack() {
-            Image($r('app.media.ic_backpaihang'))
+            Image($r('app.media.ic_back_ranking_list'))
               .width('140px')
               .height('140px')
               .borderRadius('70px')
               .alignSelf(ItemAlign.Center);
-            Image($r('app.media.ic_paihang'))
+            Image($r('app.media.ic_ranking_list'))
               .width('80px')
               .height('80px')
               .borderRadius('40px')
@@ -71,14 +71,14 @@ struct Find {
 
         Text('官方榜')
           .fontSize(20)
-          .fontColor('#000000')
+          .fontColor($r('sys.color.black'))
           .fontWeight(FontWeight.Bold)
           .width('100%')
           .padding({ left: 16, right: 16 })
           .margin({ top: '60px', bottom: '20px' });
         Row() {
           List({ space: 7 }) {
-            ForEach(PAIHANG_LIST, (item: PaihangListType) => {
+            ForEach(RANKING_LIST, (item: RankingListType) => {
               ListItem() {
                 Row() {
                   Stack() {
@@ -91,19 +91,19 @@ struct Find {
                     Column() {
                       Text('每天更新')
                         .fontSize(11)
-                        .fontColor('#ffffff')
+                        .fontColor($r('sys.color.white'))
                         .textAlign(TextAlign.Start)
                         .margin({ top: '10px', left: '20px' });
                       Text(item.title1)
                         .fontSize(22)
-                        .fontColor('#ffffff')
+                        .fontColor($r('sys.color.white'))
                         .fontWeight(FontWeight.Bold)
                         .textAlign(TextAlign.Center)
                         .alignSelf(ItemAlign.Center)
                         .margin({ top: '40px' });
                       Text(item.title2)
                         .fontSize(17)
-                        .fontColor('#ffffff')
+                        .fontColor($r('sys.color.white'))
                         .alignSelf(ItemAlign.Center)
                         .fontWeight(FontWeight.Bold)
                         .textAlign(TextAlign.Center);
@@ -111,11 +111,11 @@ struct Find {
                         Image($r('app.media.ic_play_wb'))
                           .width('60px')
                           .height('60px')
-                          .fillColor('#000000')
+                          .fillColor($r('sys.color.black'))
                           .alignSelf(ItemAlign.Start);
                         Text(item.count)
                           .fontSize(11)
-                          .fontColor('#ffffff')
+                          .fontColor($r('sys.color.white'))
                           .textAlign(TextAlign.Start);
                       }
                       .margin({ top: '30px', left: '20px' })

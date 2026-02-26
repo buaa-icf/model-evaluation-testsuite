@@ -15,17 +15,16 @@
  *
  */
 
-import { TabClass } from '../models/Index';
-import { SONG_KEY, TABS_DATA } from '../constants/Index';
+import { TabClass } from '../models';
+import { SONG_KEY, TABS_DATA } from '../constants';
 import Find from './find/Find';
 import Mine from './mine/Mine';
 import Moment from './moment/Moment';
 import Recommend from './recommend/Recommend';
 import Like from './like/Like';
 import PlayerNav from '../components/PlayerNav';
-import { PlayStateType } from '../models/PlayState';
-import AVPlayerManager from '../utils/AVPlayerManager';
-import SongManager from '../utils/SongManager';
+import { PlayStateType } from '../models';
+import { AVPlayerManager, SongManager } from '../utils';
 
 @Entry
 @Component
@@ -38,7 +37,11 @@ struct HomeIndex {
   aboutToDisappear(): void {
     AVPlayerManager.pause();
     AVPlayerManager.player?.stop(() => {
-      AVPlayerManager.player?.release();
+      AVPlayerManager.player?.release().catch((error: BusinessError) => {
+        console.error('Failed to release AVPlayer:', error);
+        // 可以添加其他错误处理逻辑，如提示用户或重试机制
+      });
+
     });
     SongManager.updateSong(JSON.stringify(AVPlayerManager.currentSong));
   }
@@ -87,7 +90,7 @@ struct HomeIndex {
               }
             }
             .tabBar(this.getTabBar(item))
-            .backgroundColor('#ffffff');
+            .backgroundColor($r('sys.color.white'));
           });
         }
         .barHeight(60)
@@ -101,7 +104,11 @@ struct HomeIndex {
           .onClick(() => {
             this.getUIContext().getRouter().pushUrl({
               url: 'pages/play/Play'
+            }).catch(() => {
+              // 处理跳转失败的情况
+              console.error('Failed to navigate to play page');
             });
+
           })
           .visibility(this.playState.playList.length > 0 && this.currentName !== 'mine' ? Visibility.Visible :
             Visibility.Hidden);

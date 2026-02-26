@@ -18,12 +18,12 @@
 import {
   FavoriteListType,
   MomentListType,
-  PaihangListType,
+  RankingListType,
   RecommendDailyType,
   RecommendListType,
   SongItemType
-} from '../models/Music';
-import { TabClass } from '../models/Index';
+} from '../models';
+import { TabClass } from '../models';
 
 // TabBar数据
 export const TABS_DATA: TabClass[] = [
@@ -217,22 +217,22 @@ export const SONGS: SongItemType[] = [
 export const SONGS_COMMENT: SongItemType[] = [
   {
     img: 'resources/base/media/ic_cover.png',
-    name: 'Dream It Possiblea',
-    author: 'Delaceya',
+    name: 'Dream It Possible',
+    author: 'Delacey',
     src: '',
     id: '0000'
   },
   {
     img: 'resources/base/media/ic_cover.png',
-    name: 'xxxxb',
-    author: 'xxxb',
+    name: 'song name',
+    author: 'some people',
     src: '',
     id: '0001'
   },
   {
     img: 'resources/base/media/ic_cover.png',
-    name: 'xxxxc',
-    author: 'xxxc',
+    name: 'song name 1',
+    author: 'some people 1',
     src: '',
     id: '0002'
   }
@@ -272,10 +272,10 @@ export const MOMENT_LIST: MomentListType[] = [
 ];
 
 //排行榜
-export const PAIHANG_LIST: PaihangListType[] = [
+export const RANKING_LIST: RankingListType[] = [
   {
     img: 'resources/base/media/ic_img1.jpg',
-    title1: 'DIGIX',
+    title1: 'HitSong',
     title2: '热歌榜',
     count: '105746万',
     song1: '歌曲1',
@@ -287,7 +287,7 @@ export const PAIHANG_LIST: PaihangListType[] = [
   },
   {
     img: 'resources/base/media/ic_img2.jpg',
-    title1: 'DIGIX',
+    title1: 'HitSong',
     title2: '热歌榜',
     count: '105746万',
     song1: '歌曲1',
@@ -299,7 +299,7 @@ export const PAIHANG_LIST: PaihangListType[] = [
   },
   {
     img: 'resources/base/media/ic_img3.jpg',
-    title1: 'DIGIX',
+    title1: 'HitSong',
     title2: '热歌榜',
     count: '105746万',
     song1: '歌曲1',
@@ -311,7 +311,7 @@ export const PAIHANG_LIST: PaihangListType[] = [
   },
   {
     img: 'resources/base/media/ic_img4.jpg',
-    title1: 'DIGIX',
+    title1: 'HitSong',
     title2: '热歌榜',
     count: '105746万',
     song1: '歌曲1',
@@ -323,7 +323,7 @@ export const PAIHANG_LIST: PaihangListType[] = [
   },
   {
     img: 'resources/base/media/ic_img5.jpg',
-    title1: 'DIGIX',
+    title1: 'HitSong',
     title2: '热歌榜',
     count: '105746万',
     song1: '歌曲1',
