@@ -6,6 +6,6 @@
   "author": "",
   "license": "",
   "dependencies": {
-    "image_operation": "file:./libs/image_operation.har"
+    "image_operation": "file:./har/image_operation.har"
   }
 }

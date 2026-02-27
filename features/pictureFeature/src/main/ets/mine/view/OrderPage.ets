@@ -14,7 +14,7 @@
  */
 
 import { ORDER_DATA } from '../mock/OrderData';
-import { Order, Status } from '../viewmodel/order';
+import { Order, Status } from '../viewmodel/Order';
 
 @Builder
 export function OrderPageBuilder(name: string, param: Object) {
@@ -161,7 +161,7 @@ export struct OrderPage {
                     }
                   };
                 }
-                .backgroundColor('#FFFFFF')
+                .backgroundColor($r('sys.color.white'))
                 .height('178lpx')
                 .borderRadius(8)
                 .width('328lpx')

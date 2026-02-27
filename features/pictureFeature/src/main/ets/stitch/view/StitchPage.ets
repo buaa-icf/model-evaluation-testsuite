@@ -18,10 +18,7 @@ import { image } from '@kit.ImageKit';
 import { cropImage, getPixelMapByUri, joinImages } from 'image_operation';
 import { DragListItemModel } from '../viewmodel/DragListItemModel';
 import { DragListItem } from '../components/DragListItem';
-import { RouteMap } from '../../common/constants/RouteMap';
-import { CommonConstants } from '../../common/constants/CommonConstants';
-import { ImageUtils } from '../../common/utils/ImageUtils';
-import Logger from '../../common/utils/Logger';
+import { RouteMap, CommonConstants, ImageUtils, Logger } from '../../common';
 
 interface RouterParams {
   imageUri: string[];
@@ -171,7 +168,7 @@ export struct StitchPage {
             Image($r('app.media.add'))
               .width(40)
               .height(40)
-              .fillColor('#99000000');
+              .fillColor($r('sys.color.mask_secondary'));
             Button($r('app.string.save'))
               .width(54)
               .height(28)

@@ -14,7 +14,7 @@
  */
 
 import { ListItem, PathName } from '../viewmodel/ListItem';
-import { totalinfo } from '../mock/ListData';
+import { TOTAL_INFO } from '../mock/ListData';
 
 @Builder
 export function MinePageBuilder(name: string, param: Object) {
@@ -49,7 +49,7 @@ export struct MinePage {
                 .width('37lpx')
                 .height('24lpx')
                 .fontSize(18)
-                .fontColor('#FFFFFF');
+                .fontColor($r('sys.color.white'));
 
             }
             .justifyContent(FlexAlign.Center)
@@ -65,7 +65,7 @@ export struct MinePage {
                 .width('72lpx')
                 .height('16lpx')
                 .fontSize(12)
-                .fontColor('#FFFFFF');
+                .fontColor($r('sys.color.white'));
 
             }
             .justifyContent(FlexAlign.Center)
@@ -102,7 +102,7 @@ export struct MinePage {
 
           Column() {
             List() {
-              ForEach(totalinfo, (item: ListItem, index: number) => {
+              ForEach(TOTAL_INFO, (item: ListItem, index: number) => {
                 ListItem() {
                   Row() {
                     Image($r(item.iconUrl))
@@ -112,7 +112,7 @@ export struct MinePage {
                     Text(item.name)
                       .fontSize(14)
                       .lineHeight(20)
-                      .fontColor('#000000')
+                      .fontColor($r('sys.color.black'))
                       .margin({ top: '12lpx', bottom: '12lpx' });
                     Image($r('app.media.right'))
                       .width('13lpx')
@@ -151,14 +151,14 @@ export struct MinePage {
 
         RelativeContainer() {
           Row() {
-            Image($r('app.media.vipicon'))
+            Image($r('app.media.vip_icon'))
               .width('20lpx')
               .height('20lpx')
               .margin({ right: '6lpx' });
             Text('会员中心')
               .width('56lpx')
               .height('20lpx')
-              .fontColor('#000000')
+              .fontColor($r('sys.color.black'))
               .fontSize(14)
               .lineHeight(20);
           }
@@ -176,7 +176,7 @@ export struct MinePage {
             Text('开通会员享受众多特权')
               .width('120lpx')
               .height('16lpx')
-              .fontColor('#000000')
+              .fontColor($r('sys.color.black'))
               .fontSize(12)
               .lineHeight(16);
           }
@@ -191,7 +191,7 @@ export struct MinePage {
               .width('80lpx')
               .height('28lpx')
               .fontSize(12)
-              .fontColor('#000000')
+              .fontColor($r('sys.color.black'))
               .backgroundColor('rgba(0, 0, 0, 0.05)')
               .borderRadius(17);
           }
@@ -205,7 +205,7 @@ export struct MinePage {
         .width('328lpx')
         .height('64lpx')
         .position({ top: '108lpx', left: '16lpx', right: '16lpx' })
-        .backgroundColor('#FFFFFF')
+        .backgroundColor($r('sys.color.white'))
         .borderRadius(8);
       };
     }

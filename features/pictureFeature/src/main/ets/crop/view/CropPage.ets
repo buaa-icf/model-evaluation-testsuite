@@ -23,10 +23,7 @@ import { FilterImageItem, FilterType } from '../viewmodel/FilterImageItem';
 import { brightImageFilter, grayImageFilter, pinkColorFilter } from '../utils/FilterUtils';
 import { FilterItem } from '../components/FilterItem';
 import { cropSizeArr } from '../mock/CropData';
-import { CommonConstants } from '../../common/constants/CommonConstants';
-import { RouteMap } from '../../common/constants/RouteMap';
-import { ImageUtils } from '../../common/utils/ImageUtils';
-import { ImageConstants } from '../../common/constants/ImageConstants';
+import { CommonConstants, RouteMap, ImageUtils, ImageConstants } from '../../common';
 
 @Builder
 export function CropPageBuilder(name: string, param: Object) {
@@ -175,7 +172,9 @@ export struct CropPage {
           this.drawImage();
         });
         this.CustomButton($r('app.media.rotate'), '旋转', async (event: ClickEvent) => {
-          await rotateImage(this.pixelMap, CommonConstants.CLOCK_WISE);
+          if (this.pixelMap) {
+            await rotateImage(this.pixelMap, CommonConstants.CLOCK_WISE);
+          }
           this.drawImage();
         });
       }
@@ -412,7 +411,9 @@ export struct CropPage {
   async handleCropImage() {
     const cropWidth = Math.floor(this.imageHeight * 0.75);
     const cropHeight = this.imageHeight;
-    await cropImage(this.pixelMap, Math.floor((this.imageWidth - cropWidth) / 2), 0, cropWidth, cropHeight);
+    if (this.pixelMap) {
+      await cropImage(this.pixelMap, Math.floor((this.imageWidth - cropWidth) / 2), 0, cropWidth, cropHeight);
+    }
     this.imageWidth = cropWidth;
     this.drawImage();
     return;

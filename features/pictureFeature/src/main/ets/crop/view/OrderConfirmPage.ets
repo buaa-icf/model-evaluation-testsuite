@@ -14,7 +14,7 @@
  */
 
 import { savePixelMapToGalleryBySaveButton } from 'image_operation';
-import { CommonConstants } from '../../common/constants/CommonConstants';
+import { CommonConstants } from '../../common';
 
 @Extend(Column)
 function cardStyle() {
@@ -102,7 +102,7 @@ export struct OrderConfirmPage {
           .height(40)
           .fontColor(Color.Black)
           .onClick((event: ClickEvent, result: SaveButtonOnClickResult) => {
-            if (result === SaveButtonOnClickResult.SUCCESS) {
+            if (result === SaveButtonOnClickResult.SUCCESS && this.pixelMap) {
               savePixelMapToGalleryBySaveButton(this, this.pixelMap);
               this.pageRouter.clear();
             } else {

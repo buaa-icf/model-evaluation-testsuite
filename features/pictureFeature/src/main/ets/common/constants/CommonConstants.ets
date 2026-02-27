@@ -23,8 +23,8 @@ export class CommonConstants {
   static readonly COMMON_PADDING: number = 16;
   static readonly SMALL_FONTSIZE: number = 14;
   static readonly COMMON_FONTSIZE: number = 18;
-  static readonly COMMON_LINEHEIGHT: number = 20;
-  static readonly COMMON_FONTWEIGHT: number = 500;
+  static readonly COMMON_LINE_HEIGHT: number = 20;
+  static readonly COMMON_FONT_WEIGHT: number = 500;
   static readonly BACKGROUND_COLOR: string = '#f1f3f5ff';
   static readonly BUTTON_GROUP_MARGIN: string = '32vp';
   static readonly SHOOT_BUTTON_HEIGHT: number = 80;

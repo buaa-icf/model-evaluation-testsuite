@@ -15,7 +15,7 @@
 
 import { ListItem } from '../viewmodel/ListItem';
 
-export const totalinfo: Array<ListItem> = [
+export const TOTAL_INFO: Array<ListItem> = [
   {
     iconUrl: 'app.media.ic_order',
     name: '订单'

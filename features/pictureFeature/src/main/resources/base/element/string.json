@@ -5,19 +5,35 @@
       "value": "module description"
     },
     {
-      "name": "EntryAbility_desc",
+      "name": "entry_ability_desc",
       "value": "description"
     },
     {
-      "name": "EntryAbility_label",
+      "name": "entry_ability_label",
       "value": "label"
     },
     {
-      "name": "PictureFeatureAbility_desc",
+      "name": "write_image_video_reason",
+      "value": "read image video permission"
+    },
+    {
+      "name": "write_image_video_reason",
+      "value": "write image video permission"
+    },
+    {
+      "name": "camera_reason",
+      "value": "camera permission"
+    },
+    {
+      "name": "microphone_reason",
+      "value": "microphone permission"
+    },
+    {
+      "name": "picture_feature_ability_desc",
       "value": "PictureFeatureAbility Description"
     },
     {
-      "name": "PictureFeatureAbility_label",
+      "name": "picture_feature_ability_label",
       "value": "picture"
     },
     {

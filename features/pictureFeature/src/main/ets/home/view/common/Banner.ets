@@ -15,7 +15,7 @@
 
 import { BannerItem } from '../../viewmodel/BannerItem'
 import { bannerData } from '../../mock/BannerData'
-import { CommonConstants } from '../../../common/constants/CommonConstants'
+import { CommonConstants } from '../../../common'
 
 @Component
 export struct Banner {

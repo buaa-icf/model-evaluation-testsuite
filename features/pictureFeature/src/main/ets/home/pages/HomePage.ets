@@ -13,8 +13,7 @@
  * limitations under the License.
  */
 
-import { CommonConstants } from '../../common/constants/CommonConstants';
-import { RouteMap } from '../../common/constants/RouteMap';
+import { CommonConstants, RouteMap } from '../../common';
 import { Banner } from '../view/common/Banner';
 import { ModuleEntry } from '../view/common/ModuleEntry';
 import { Shoot } from '../view/common/Shoot';

@@ -18,7 +18,7 @@ import { advertDescriptionData, paidPackageData } from '../mock/VipPurchaseData'
 import { paymentService } from '@kit.PaymentKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { common } from '@kit.AbilityKit';
-import Logger from '../../common/utils/Logger';
+import { Logger } from '../../common';
 
 @Builder
 export function VipPurchaseBuilder(name: string, param: Object) {

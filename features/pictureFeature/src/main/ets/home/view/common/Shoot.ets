@@ -12,8 +12,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-import { CommonConstants } from "../../../common/constants/CommonConstants"
-import { RouteMap } from "../../../common/constants/RouteMap"
+import { CommonConstants, RouteMap } from "../../../common"
 
 
 @Component
@@ -27,7 +26,7 @@ export struct Shoot {
         .objectFit(ImageFit.Cover)
         .margin({ right: 18 })
       Text('拍摄照片')
-        .fontWeight(CommonConstants.COMMON_FONTWEIGHT)
+        .fontWeight(CommonConstants.COMMON_FONT_WEIGHT)
         .fontSize(CommonConstants.COMMON_FONTSIZE)
         .fontColor(Color.White)
     }

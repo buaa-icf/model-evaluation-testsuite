@@ -13,13 +13,58 @@
     "installationFree": false,
     "pages": "$profile:main_pages",
     "routerMap": "$profile:route_map",
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.READ_IMAGEVIDEO",
+        "reason": "$string:write_image_video_reason",
+        "usedScene": {
+          "abilities": [
+            "PictureFeatureAbility"
+          ],
+          "when": "inuse"
+        }
+      },
+      {
+        "name": "ohos.permission.WRITE_IMAGEVIDEO",
+        "reason": "$string:write_image_video_reason",
+        "usedScene": {
+          "abilities": [
+            "PictureFeatureAbility"
+          ],
+          "when": "inuse",
+        }
+      },
+      {
+        "name": "ohos.permission.PRIVACY_WINDOW",
+      },
+      {
+        "name": "ohos.permission.CAMERA",
+        "reason": "$string:camera_reason",
+        "usedScene": {
+          "abilities": [
+            "PictureFeatureAbility"
+          ],
+          "when": "inuse",
+        }
+      },
+      {
+        "name": "ohos.permission.MICROPHONE",
+        "reason": "$string:microphone_reason",
+        "usedScene": {
+          "abilities": [
+            "PictureFeatureAbility"
+          ],
+          "when": "inuse",
+        }
+      }
+    ],
     "abilities": [
       {
         "name": "PictureFeatureAbility",
         "srcEntry": "./ets/entryability/EntryAbility.ets",
-        "description": "$string:PictureFeatureAbility_desc",
+        "description": "$string:picture_feature_ability_desc",
         "icon": "$media:layered_image",
-        "label": "$string:PictureFeatureAbility_label",
+        "label": "$string:picture_feature_ability_label",
         "startWindowIcon": "$media:startIcon",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,
@@ -31,6 +76,20 @@
             "actions": [
               "ohos.want.action.home"
             ]
+          }
+        ]
+      }
+    ],
+    "extensionAbilities": [
+      {
+        "name": "EntryBackupAbility",
+        "srcEntry": "./ets/entrybackupability/EntryBackupAbility.ets",
+        "type": "backup",
+        "exported": false,
+        "metadata": [
+          {
+            "name": "ohos.extension.backup",
+            "resource": "$profile:backup_config"
           }
         ]
       }

@@ -14,9 +14,9 @@
  */
 
 
-import { CommonConstants } from '../common/constants/CommonConstants';
-import { HomePage } from '../home/pages/HomePage';
-import { MinePage } from '../mine/view/MinePage';
+import { CommonConstants } from '../common';
+import { HomePage } from '../home';
+import { MinePage } from '../mine';
 
 @Entry
 @Component

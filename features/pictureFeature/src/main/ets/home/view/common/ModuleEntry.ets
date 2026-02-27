@@ -16,7 +16,7 @@
 import { ModuleEntryItem, RouterParams } from '../../viewmodel/ModuleEntryItem'
 import { moduleEntryData } from '../../mock/ModuleEntryData'
 import { selectImages } from 'image_operation'
-import { CommonConstants } from '../../../common/constants/CommonConstants'
+import { CommonConstants } from '../../../common'
 
 @Component
 export struct ModuleEntry {

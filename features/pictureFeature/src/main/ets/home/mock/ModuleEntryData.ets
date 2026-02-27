@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { RouteMap } from '../../common/constants/RouteMap'
+import { RouteMap } from '../../common'
 import { ModuleEntryItem } from '../viewmodel/ModuleEntryItem'
 
 export const moduleEntryData: ModuleEntryItem[] = [

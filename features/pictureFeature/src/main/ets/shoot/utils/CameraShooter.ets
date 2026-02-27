@@ -86,12 +86,47 @@ export async function cameraShooting(cameraPosition: number, surfaceId: string,
   if (photoSession === undefined) {
     return [];
   }
-  photoSession.beginConfig();
-  photoSession.addInput(cameraInput);
-  photoSession.addOutput(previewOutput);
-  photoSession.addOutput(photoOutPut);
-  await photoSession.commitConfig();
-  await photoSession.start();
+  try {
+    photoSession.beginConfig();
+    photoSession.addInput(cameraInput);
+    photoSession.addOutput(previewOutput);
+    photoSession.addOutput(photoOutPut);
+    await photoSession.commitConfig();
+    await photoSession.start();
+  } catch (error) {
+    console.error('Error configuring or starting photo session:', error);
+    // 回滚已添加的输入和输出
+    if (photoSession) {
+      try {
+        await photoSession.stop();
+        await photoSession.release();
+      } catch (e) {
+        console.error('Error stopping or releasing photo session:', e);
+      }
+    }
+    // 释放已创建的输入和输出
+    if (cameraInput) {
+      try {
+        await cameraInput.close();
+      } catch (e) {
+        console.error('Error closing camera input:', e);
+      }
+    }
+    if (previewOutput) {
+      try {
+        await previewOutput.release();
+      } catch (e) {
+        console.error('Error releasing preview output:', e);
+      }
+    }
+    if (photoOutPut) {
+      try {
+        await photoOutPut.release();
+      } catch (e) {
+        console.error('Error releasing photo output:', e);
+      }
+    }
+  }
   // Check whether the device supports the flash.
   let flashStatus: boolean = photoSession.hasFlash();
   if (flashStatus) {
