@@ -13,8 +13,7 @@
  *   limitations under the License.
  */
 
-import { CommonConstants, FriendCircleList, FriendCircleObj, LazyDataSource, TopicListItemComp } from '../../common/Index';
-import { JSON } from '@kit.ArkTS';
+import { CommonConstants, FriendCircleList, FriendCircleObj, LazyDataSource, TopicListItemComp } from '../../common';
 
 @Component
 export struct ExperienceComp {

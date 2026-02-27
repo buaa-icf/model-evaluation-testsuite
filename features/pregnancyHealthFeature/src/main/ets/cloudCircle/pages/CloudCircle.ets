@@ -1,4 +1,4 @@
-﻿/*
+/*
  *   Copyright (c) 2025 Huawei Device Co., Ltd.
  *   Licensed under the Apache License, Version 2.0 (the "License");
  *   you may not use this file except in compliance with the License.
@@ -14,7 +14,7 @@
  */
 
 import ComponentUtils from '@ohos.arkui.UIContext';
-import { CommonConstants } from '../../common/Index';
+import { CommonConstants } from '../../common';
 import { Constants } from '../constants/Constants';
 import { ActivityComp } from '../components/Activity';
 import { SquareComp } from '../components/Square';

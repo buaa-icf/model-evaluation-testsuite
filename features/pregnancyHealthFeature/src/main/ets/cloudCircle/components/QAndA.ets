@@ -1,4 +1,4 @@
-﻿/*
+/*
  *   Copyright (c) 2025 Huawei Device Co., Ltd.
  *   Licensed under the Apache License, Version 2.0 (the "License");
  *   you may not use this file except in compliance with the License.
@@ -13,7 +13,7 @@
  *   limitations under the License.
  */
 
-import { CommonConstants, LazyDataSource, BreakPointUtil } from '../../common/Index';
+import { CommonConstants, LazyDataSource, BreakPointUtil } from '../../common';
 import { QAndAData, QAndAList } from '../model/QAndAModel';
 
 @Component

@@ -1,4 +1,4 @@
-﻿/*
+/*
  *   Copyright (c) 2025 Huawei Device Co., Ltd.
  *   Licensed under the Apache License, Version 2.0 (the "License");
  *   you may not use this file except in compliance with the License.
@@ -14,7 +14,7 @@
  */
 
 import { ActivityData, ActivityList } from '../model/ActivityModel';
-import { CommonConstants, LazyDataSource } from '../../common/Index';
+import { CommonConstants, LazyDataSource } from '../../common';
 
 @Component
 export struct ActivityComp {

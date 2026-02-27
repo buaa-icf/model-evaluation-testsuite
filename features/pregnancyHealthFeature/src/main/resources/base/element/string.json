@@ -5,11 +5,11 @@
       "value": "module description"
     },
     {
-      "name": "pregnancyHealthFeatureAbility_desc",
+      "name": "pregnancy_health_feature_ability_desc",
       "value": "description"
     },
     {
-      "name": "pregnancyHealthFeatureAbility_label",
+      "name": "pregnancy_health_feature_ability_label",
       "value": "HealthyPregnancy"
     },
     {

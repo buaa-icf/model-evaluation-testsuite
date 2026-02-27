@@ -13,7 +13,7 @@
       "value": "label"
     },
     {
-      "name": "write_image_video_reason",
+      "name": "read_image_video_reason",
       "value": "read image video permission"
     },
     {

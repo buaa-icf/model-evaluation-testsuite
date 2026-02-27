@@ -1,4 +1,4 @@
-﻿/*
+/*
  *   Copyright (c) 2025 Huawei Device Co., Ltd.
  *   Licensed under the Apache License, Version 2.0 (the "License");
  *   you may not use this file except in compliance with the License.
@@ -13,7 +13,7 @@
  *   limitations under the License.
  */
 
-import { CommonConstants, NavData, NavItemComp, ToggleComp } from '../../common/Index';
+import { CommonConstants, NavData, NavItemComp, ToggleComp } from '../../common';
 import { CalendarComp } from '../components/CalendarComp';
 import { Constants } from '../constants/Constants';
 import { MenstruationNavList, PregnancyNavList, ParentingNavList } from '../model/NavModel';

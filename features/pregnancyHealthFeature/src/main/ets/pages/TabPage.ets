@@ -13,12 +13,12 @@
  *   limitations under the License.
  */
 
-import { CommonConstants, dropPositingPage } from '../common/Index';
+import { CommonConstants, dropPositingPage } from '../common';
 import { Constants } from '../constants/Constants';
-import { RecommendPage } from '../recommend/pages/RecommendPage';
-import { CloudCircle } from '../cloudCircle/pages/CloudCircle';
-import { MinePage } from '../mine/pages/MinePage';
-import { RecordPage } from '../record/pages/RecordPage';
+import { RecommendPage } from '../recommend';
+import { CloudCircle } from '../cloudCircle';
+import { MinePage } from '../mine';
+import { RecordPage } from '../record';
 
 @Component
 export struct TabPage {

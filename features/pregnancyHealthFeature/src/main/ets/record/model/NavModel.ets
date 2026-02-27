@@ -13,7 +13,7 @@
  *   limitations under the License.
  */
 
-import { NavData } from '../../common/Index';
+import { NavData } from '../../common';
 
 // 月经
 export const MenstruationNavList: NavData[] = [
@@ -22,7 +22,7 @@ export const MenstruationNavList: NavData[] = [
   { image: $r('app.media.mood'), title: '心情' },
   { image: $r('app.media.diary'), title: '日记' },
   { image: $r('app.media.symptom'), title: '症状' },
-  { image: $r('app.media.leukorrhea'), title: '白带' },
+  { image: $r('app.media.leucorrhoea'), title: '白带' },
 ];
 
 
