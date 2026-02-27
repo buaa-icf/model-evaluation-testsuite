@@ -16,10 +16,7 @@
 import { HeaderBar } from './HeaderBar';
 import { OrderListContent } from './OrderListContent';
 import { OrderDetailConstants } from '../constants/OrderDetailConstants';
-import { EmptyComponent } from '../../common/components/EmptyComponent';
-import { OrderOperationStatus } from '../../common/viewmodel/OrderModel';
-import { StyleConstants } from '../../common/constants/StyleConstants';
-import { BreakpointConstants } from '../../common/constants/BreakpointConstants';
+import { EmptyComponent, OrderOperationStatus, StyleConstants, BreakpointConstants } from '../../common';
 
 @Component
 export struct OrderDetailList {

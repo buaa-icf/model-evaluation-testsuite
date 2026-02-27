@@ -12,7 +12,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { StyleConstants } from '../../common';
 
 @Component
 export struct IntroduceText {

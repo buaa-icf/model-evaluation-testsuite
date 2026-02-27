@@ -13,9 +13,7 @@
  * limitations under the License.
  */
 
-import { StyleConstants } from '../../common/constants/StyleConstants';
-import { BreakpointConstants } from '../../common/constants/BreakpointConstants';
-import { BreakPointType } from '../../common/utils/BreakpointSystem';
+import { StyleConstants, BreakpointConstants, BreakPointType, AlbumService } from '../../common';
 import { ConversationDetailBottom } from './ConversationDetailBottom';
 import ConversationDetailItem from './ConversationDetailItem';
 import { ConversationDetailTopSearch } from './ConversationDetailTopSearch';
@@ -26,7 +24,6 @@ import {
 } from '../viewmodel/ConversationViewModel';
 import { window } from '@kit.ArkUI';
 import { inputMethod } from '@kit.IMEKit';
-import AlbumService from '../../common/service/AlbumService';
 import { photoAccessHelper } from '@kit.MediaLibraryKit';
 import { ImageViewerComponent } from 'image_operation';
 import { ButtonWithWaterRipples } from './ButtonWithWaterRipples';
@@ -276,8 +273,15 @@ export struct ConversationDetail {
   onOpenAddDlg() {
     this.isAddDlgOpen = true;
     if (this.keyBoardHeight > 0) {
-      const inputMethodController = inputMethod.getController();
-      inputMethodController.stopInputSession();
+      try {
+        const inputMethodController = inputMethod.getController();
+        inputMethodController.stopInputSession().catch((error: BusinessError) => {
+          console.error('Failed to stop input session:', error);
+        });
+      } catch (error) {
+        console.error('Error while getting input method controller:', error);
+      }
+
     }
   }
 }

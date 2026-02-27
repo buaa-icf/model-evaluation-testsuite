@@ -13,9 +13,7 @@
  * limitations under the License.
  */
 
-import { StyleConstants } from '../common/constants/StyleConstants';
-import { Order } from '../common/viewmodel/OrderModel';
-import { BreakpointConstants } from '../common/constants/BreakpointConstants';
+import { StyleConstants, Order, BreakpointConstants } from '../common';
 import { MainPage } from './MainPage';
 
 @Entry

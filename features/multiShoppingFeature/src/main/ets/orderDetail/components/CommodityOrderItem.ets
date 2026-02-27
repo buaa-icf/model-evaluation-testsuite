@@ -13,12 +13,11 @@
  * limitations under the License.
  */
 
-import { Order } from '../../common/viewmodel/OrderModel';
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { Order, StyleConstants } from '../../common';
 
 @Component
 export struct CommodityOrderItem {
-  private orderData?: Order;
+  orderData?: Order;
   private onCommodityClick: () => void = () => {
   };
 

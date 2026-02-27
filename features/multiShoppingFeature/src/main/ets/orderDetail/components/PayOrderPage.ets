@@ -14,8 +14,7 @@
  */
 
 import { PayOrder } from './PayOrder';
-import { LocalDataManager } from '../../common/utils/LocalDataManager';
-import { Order, OrderParam } from '../../common/viewmodel/OrderModel';
+import { LocalDataManager, Order, OrderParam } from '../../common';
 
 @Builder
 export function PayOrderPageBuilder() {
@@ -23,7 +22,7 @@ export function PayOrderPageBuilder() {
 }
 
 @Component
-struct PayOrderPage {
+export struct PayOrderPage {
   @Consume('orderList') data: Order[];
   @State totalPrice: number = 0;
   @Consume('pageInfo') pageInfos: NavPathStack;

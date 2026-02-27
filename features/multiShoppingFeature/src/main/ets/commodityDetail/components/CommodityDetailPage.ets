@@ -13,7 +13,6 @@
  * limitations under the License.
  */
 
-import { Commodity } from '../../common/viewmodel/CommodityModel';
 import { CommodityDetail } from './CommodityDetail';
 
 @Builder

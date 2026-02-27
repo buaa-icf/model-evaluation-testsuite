@@ -13,8 +13,7 @@
  * limitations under the License.
  */
 
-import { Order, OrderOperationStatus, OrderType } from '../../common/viewmodel/OrderModel';
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { Order, OrderOperationStatus, OrderType, StyleConstants } from '../../common';
 import { orderButton, memberButton, activityButton } from '../viewmodel/PersonalData';
 import { IconButton } from './IconButton';
 import { PersonalConstants } from '../constants/PersonalConstants';

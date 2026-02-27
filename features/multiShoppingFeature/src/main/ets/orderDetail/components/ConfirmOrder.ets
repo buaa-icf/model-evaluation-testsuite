@@ -16,11 +16,7 @@
 import { AddressInfo } from './AddressInfo';
 import { HeaderBar } from './HeaderBar';
 import { CommodityOrderList } from './CommodityOrderList';
-import { LocalDataManager } from '../../common/utils/LocalDataManager';
-import { Order, OrderOperationStatus, PersonInfo } from '../../common/viewmodel/OrderModel';
-import { GridConstants } from '../../common/constants/GridConstants';
-import { StyleConstants } from '../../common/constants/StyleConstants';
-import { InsertOrderProps, OrderParam } from '../../common/viewmodel/OrderModel';
+import { LocalDataManager, Order, OrderOperationStatus, GridConstants, StyleConstants, InsertOrderProps, OrderParam } from '../../common';
 
 @Component
 export struct ConfirmOrder {

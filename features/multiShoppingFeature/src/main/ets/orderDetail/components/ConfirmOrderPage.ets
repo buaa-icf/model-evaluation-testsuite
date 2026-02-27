@@ -14,8 +14,7 @@
  */
 
 import { ConfirmOrder } from './ConfirmOrder';
-import { Order, PersonInfo } from '../../common/viewmodel/OrderModel';
-import { Logger } from '../../common/utils/Logger';
+import { Order, PersonInfo, Logger } from '../../common';
 
 @Builder
 export function ConfirmOrderPageBuilder() {
@@ -23,7 +22,7 @@ export function ConfirmOrderPageBuilder() {
 }
 
 @Component
-struct ConfirmOrderPage {
+export struct ConfirmOrderPage {
   @Provide('amount') amount: number = 0;
   @Consume('orderList') orderList: Order[];
   @State address: PersonInfo = {};

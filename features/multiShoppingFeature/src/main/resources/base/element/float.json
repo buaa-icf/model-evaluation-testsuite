@@ -10,7 +10,7 @@
     },
     {
       "name": "phone_icon_left",
-      "value": "24pv"
+      "value": "24vp"
     },
     {
       "name": "item_delete_margin_left",
@@ -745,7 +745,7 @@
       "value": "250vp"
     },
     {
-      "name": "orderstatus_margin_top",
+      "name": "order_status_margin_top",
       "value": "-10"
     },
     {
@@ -761,7 +761,7 @@
       "value": "-120"
     },
     {
-      "name": "addressinfo_margin_top",
+      "name": "address_info_margin_top",
       "value": "20"
     },
     {

@@ -68,10 +68,15 @@ export struct CameraPage {
   async requestCameraPermission() {
     let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
     let atManager = abilityAccessCtrl.createAtManager();
-    let grantStatus = await atManager.requestPermissionsFromUser(context, ['ohos.permission.CAMERA']);
-    if (grantStatus.authResults[0] === 0) {
-      this.userGrant = true;
+    try {
+      let grantStatus = await atManager.requestPermissionsFromUser(context, ['ohos.permission.CAMERA']);
+      if (grantStatus.authResults[0] === 0) {
+        this.userGrant = true;
+      }
+    } catch (error) {
+      hilog.error(0x0000, 'CameraPage', 'Error requesting camera permission: %{public}s', error);
     }
+
   }
 
   @Builder

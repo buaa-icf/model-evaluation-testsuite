@@ -14,9 +14,7 @@
  */
 
 import { OrderDetailList } from './OrderDetailList';
-import { LocalDataManager } from '../../common/utils/LocalDataManager';
-import { Order } from '../../common/viewmodel/OrderModel';
-import { Commodity } from '../../common/viewmodel/CommodityModel';
+import { LocalDataManager, Order, Commodity } from '../../common';
 
 @Builder
 export function OrderDetailListPageBuilder() {
@@ -24,7 +22,7 @@ export function OrderDetailListPageBuilder() {
 }
 
 @Component
-struct OrderDetailListPage {
+export struct OrderDetailListPage {
   @Consume('orderList') orderList: Order[];
   @Provide commodityList: Commodity[] = [];
   @Provide currentTabIndex: number = 0;

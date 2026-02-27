@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { StyleConstants } from '../../common';
 import { deviceInfo } from '@kit.BasicServicesKit';
 
 @Builder

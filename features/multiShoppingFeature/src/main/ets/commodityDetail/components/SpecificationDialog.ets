@@ -13,44 +13,40 @@
  * limitations under the License.
  */
 
-import { Specification, Commodity, KV } from '../../common/viewmodel/CommodityModel';
-import { CounterProduct } from '../../common/components/CounterProduct';
-import { GridConstants } from '../../common/constants/GridConstants';
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { Specification, Commodity, KV, CounterProduct, GridConstants, StyleConstants, ProductSpecification } from '../../common';
 import { CapsuleGroupButton } from './CapsuleGroupButton';
 import { ColorChange, FinishType } from '../viewmodel/TypeModel';
 import { CommodityConstants } from '../constants/CommodityConstants';
-import { ProductSpecification } from '../../common/viewmodel/ProductModel';
 
 @CustomDialog
 export struct SpecificationDialog {
   @State colorChange: ColorChange = {
-    颜色: '',
-    版本: '',
-    网络制式: '',
-    类型: ''
+    color: '',
+    version: '',
+    networkStandard: '',
+    type: ''
   };
   @Link data: Commodity;
   @Link count: number;
   @Link selectTags: ProductSpecification[];
   @Link productOptions: string;
   controller?: CustomDialogController;
-  private onFinish?: (type: FinishType, count: number, selectKeys: ProductSpecification[]) => void;
+  onFinish?: (type: FinishType, count: number, selectKeys: ProductSpecification[]) => void;
 
   aboutToAppear() {
     this.selectTags.forEach((item) => {
       switch (item.name) {
         case '颜色':
-          this.colorChange.颜色 = item.value;
+          this.colorChange.color = item.value;
           break;
         case '版本':
-          this.colorChange.版本 = item.value;
+          this.colorChange.version = item.value;
           break;
         case '网络制式':
-          this.colorChange.网络制式 = item.value;
+          this.colorChange.networkStandard = item.value;
           break;
         case '类型':
-          this.colorChange.类型 = item.value;
+          this.colorChange.type = item.value;
           break;
         default:
           break;
@@ -181,16 +177,16 @@ export struct SpecificationDialog {
     let temp: string = '';
     switch (key) {
       case '颜色':
-        temp = this.colorChange.颜色;
+        temp = this.colorChange.color;
         break;
       case '版本':
-        temp = this.colorChange.版本;
+        temp = this.colorChange.version;
         break;
       case '网络制式':
-        temp = this.colorChange.网络制式;
+        temp = this.colorChange.networkStandard;
         break;
       case '类型':
-        temp = this.colorChange.类型;
+        temp = this.colorChange.type;
         break;
       default:
         break;
@@ -235,16 +231,16 @@ export struct SpecificationDialog {
       if (parentId === item.name) {
         switch (parentId) {
           case '颜色':
-            this.colorChange.颜色 = tag.value;
+            this.colorChange.color = tag.value;
             break;
           case '版本':
-            this.colorChange.版本 = tag.value;
+            this.colorChange.version = tag.value;
             break;
           case '网络制式':
-            this.colorChange.网络制式 = tag.value;
+            this.colorChange.networkStandard = tag.value;
             break;
           case '类型':
-            this.colorChange.类型 = tag.value;
+            this.colorChange.type = tag.value;
             break;
           default:
             break;

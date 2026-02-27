@@ -13,13 +13,65 @@
     "installationFree": false,
     "pages": "$profile:main_pages",
     "routerMap": "$profile:route_map",
+    "requestPermissions": [
+      {
+        "name" : "ohos.permission.APPROXIMATELY_LOCATION",
+        "reason": "$string:location_reason",
+        "usedScene": {
+          "abilities": [
+            "MultiShoppingFeatureAbility"
+          ],
+          "when":"inuse"
+        }
+      },
+      {
+        "name" : "ohos.permission.MICROPHONE",
+        "reason": "$string:microphone_reason",
+        "usedScene": {
+          "abilities": [
+            "MultiShoppingFeatureAbility"
+          ],
+          "when":"inuse"
+        }
+      },
+      {
+        "name" : "ohos.permission.CAMERA",
+        "reason": "$string:camera_reason",
+        "usedScene": {
+          "abilities": [
+            "MultiShoppingFeatureAbility"
+          ],
+          "when":"inuse"
+        }
+      },
+      {
+        "name" : "ohos.permission.READ_PASTEBOARD",
+        "reason": "$string:pasteboard_reason",
+        "usedScene": {
+          "abilities": [
+            "MultiShoppingFeatureAbility"
+          ],
+          "when":"inuse"
+        }
+      },
+      {
+        "name" : "ohos.permission.WRITE_IMAGEVIDEO",
+        "reason": "$string:write_image_video_reason",
+        "usedScene": {
+          "abilities": [
+            "MultiShoppingFeatureAbility"
+          ],
+          "when":"inuse"
+        }
+      }
+    ],
     "abilities": [
       {
         "name": "MultiShoppingFeatureAbility",
         "srcEntry": "./ets/entryability/EntryAbility.ets",
-        "description": "$string:MultiShoppingFeatureAbility_desc",
+        "description": "$string:multi_shopping_feature_ability_desc",
         "icon": "$media:icon",
-        "label": "$string:MultiShoppingFeatureAbility_label",
+        "label": "$string:multi_shopping_feature_ability_label",
         "startWindowIcon": "$media:icon",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,

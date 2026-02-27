@@ -13,8 +13,7 @@
  * limitations under the License.
  */
 
-import { StyleConstants } from '../../common/constants/StyleConstants';
-import { BreakpointConstants } from '../../common/constants/BreakpointConstants';
+import { StyleConstants, BreakpointConstants } from '../../common';
 import { HomeConstants } from '../constant/HomeConstants';
 import { StandardIcon } from './StandardIcon';
 

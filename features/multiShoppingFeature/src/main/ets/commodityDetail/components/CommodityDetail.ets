@@ -13,17 +13,7 @@
  * limitations under the License.
  */
 
-import { BreakpointConstants } from '../../common/constants/BreakpointConstants';
-import { BreakPointType } from '../../common/utils/BreakpointSystem';
-import { getCurrentLocation } from '../../common/utils/LocationManager';
-import { Order } from '../../common/viewmodel/OrderModel';
-import { ProductSpecification, ShopProps } from '../../common/viewmodel/ProductModel';
-import { LocalDataManager } from '../../common/utils/LocalDataManager';
-import { Commodity, Specification } from '../../common/viewmodel/CommodityModel';
-import { StyleConstants } from '../../common/constants/StyleConstants';
-import { GridConstants } from '../../common/constants/GridConstants';
-import { CommonDataSource } from '../../common/utils/CommonDataSource';
-import { getID } from '../../common/utils/Utils';
+import { BreakpointConstants, BreakPointType, getCurrentLocation, Order, ProductSpecification, ShopProps, LocalDataManager, Commodity, Specification, StyleConstants, GridConstants, CommonDataSource, getID } from '../../common';
 import { FinishType } from '../viewmodel/TypeModel';
 import { SpecificationDialog } from './SpecificationDialog';
 import { barData, userEvaluate, moreEvaluate, serviceList, Evaluate, BarData } from '../viewmodel/CommodityDetailData';
@@ -139,6 +129,8 @@ export struct CommodityDetail {
             { 'latitude': location.latitude, 'longitude': location.longitude, 'maxItems': 1 };
           geoLocationManager.getAddressesFromLocation(req).then((data) => {
             this.location = data[0].placeName || '';
+          }).catch(() => {
+            this.location = '';
           });
         }
       });

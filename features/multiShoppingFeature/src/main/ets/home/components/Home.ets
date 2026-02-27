@@ -14,12 +14,7 @@
  */
 
 import { searchSwiper, classifyTitle, swiperImage, activityTitle, ActivityTitleModel } from '../viewmodel/HomeData';
-import { LocalDataManager } from '../../common/utils/LocalDataManager';
-import { CommodityList } from '../../common/components/CommodityList';
-import { Commodity } from '../../common/viewmodel/CommodityModel';
-import { StyleConstants } from '../../common/constants/StyleConstants';
-import { BreakpointConstants } from '../../common/constants/BreakpointConstants';
-import { Order } from '../../common/viewmodel/OrderModel';
+import { LocalDataManager, CommodityList, Commodity, StyleConstants, BreakpointConstants } from '../../common';
 import { PictureRecognize } from '../utils/PictureRecognize';
 
 @Component

@@ -1,11 +1,8 @@
 import common from '@ohos.app.ability.common';
 import { display } from '@kit.ArkUI';
-import { image } from '@kit.ImageKit';
 import { SearchSimilarDialog } from './SearchSimilarDialog';
 import CameraService from '../service/CameraService';
-import { BreakpointConstants } from '../../common/constants/BreakpointConstants';
-import { Constants } from '../../common/constants/CameraConstants';
-import AlbumService from '../../common/service/AlbumService';
+import { BreakpointConstants, AlbumService } from '../../common';
 import { photoAccessHelper } from '@kit.MediaLibraryKit';
 
 @Component
@@ -20,7 +17,7 @@ export struct CustomCamera {
   @State cameraWidth: number = 360; // 设置预览流宽度，默认单位：vp
   @State offsetX: number = 0; // 设置预览流x轴方向偏移量，默认单位：vp
   @State offsetY: number = 0; // 设置预览流y轴方向偏移量，默认单位：vp
-  private xcomponentController: XComponentController = new XComponentController;
+  private xComponentController: XComponentController = new XComponentController;
   private surfaceId: string = '';
   @State url: string = '';
   dialogController: CustomDialogController = new CustomDialogController({
@@ -55,10 +52,10 @@ export struct CustomCamera {
       Column() {
         XComponent({
           type: XComponentType.SURFACE,
-          controller: this.xcomponentController
+          controller: this.xComponentController
         })
           .onLoad(async () => {
-            this.surfaceId = this.xcomponentController.getXComponentSurfaceId();
+            this.surfaceId = this.xComponentController.getXComponentSurfaceId();
             this.setDisplay(this.getUIContext());
             this.init();
           })

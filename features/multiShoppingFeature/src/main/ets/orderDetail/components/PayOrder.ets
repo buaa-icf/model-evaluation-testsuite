@@ -16,11 +16,7 @@
 import { CommodityOrderList } from './CommodityOrderList';
 import { AddressInfo } from './AddressInfo';
 import { OrderDetailConstants } from '../constants/OrderDetailConstants';
-import { LocalDataManager } from '../../common/utils/LocalDataManager';
-import { formatDate } from '../../common/utils/Utils';
-import { Order, OrderOperationStatus, UpdateOrderProps } from '../../common/viewmodel/OrderModel';
-import { StyleConstants } from '../../common/constants/StyleConstants';
-import { GridConstants } from '../../common/constants/GridConstants';
+import { LocalDataManager, formatDate, Order, OrderOperationStatus, UpdateOrderProps, StyleConstants, GridConstants } from '../../common';
 
 @Component
 export struct PayOrder {
@@ -61,7 +57,7 @@ export struct PayOrder {
         .width($r('app.float.vp_twelve'))
         .height($r('app.float.vp_twenty_four'));
     }
-    .margin({ top: $r('app.float.orderstatus_margin_top') })
+    .margin({ top: $r('app.float.order_status_margin_top') })
 
     .zIndex(2)
     .padding($r('app.float.vp_twelve'))
@@ -192,7 +188,7 @@ export struct PayOrder {
                     this.OrderStatus();
                     AddressInfo()
                       .margin({
-                        top: $r('app.float.addressinfo_margin_top')
+                        top: $r('app.float.address_info_margin_top')
                       });
                     CommodityOrderList();
                     this.CostInfo();

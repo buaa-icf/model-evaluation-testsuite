@@ -14,21 +14,11 @@
  */
 
 import { ShopCartConstants } from '../constants/ShopCartConstants';
-import { LocalDataManager } from '../../common/utils/LocalDataManager';
-import { Logger } from '../../common/utils/Logger';
-import { CounterProduct } from '../../common/components/CounterProduct';
-import { CommodityList } from '../../common/components/CommodityList';
-import { EmptyComponent } from '../../common/components/EmptyComponent';
-import { Commodity } from '../../common/viewmodel/CommodityModel';
-import { Product } from '../../common/viewmodel/ProductModel';
-import { StyleConstants } from '../../common/constants/StyleConstants';
-import { BreakpointConstants } from '../../common/constants/BreakpointConstants';
-import { Order } from '../../common/viewmodel/OrderModel';
-import { SelectProducts, UpdateShopProps } from '../../common/viewmodel/ProductModel';
+import { LocalDataManager, Logger, CounterProduct, CommodityList, EmptyComponent, Commodity, Product, StyleConstants, BreakpointConstants, Order, SelectProducts, UpdateShopProps } from '../../common';
 
 @Component
 export struct ShopCart {
-  private onNeedUpdate?: () => void;
+  onNeedUpdate?: () => void;
   @StorageProp('currentBreakpoint') currentBreakpoint: string = 'sm';
   @Link @Watch('onListChange') products: Array<Product>;
   @State sumPrice: number = 0;

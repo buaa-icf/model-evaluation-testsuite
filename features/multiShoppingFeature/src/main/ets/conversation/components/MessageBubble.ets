@@ -13,8 +13,7 @@
  * limitations under the License.
  */
 
-import { StyleConstants } from '../../common/constants/StyleConstants';
-import { BreakpointConstants } from '../../common/constants/BreakpointConstants';
+import { StyleConstants, BreakpointConstants } from '../../common';
 import { HomeConstants } from '../constant/HomeConstants';
 import { ConversationListData } from '../viewmodel/ConversationViewModel';
 import { AVPlayer } from '../viewmodel/AVPlayer';
@@ -23,12 +22,12 @@ import { AVPlayer } from '../viewmodel/AVPlayer';
 export struct MessageBubble {
   @StorageProp('currentBreakpoint') currentBreakpoint: string = BreakpointConstants.BREAKPOINT_SM;
   @Link receivedName: Resource;
-  private isReceived: boolean = !HomeConstants.IS_RECEIVED;
-  private content: string = '';
-  private type?: number;
+  isReceived: boolean = !HomeConstants.IS_RECEIVED;
+  content: string = '';
+  type?: number;
   avatar1: Resource = $r('app.media.avatar1');
   avatar2: Resource = $r('app.media.avatar7');
-  private onPreviewImg = (content: string) => {
+  onPreviewImg = (content: string) => {
   };
   avPlayer = new AVPlayer();
 

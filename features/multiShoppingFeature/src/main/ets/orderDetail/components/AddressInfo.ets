@@ -13,8 +13,7 @@
  * limitations under the License.
  */
 
-import { StyleConstants } from '../../common/constants/StyleConstants';
-import { PersonInfo } from '../../common/viewmodel/OrderModel';
+import { StyleConstants, PersonInfo } from '../../common';
 
 @Component
 export struct AddressInfo {

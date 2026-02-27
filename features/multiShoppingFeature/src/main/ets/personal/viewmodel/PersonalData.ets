@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { OrderType } from '../../common/viewmodel/OrderModel';
+import { OrderType } from '../../common';
 import { IconButtonModel } from './IconButtonModel';
 
 const orderButton: IconButtonModel[] = [

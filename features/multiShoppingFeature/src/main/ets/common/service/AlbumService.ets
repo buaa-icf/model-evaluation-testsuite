@@ -13,6 +13,8 @@ class AlbumService {
     let photoPicker = new photoAccessHelper.PhotoViewPicker();
     photoPicker.select(photoOption).then((result) => {
       callback(result);
+    }).catch((error: BusinessError) => {
+      console.error('Error selecting picture:', error);
     });
   }
 }

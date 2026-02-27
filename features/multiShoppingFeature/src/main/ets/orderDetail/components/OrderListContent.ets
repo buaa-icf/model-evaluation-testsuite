@@ -16,14 +16,7 @@
 import { CommodityOrderItem } from './CommodityOrderItem';
 import { payEnum, statusEnum } from '../viewmodel/OrderData';
 import { OrderDetailConstants } from '../constants/OrderDetailConstants';
-import { LocalDataManager } from '../../common/utils/LocalDataManager';
-import { OrderOperationStatus, Order, OrderParam, UpdateOrderProps } from '../../common/viewmodel/OrderModel';
-import { Commodity } from '../../common/viewmodel/CommodityModel';
-import { EmptyComponent } from '../../common/components/EmptyComponent';
-import { CommodityList } from '../../common/components/CommodityList';
-import { StyleConstants } from '../../common/constants/StyleConstants';
-import { BreakpointConstants } from '../../common/constants/BreakpointConstants';
-import { GridConstants } from '../../common/constants/GridConstants';
+import { LocalDataManager, OrderOperationStatus, Order, OrderParam, UpdateOrderProps, Commodity, EmptyComponent, CommodityList, StyleConstants, BreakpointConstants, GridConstants } from '../../common';
 
 @Component
 export struct OrderListContent {
@@ -31,7 +24,7 @@ export struct OrderListContent {
   @StorageProp('currentBreakpoint') currentBreakpoint: string = 'sm';
   @Consume orderList: Order[];
   @Consume commodityList: Commodity[];
-  private status: OrderOperationStatus = OrderOperationStatus.ALLStatus;
+  status: OrderOperationStatus = OrderOperationStatus.ALLStatus;
   private localDataManager: LocalDataManager = LocalDataManager.instance();
 
   paymentHandler(orderId: string, status: number, msg: string | Resource) {

@@ -71,7 +71,7 @@ export struct AddressFormPage {
 
             Column() {
               TextInput({ placeholder: '姓名', text: this.personInfo.name })
-                .backgroundColor('#FFFFFF')
+                .backgroundColor($r('sys.color.white'))
                 .contentType(ContentType.PERSON_FULL_NAME)
                 .onChange((val: string) => {
                   this.personInfo.name = val;
@@ -92,7 +92,7 @@ export struct AddressFormPage {
 
             Column() {
               TextInput({ placeholder: '手机号码', text: this.personInfo.phone })
-                .backgroundColor('#FFFFFF')
+                .backgroundColor($r('sys.color.white'))
                 .contentType(ContentType.PHONE_NUMBER)
                 .onChange((val: string) => {
                   this.personInfo.phone = val;
@@ -113,7 +113,7 @@ export struct AddressFormPage {
 
             Column() {
               TextInput({ placeholder: '带街道的详细地址', text: this.personInfo.stressAddress })
-                .backgroundColor('#FFFFFF')
+                .backgroundColor($r('sys.color.white'))
                 .contentType(ContentType.DETAIL_INFO_WITHOUT_STREET)
                 .onChange(async (val: string) => {
                   hilog.info(0x0000, 'testTag', 'onChange');
@@ -129,7 +129,7 @@ export struct AddressFormPage {
           };
         }
         .width('100%')
-        .backgroundColor('#FFFFFF')
+        .backgroundColor($r('sys.color.white'))
         .borderRadius(16)
         .padding({
           left: 20,
@@ -143,7 +143,7 @@ export struct AddressFormPage {
             placeholder: '粘贴收货人姓名、手机号、收货地址，可快速填写收货信息',
             text: this.message
           })
-            .backgroundColor('#FFFFFF');
+            .backgroundColor($r('sys.color.white'));
           Row() {
             PasteButton().onClick((event: ClickEvent, result: PasteButtonOnClickResult) => {
               if (PasteButtonOnClickResult.SUCCESS === result) {
@@ -158,7 +158,7 @@ export struct AddressFormPage {
           .margin({ top: 10 });
         }
         .width('100%')
-        .backgroundColor('#FFFFFF')
+        .backgroundColor($r('sys.color.white'))
         .borderRadius(16)
         .padding({
           left: 10,

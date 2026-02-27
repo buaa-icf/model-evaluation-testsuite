@@ -17,7 +17,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 import { camera } from '@kit.CameraKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { JSON } from '@kit.ArkTS';
-import { Logger } from '../../common/utils/Logger';
+import { Logger } from '../../common';
 import { common } from '@kit.AbilityKit';
 import { image } from '@kit.ImageKit';
 
@@ -201,7 +201,11 @@ class CameraService {
       quality: camera.QualityLevel.QUALITY_LEVEL_HIGH,
       mirror: false
     };
-    await this.photoOutput?.capture(photoSettings);
+    try {
+      await this.photoOutput?.capture(photoSettings);
+    } catch (error) {
+      Logger.error(TAG, `takePicture fail: error: ${error}`);
+    }
     Logger.info(TAG, 'takePicture end');
   }
 

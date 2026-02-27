@@ -30,22 +30,22 @@
     },
     {
       "name": "module_desc",
-      "value": "multishopping Feature Module"
+      "value": "multi-shopping Feature Module"
     },
     {
-      "name": "MultiShoppingFeatureAbility_desc",
+      "name": "multi_shopping_feature_ability_desc",
       "value": "Multi-shopping Feature Ability"
     },
     {
-      "name": "MultiShoppingFeatureAbility_label",
+      "name": "multi_shopping_feature_ability_label",
       "value": "multi-shopping"
     },
     {
-      "name": "EntryAbility_desc",
+      "name": "entry_ability_desc",
       "value": "description"
     },
     {
-      "name": "EntryAbility_label",
+      "name": "entry_ability_label",
       "value": "MultiShopping"
     },
     {
@@ -385,8 +385,24 @@
       "value": "亲，我们这边会尽快处理的。"
     },
     {
-      "name": "reason",
+      "name": "microphone_reason",
       "value": "microphone permission"
+    },
+    {
+      "name": "location_reason",
+      "value": "approximately location permission"
+    },
+    {
+      "name": "camera_reason",
+      "value": "camera permission"
+    },
+    {
+      "name": "write_image_video_reason",
+      "value": "write image video permission"
+    },
+    {
+      "name": "pasteboard_reason",
+      "value": "pasteboard permission"
     },
     {
       "name": "voice_record_dynamic_effect_send_message",
@@ -554,7 +570,7 @@
     },
     {
       "name": "swiper_model_mate",
-      "value": "XXXXXX xs2"
+      "value": "XX xs2"
     },
     {
       "name": "swiper_model_chang",

@@ -13,12 +13,12 @@
  * limitations under the License.
  */
 
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { StyleConstants } from '../../common';
 
 @Component
 export struct HeaderBar {
-  private title: string | Resource = '';
-  private onBack: () => void = () => {
+  title: string | Resource = '';
+  onBack: () => void = () => {
   };
 
   build() {

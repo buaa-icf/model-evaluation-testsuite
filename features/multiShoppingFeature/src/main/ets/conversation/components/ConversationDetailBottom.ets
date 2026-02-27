@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { StyleConstants } from '../../common';
 import { StandardIcon } from './StandardIcon';
 import { HomeConstants } from '../constant/HomeConstants';
 import { abilityAccessCtrl } from '@kit.AbilityKit';
@@ -124,7 +124,11 @@ export struct ConversationDetailBottom {
               reject(false);
             }
           });
-        });
+        }).catch(() => {
+        console.error(`请求录音权限失败`);
+        reject(false);
+      });
+
     });
   }
 

@@ -14,7 +14,7 @@
  */
 
 import { CommodityOrderItem } from './CommodityOrderItem';
-import { Order } from '../../common/viewmodel/OrderModel';
+import { Order } from '../../common';
 
 @Component
 export struct CommodityOrderList {

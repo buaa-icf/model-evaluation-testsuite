@@ -17,10 +17,10 @@
 export struct CounterProduct {
   @State @Watch('onChange') quantityCount: number = 1;
   @State disabled: boolean = true;
-  private count: number = 1;
-  private counterMin: number = 1;
-  private onNumberChange: (n: number) => void = () => {
+  count: number = 1;
+  onNumberChange: (n: number) => void = () => {
   };
+  private counterMin: number = 1;
 
   aboutToAppear() {
     this.quantityCount = this.count;

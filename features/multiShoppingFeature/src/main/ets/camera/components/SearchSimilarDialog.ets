@@ -12,11 +12,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-import { BreakpointConstants } from '../../common/constants/BreakpointConstants';
-import { Commodity } from '../../common/viewmodel/CommodityModel';
-import { CommodityList } from '../../common/components/CommodityList';
-import { LocalDataManager } from '../../common/utils/LocalDataManager';
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { BreakpointConstants, Commodity, CommodityList, LocalDataManager, StyleConstants } from '../../common';
 import { image } from '@kit.ImageKit';
 
 @CustomDialog

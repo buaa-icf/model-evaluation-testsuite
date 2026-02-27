@@ -19,10 +19,10 @@ import { MessageBubble } from './MessageBubble';
 @Component
 export default struct ConversationDetailItem {
   @Prop receivedName: Resource;
-  private isReceived: boolean = !HomeConstants.IS_RECEIVED;
-  private content: string = '';
-  private type?: number = HomeConstants.CONTENT_TYPE_WORD;
-  private onPreviewImg = (msg: string) => {
+  isReceived: boolean = !HomeConstants.IS_RECEIVED;
+  content: string = '';
+  type?: number = HomeConstants.CONTENT_TYPE_WORD;
+  onPreviewImg = (msg: string) => {
   };
 
   build() {

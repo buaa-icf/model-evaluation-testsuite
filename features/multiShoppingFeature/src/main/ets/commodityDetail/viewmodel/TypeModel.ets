@@ -28,10 +28,10 @@ export enum FinishType {
 }
 
 export class ColorChange {
-  颜色: string = '';
-  版本: string = '';
-  网络制式: string = '';
-  类型: string = '';
+  color: string = '';
+  version: string = '';
+  networkStandard: string = '';
+  type: string = '';
 }
 
 export class OrderCount {

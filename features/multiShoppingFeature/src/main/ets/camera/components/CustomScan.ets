@@ -5,7 +5,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { SearchSimilarDialog } from './SearchSimilarDialog';
 import { photoAccessHelper } from '@kit.MediaLibraryKit';
-import AlbumService from '../../common/service/AlbumService';
+import { AlbumService } from '../../common';
 
 export const TAG: string = '[customScanPage]';
 

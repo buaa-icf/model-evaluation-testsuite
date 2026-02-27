@@ -14,11 +14,11 @@
  */
 
 import { ButtonType } from '../viewmodel/TypeModel';
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { StyleConstants } from '../../common';
 
 @Component
 export struct CapsuleGroupButton {
-  private configs: ButtonType[] = [];
+  configs: ButtonType[] = [];
 
   @Styles
   flex(){

@@ -66,15 +66,21 @@ export class AudioRecorder {
     let file: fs.File = null!;
     try {
       file = fs.openSync(filepath, fs.OpenMode.READ_WRITE | fs.OpenMode.CREATE);
+    } catch (error) {
+      console.error('Failed to open file:', error.message);
     } finally {
       fs.close(file);
     }
     const fdNumber = file.fd;
     this.avConfig.url = 'fd://' + fdNumber;
-    // 3.配置录制参数完成准备工作
-    await this.avRecorder.prepare(this.avConfig);
-    // 4.开始录制
-    await this.avRecorder.start();
+    try {
+      // 3.配置录制参数完成准备工作
+      await this.avRecorder.prepare(this.avConfig);
+      // 4.开始录制
+      await this.avRecorder.start();
+    } catch (error) {
+      console.error('Failed to prepare or start recording:', error.message);
+    }
 
     // TODO：知识点：通过getAudioCapturerMaxAmplitude接口获取声音振幅大小。
     this.time = setInterval(() => {
