@@ -1,5 +1,4 @@
-import { PreferenceModel } from '../../common/preferences/Preferences';
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { PreferenceModel, StyleConstants } from '../../common';
 import dayjs from 'dayjs';
 
 @Component
@@ -7,7 +6,7 @@ export struct Comment {
   @State message: string = 'Hello World';
   @StorageProp('userAccount') userAccount: string = '';
   @StorageProp('newsData') newsData: string[] = []
-  perference = new PreferenceModel()
+  preference = new PreferenceModel()
   @Consume('pageStack') pageStack: NavPathStack;
 
   dayjs(): string {

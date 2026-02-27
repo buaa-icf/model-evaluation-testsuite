@@ -1,4 +1,4 @@
-import { VIDEO_DATA } from '../../common/viewmodel/VideoModel';
+import { VIDEO_DATA } from '../../common';
 
 @Component
 export struct VideoPage {

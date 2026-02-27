@@ -13,8 +13,7 @@
  * limitations under the License.
  */
 
-import { CommonDataSource } from '../../common/utils/CommonDataSource';
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { CommonDataSource, StyleConstants } from '../../common';
 import { NewsData } from '../viewmodel/NewsModel';
 
 const swiperImage: Resource[] = [
@@ -77,7 +76,7 @@ export struct News {
       }
       .width('50%')
       .height('24vp')
-      .borderRadius('20vp')
+      .borderRadius($r('sys.float.account_list_corner_radius'))
       .backgroundColor(Color.White)
 
       Image($r('app.media.ic_scan'))
@@ -147,7 +146,7 @@ export struct News {
         Image(item)
           .width('100%')
           .aspectRatio(2.25)
-          .borderRadius('16vp')
+          .borderRadius($r('sys.float.account_list_corner_radius'))
           .backgroundColor(Color.White)
       }, (item: string) => JSON.stringify(item))
     }
@@ -197,7 +196,7 @@ export struct News {
     .padding('12vp')
     .margin({ bottom: '6vp', top: '6vp' })
     .backgroundColor(Color.White)
-    .borderRadius('16vp')
+    .borderRadius($r('sys.float.account_list_corner_radius'))
   }
 
   @Builder

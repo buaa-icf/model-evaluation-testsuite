@@ -1,6 +1,4 @@
-import { StyleConstants } from '../common/constants/StyleConstants';
-import { Logger } from '../common/utils/Logger';
-import { BreakpointSystem } from '../common/utils/BreakpointSystem';
+import { StyleConstants, Logger, BreakpointSystem } from '../common';
 import { PageConstants } from '../constants/PageConstants';
 
 @Entry

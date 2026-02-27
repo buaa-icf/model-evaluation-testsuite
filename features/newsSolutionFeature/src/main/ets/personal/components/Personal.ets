@@ -1,4 +1,4 @@
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { StyleConstants } from '../../common';
 import { QuitLoginDialog } from '../viewmodel/QuitLoginDialog';
 
 @Component
@@ -152,7 +152,7 @@ export struct Personal {
     .padding('12vp')
     .margin({ left: 16, right: 16 })
     .backgroundColor(Color.White)
-    .borderRadius('16vp')
+    .borderRadius($r('sys.float.account_list_corner_radius'))
   }
 
   @Builder
@@ -250,7 +250,7 @@ export struct Personal {
         ListItem() {
           Row() {
             Row() {
-              Image($r('app.media.ic_fankui'))
+              Image($r('app.media.ic_feedback'))
                 .width(16)
                 .height(16)
                 .margin({
@@ -298,7 +298,7 @@ export struct Personal {
         ListItem() {
           Row() {
             Row() {
-              Image($r('app.media.ic_kefu'))
+              Image($r('app.media.ic_customer_service'))
                 .width(16)
                 .height(16)
                 .margin({

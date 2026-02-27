@@ -1,6 +1,6 @@
 import { mediaquery, window } from '@kit.ArkUI';
 import { BusinessError } from '@kit.BasicServicesKit';
-import { Logger } from '../../common/utils/Logger';
+import { Logger } from '../../common';
 
 @Component
 export struct VideoPlayer {
@@ -30,7 +30,7 @@ export struct VideoPlayer {
       let promise = window.getLastWindow(this.getUIContext().getHostContext());
       promise.then((data) => {
         windowClass = data;
-        //2.窗口实例使用setPreferredOrientation方法，设置窗口的显示方向，PROTRAIT为固定竖屏，其他方向可参照参考链接
+        //2.窗口实例使用setPreferredOrientation方法，设置窗口的显示方向，PORTRAIT为固定竖屏，其他方向可参照参考链接
         let orientation = window.Orientation.AUTO_ROTATION;
         try {
           //let windowClass: window.Window = window.findWindow('test');

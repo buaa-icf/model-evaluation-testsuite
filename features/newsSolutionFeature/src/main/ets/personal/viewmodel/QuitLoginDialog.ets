@@ -27,7 +27,7 @@ export struct QuitLoginDialog {
             }
             this.cancel!()
           })
-        Line().width(1).height(24).backgroundColor('#33000000').margin({ left: 4, right: 4 })
+        Line().width(1).height(24).backgroundColor($r('sys.color.mask_fourth')).margin({ left: 4, right: 4 })
         Text('确定')
           .fontColor('#FA2A2D')
           .fontSize(16)

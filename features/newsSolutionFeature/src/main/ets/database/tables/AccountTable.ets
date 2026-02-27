@@ -58,23 +58,28 @@ export default class AccountTable {
       if (count === 0 || typeof count === 'string') {
         callback([]);
       } else {
-        resultSet.goToFirstRow();
-        const result: AccountInfo[] = [];
-        for (let i = 0; i < count; i++) {
-          let tmp: AccountInfo = {
-            id: 0,
-            account: '',
-            phone: '',
-            password: ''
-          };
-          tmp.id = resultSet.getDouble(resultSet.getColumnIndex('id'));
-          tmp.account = resultSet.getString(resultSet.getColumnIndex('account'));
-          tmp.phone = resultSet.getString(resultSet.getColumnIndex('phone'));
-          tmp.password = resultSet.getString(resultSet.getColumnIndex('password'));
-          result[i] = tmp;
-          resultSet.goToNextRow();
+        try {
+          resultSet.goToFirstRow();
+          const result: AccountInfo[] = [];
+          for (let i = 0; i < count; i++) {
+            let tmp: AccountInfo = {
+              id: 0,
+              account: '',
+              phone: '',
+              password: ''
+            };
+            tmp.id = resultSet.getDouble(resultSet.getColumnIndex('id'));
+            tmp.account = resultSet.getString(resultSet.getColumnIndex('account'));
+            tmp.phone = resultSet.getString(resultSet.getColumnIndex('phone'));
+            tmp.password = resultSet.getString(resultSet.getColumnIndex('password'));
+            result[i] = tmp;
+            resultSet.goToNextRow();
+          }
+          callback(result);
+        } catch (error) {
+          console.error('Error processing query result:', error);
+          callback([]);
         }
-        callback(result);
       }
     });
   }

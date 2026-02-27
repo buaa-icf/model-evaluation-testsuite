@@ -1,4 +1,4 @@
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { StyleConstants } from '../../common';
 
 @Component
 export struct AllClass {
@@ -17,13 +17,13 @@ export struct AllClass {
         Text('华为日报')
           .height(28)
           .width(88)
-          .fontColor('#FFFFFF')
+          .fontColor($r('sys.color.white'))
           .fontSize(20)
           .fontWeight(900)
           .margin({ left: 14, top: 48, bottom: 12 })
 
         Row() {
-          Image($r('app.media.magnifyingglass'))
+          Image($r('app.media.magnifying_glass'))
             .width(16)
             .height(16)
             .margin({ left: 12 })
@@ -95,7 +95,7 @@ export struct AllClass {
             .fontWeight('regular ')
             .fontColor('#E84026')
 
-          Image($r('app.media.xmark'))
+          Image($r('app.media.close'))
             .width(13)
             .height(13)
             .margin({

@@ -1,10 +1,6 @@
 import { util } from '@kit.ArkTS';
 import { PullToRefresh } from '@ohos/pulltorefresh/index';
-import { BreakpointConstants } from '../../common/constants/BreakpointConstants';
-import { CommonConstants } from '../../common/constants/CommonConstants';
-import { BreakpointType } from '../../common/utils/BreakpointType';
-import { ViewData } from '../../common/viewmodel/ViewData';
-import { NewsDataSource } from '../../common/viewmodel/NewsDataSource';
+import { BreakpointConstants, CommonConstants, BreakpointType, ViewData, NewsDataSource } from '../../common';
 import { window } from '@kit.ArkUI';
 import { BusinessError } from '@kit.BasicServicesKit';
 
@@ -19,8 +15,8 @@ const MOCK_DATA_FILE_TWO_DIR: string = 'mockDataTwo.json';
 const NEWS_REFRESH_TIME: number = 1000;
 const swiperImage: Resource[] = [
   $r('app.media.ic_picture'),
-  $r('app.media.ic_fengjing_01'),
-  $r('app.media.ic_fengjing_02')
+  $r('app.media.ic_landscape_01'),
+  $r('app.media.ic_landscape_02')
 ]
 
 @Component
@@ -75,13 +71,13 @@ export struct PullToRefreshNews {
       Text('华为日报')
         .height(28)
         .width(88)
-        .fontColor('#FFFFFF')
+        .fontColor($r('sys.color.white'))
         .fontSize(20)
         .fontWeight(900)
         .margin({ left: 14, top: 48, bottom: 12 })
 
       Row() {
-        Image($r('app.media.magnifyingglass'))
+        Image($r('app.media.magnifying_glass'))
           .width(16)
           .height(16)
           .margin({ left: 14 })
@@ -293,9 +289,7 @@ export struct PullToRefreshNews {
                 resolve(NEWS_RESOLVE_SUCCESS);
               }, NEWS_REFRESH_TIME);
             });
-          },
-          customLoad: null,
-          customRefresh: null,
+          }
         })// 设置下拉高度
           .height(1)
           .flexGrow(1)
@@ -344,7 +338,7 @@ export struct PullToRefreshNews {
       .edgeEffect(EdgeEffect.None)
 
       Row() {
-        Image($r('app.media.ic_public_backtotop'))
+        Image($r('app.media.ic_public_back_to_top'))
           .width($r('app.integer.back_top_img_size'))
           .height($r('app.integer.back_top_img_size'))
           .opacity($r('app.float.jump_button_opacity'))
@@ -383,10 +377,10 @@ export struct PullToRefreshNews {
 @Component
 struct newsItem {
   @StorageLink('currentBreakpoint') currentBreakpoint: string = BreakpointConstants.BREAKPOINT_LG;
-  private newsTitle: string | Resource = '';
-  private newsContent: string | Resource = '';
-  private newsTime: string | Resource = '';
-  private newsImage: string | Resource = '';
+  newsTitle: string | Resource = '';
+  newsContent: string | Resource = '';
+  newsTime: string | Resource = '';
+  newsImage: string | Resource = '';
 
   build() {
     Column() {

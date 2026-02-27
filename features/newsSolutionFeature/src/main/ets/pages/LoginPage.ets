@@ -1,7 +1,7 @@
 import CommonConstants from '../constants/CommonConstants';
 import AccountInfo from '../viewmodel/AccountInfo'
 import AccountTable from '../database/tables/AccountTable';
-import { Logger } from '../common/utils/Logger';
+import { Logger } from '../common';
 
 @Entry
 @Component

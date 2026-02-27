@@ -1,6 +1,4 @@
-import { Logger } from '../../common/utils/Logger';
-import { PreferenceModel } from '../../common/preferences/Preferences';
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { Logger, PreferenceModel, StyleConstants } from '../../common';
 import dayjs from 'dayjs'
 import { textToSpeech } from '@kit.CoreSpeechKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -117,7 +115,7 @@ struct Speech {
           Row() {
             Text('文章标题')
 
-            Image($r('app.media.xmark')).width(20)
+            Image($r('app.media.close')).width(20)
               .onClick(() => {
                 this.controller.close()
               })

@@ -13,8 +13,7 @@
  * limitations under the License.
  */
 
-import { VideoModel } from '../../common/viewmodel/VideoModel';
-import { CommonDataSource } from '../../common/utils/CommonDataSource';
+import { VideoModel, CommonDataSource } from '../../common';
 
 @Component
 export struct Service {

@@ -1,4 +1,4 @@
-import { PreferenceModel } from '../../common/preferences/Preferences';
+import { PreferenceModel } from '../../common';
 
 @Component
 export struct MyComment {
