@@ -14,7 +14,7 @@
  *
  */
 
-import Logger from '../../common/utils/Logger'
+import { Logger } from '../../common'
 
 @Builder
 export function GlobalTitle(tex: string,pageStack:NavPathStack) {
@@ -65,22 +65,22 @@ class SettingMenu {
 }
 @Component
 export struct SettingItemView {
-  private text: string | Resource = ''; // 功能菜单文本
-  private content: string = '';
+  text: string | Resource = ''; // 功能菜单文本
+  content: string = '';
   build() {
 
     Row() {
       Row() {
         Text(this.text)
           .fontSize(16)
-          .fontColor("#99182431")
+          .fontColor($r('sys.color.font_secondary'))
           .margin({ left: 12 })
           .layoutWeight(LAYOUT_WEIGHT)
           .lineHeight(22)
           .width('50%')
         Text(this.content)
           .fontSize(14)
-          .fontColor("#99182431")
+          .fontColor($r('sys.color.font_secondary'))
           .layoutWeight(LAYOUT_WEIGHT)
           .margin({ left: 70 })
           .lineHeight(22)
@@ -155,7 +155,7 @@ struct AppSettingPage {
               .alignItems(VerticalAlign.Center)
               .margin({ bottom: 12 })
               .borderRadius(24)
-              .backgroundColor("#FFFFFF")
+              .backgroundColor($r('sys.color.white'))
             }
             ListItem() {
               // 创建其他功能分组
@@ -172,7 +172,7 @@ struct AppSettingPage {
                     }
                     .height(56)
                     .borderRadius(24)
-                    .backgroundColor("#FFFFFF")
+                    .backgroundColor($r('sys.color.white'))
                   },
                   (item: SettingMenu) => item.text.toString())
               }

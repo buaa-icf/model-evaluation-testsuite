@@ -14,54 +14,54 @@
  *
  */
 
-import { MemberShipData } from '../../common/viewmodel/MemberShipData'
+import { MemberShipData } from '../../common'
 
 const playItems: MemberShipData[] = [
   {
     index: 0,
-    img: $r('app.media.swip'),
+    img: $r('app.media.swiper'),
     title: 'xxxxx',
     subTitle: "xxxxxxx附近"
   },
   {
     index: 1,
-    img: $r('app.media.swip'),
+    img: $r('app.media.swiper'),
     title: 'xxxxx',
     subTitle: "xxxxxxx附近"
   },
   {
     index: 2,
-    img: $r('app.media.swip'),
+    img: $r('app.media.swiper'),
     title: 'xxxxx',
     subTitle: "xxxxxxx附近"
   },
   {
     index: 3,
-    img: $r('app.media.swip'),
+    img: $r('app.media.swiper'),
     title: 'xxxxx',
     subTitle: "xxxxxxx附近"
   },
   {
     index: 4,
-    img: $r('app.media.swip'),
+    img: $r('app.media.swiper'),
     title: 'xxxxx',
     subTitle: "xxxxxxx附近"
   },
   {
     index: 5,
-    img: $r('app.media.swip'),
+    img: $r('app.media.swiper'),
     title: 'xxxxx',
     subTitle: "xxxxxxx附近"
   },
   {
     index: 6,
-    img: $r('app.media.swip'),
+    img: $r('app.media.swiper'),
     title: 'xxxxx',
     subTitle: "xxxxxxx附近"
   },
   {
     index: 7,
-    img: $r('app.media.swip'),
+    img: $r('app.media.swiper'),
     title: 'xxxxx',
     subTitle: "xxxxxxx附近"
   }
@@ -71,25 +71,25 @@ const playItems: MemberShipData[] = [
 const relaxingShopping: MemberShipData[] = [
   {
     index: 10,
-    img: $r('app.media.swip'),
+    img: $r('app.media.swiper'),
     title: 'xx店',
     subTitle: 'xx店xxxxxxx'
   },
   {
     index: 12,
-    img: $r('app.media.swip'),
+    img: $r('app.media.swiper'),
     title: 'xx店',
     subTitle: 'xx店xxxxxxx'
   },
   {
     index: 13,
-    img: $r('app.media.swip'),
+    img: $r('app.media.swiper'),
     title: 'xx店',
     subTitle: 'xx店xxxxxxx'
   },
   {
     index: 14,
-    img: $r('app.media.swip'),
+    img: $r('app.media.swiper'),
     title: 'xx店',
     subTitle: 'xx店xxxxxxx'
   }

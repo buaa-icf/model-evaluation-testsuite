@@ -14,14 +14,12 @@
  *
  */
 
-import { BreakpointConstants } from '../common/constants/BreakpointConstants';
-import { BreakpointSystem } from '../common/utils/BreakpointSystem';
-import { StyleConstants } from '../common/constants/StyleConstants';
+import { BreakpointConstants, BreakpointSystem, StyleConstants } from '../common';
 import { buttonInfo, ButtonInfoModel } from '../viewmodel/MainPageData';
-import { Home } from '../home/components/Home';
-import { ParkVisiting } from '../parkService/components/ParkVisiting';
-import { MapPage } from '../mapService/components/MapPage';
-import { Personal } from '../personalCenter/components/Personal';
+import { Home } from '../home';
+import { ParkVisiting } from '../parkService';
+import { MapPage } from '../mapService';
+import { Personal } from '../personalCenter';
 
 @Entry
 @Component

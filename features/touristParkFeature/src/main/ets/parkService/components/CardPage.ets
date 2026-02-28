@@ -180,7 +180,7 @@ export struct CardPage {
   build() {
     NavDestination() {
       Stack({ alignContent: Alignment.Top }) {
-        Image($r('app.media.yearcard'))
+        Image($r('app.media.year_card_bg'))
           .width('100%')
           .height('35%')
           .objectFit(ImageFit.Fill)

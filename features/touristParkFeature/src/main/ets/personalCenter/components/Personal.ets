@@ -14,8 +14,7 @@
  *
  */
 
-import { MemberShipData } from '../../common/viewmodel/MemberShipData';
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { MemberShipData, StyleConstants } from '../../common';
 import { memberShip, memberShipInter, memberShipPaper, moreFunction } from '../viewmodel/PersonalData';
 
 @Entry

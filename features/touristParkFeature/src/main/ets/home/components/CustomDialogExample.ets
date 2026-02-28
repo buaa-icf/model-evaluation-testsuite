@@ -35,31 +35,31 @@ struct CustomDialogExample {
   @State tabContentData: Array<tabContent> = [
     {
       title: '主题乐园',
-      desc: '北京市朝阳区xxxxxxxxxxxxxxxxxxx'
+      desc: '北京市朝阳区'
     },
     {
       title: '主题乐园',
-      desc: '北京市朝阳区xxxxxxxxxxxxxxxxxxx'
+      desc: '北京市朝阳区'
     },
     {
       title: '主题乐园',
-      desc: '北京市朝阳区xxxxxxxxxxxxxxxxxxx'
+      desc: '北京市朝阳区'
     },
     {
       title: '主题乐园',
-      desc: '北京市朝阳区xxxxxxxxxxxxxxxxxxx'
+      desc: '北京市朝阳区'
     },
     {
       title: '主题乐园',
-      desc: '北京市朝阳区xxxxxxxxxxxxxxxxxxx'
+      desc: '北京市朝阳区'
     },
     {
       title: '主题乐园',
-      desc: '北京市朝阳区xxxxxxxxxxxxxxxxxxx'
+      desc: '北京市朝阳区'
     },
     {
       title: '主题乐园',
-      desc: '北京市朝阳区xxxxxxxxxxxxxxxxxxx'
+      desc: '北京市朝阳区'
     }
   ]
   cascade: TextCascadeContent[] = [
@@ -180,7 +180,7 @@ struct CustomDialogExample {
                     Image($r('app.media.home_loves'))
                       .objectFit(ImageFit.Cover)
                       .width('100%')
-                      .borderRadius('5vp')
+                      .borderRadius($r('sys.float.arc_button_chamfer_radius'))
                       .height('90%')
                     Text(this.cascade[this.typeIndex].text + item.title)
                       .fontSize(20)

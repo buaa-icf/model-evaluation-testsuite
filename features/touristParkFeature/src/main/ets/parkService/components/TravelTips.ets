@@ -52,7 +52,7 @@ export struct TravelTips {
         }
         .width('100%')
         .height('80%')
-        Image($r('app.media.nianka'))
+        Image($r('app.media.year_card_vip'))
           .height(30)
           .width(30)
         Text('点个赞鼓励一下小编吧')

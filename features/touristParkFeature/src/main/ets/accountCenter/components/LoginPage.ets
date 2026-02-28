@@ -14,11 +14,8 @@
  *
  */
 
-import { CommonConstants } from '../../common/constants/CommonConstants';
+import { CommonConstants, AccountInfo, AccountTable, Logger } from '../../common';
 import { promptAction } from '@kit.ArkUI';
-import { AccountInfo } from '../../common/viewmodel/AccountInfo';
-import { AccountTable } from '../../common/database/tables/AccountTable'
-import Logger from '../../common/utils/Logger';
 import { common } from '@kit.AbilityKit';
 
 

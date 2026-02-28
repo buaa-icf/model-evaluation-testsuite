@@ -14,7 +14,7 @@
  *
  */
 
-import { MemberShipData } from '../../common/viewmodel/MemberShipData'
+import { MemberShipData } from '../../common'
 
 const homeHeadText: Resource[] | String[] = [
   '门票',
@@ -110,7 +110,7 @@ const playBookData: MemberShipData[] = [
     index: 3,
     title: '亲子游攻略',
     subTitle: '亲子篇',
-    bgImg: $r('app.media.home_qinzi'),
+    bgImg: $r('app.media.home_family_solution'),
     action: 'TravelTips'
   }
 ]
@@ -154,7 +154,7 @@ const swiperImage: Resource[] = [
 ]
 
 const swiperImage2: Resource[] = [
-  $r('app.media.swip')
+  $r('app.media.swiper')
 ]
 
 const middleSwiperImage: Resource[] = [

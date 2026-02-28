@@ -15,16 +15,12 @@
  */
 
 import { homeTabSecond, mainTabFirst, playBookData, swiperImage } from '../viewmodel/HomeData';
-import { BreakpointConstants } from '../../common/constants/BreakpointConstants';
-import { ILocalData } from '../../common/viewmodel/LocalDataModel';
-import { MemberShipData } from '../../common/viewmodel/MemberShipData';
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { BreakpointConstants, ILocalData, MemberShipData, StyleConstants, Logger } from '../../common';
 import { scanBarcode, scanCore } from '@kit.ScanKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { CustomDialogExample } from './CustomDialogExample';
 import { abilityAccessCtrl, bundleManager, common, Permissions } from '@kit.AbilityKit';
-import Logger from '../../common/utils/Logger';
 import { geoLocationManager } from '@kit.LocationKit';
 import { map, mapCommon } from '@kit.MapKit';
 
@@ -222,16 +218,21 @@ export struct Home {
       enableAlbum: true
     };
     // 启动扫码，拉起扫码界面
-    try {
-      let context = this.getUIContext().getHostContext();
-      scanBarcode.startScanForResult(context, options).then((result: scanBarcode.ScanResult) => {
-        // 收到扫码结果后返回
-        hilog.info(0x0001, '[Scan CPSample]', 'Promise scan result: %{public}s', JSON.stringify(result));
-      }).catch((error: BusinessError) => {
-        hilog.error(0x0001, '[Scan CPSample]', 'Promise error: %{public}s', JSON.stringify(error));
-      });
-    } catch (error) {
-      hilog.error(0x0001, '[Scan CPSample]', 'failReason: %{public}s', JSON.stringify(error));
+    if (canIUse("SystemCapability.Multimedia.Scan.ScanBarcode")) {
+      try {
+        let context = this.getUIContext().getHostContext();
+        scanBarcode.startScanForResult(context, options).then((result: scanBarcode.ScanResult) => {
+          // 收到扫码结果后返回
+          hilog.info(0x0001, '[Scan CPSample]', 'Promise scan result: %{public}s', JSON.stringify(result));
+        }).catch((error: BusinessError) => {
+          hilog.error(0x0001, '[Scan CPSample]', 'Promise error: %{public}s', JSON.stringify(error));
+        });
+      } catch (error) {
+        hilog.error(0x0001, '[Scan CPSample]', 'failReason: %{public}s', JSON.stringify(error));
+      }
+    } else {
+      // 如果系统不支持扫码功能，则记录错误信息
+      hilog.error(0x0001, '[Scan CPSample]', 'SystemCapability.Multimedia.Scan.ScanBarcode is not supported.');
     }
   }
 
@@ -365,7 +366,9 @@ export struct Home {
     }
     .height(StyleConstants.FULL_HEIGHT)
     .onClick(() => {
-      this.pageStack.pushPathByName(button.action, button.index)
+      if (button.action) {
+        this.pageStack.pushPathByName(button.action, button.index)
+      }
     })
   }
 
@@ -391,9 +394,11 @@ export struct Home {
     .backgroundImageSize(ImageSize.FILL)
     .height(122)
     .width('95%')
-    .borderRadius('10vp')
+    .borderRadius($r('sys.float.corner_radius_level5'))
     .onClick(() => {
-      this.pageStack.pushPathByName(button.action, null)
+      if (button.action) {
+        this.pageStack.pushPathByName(button.action, null)
+      }
     })
   }
 
@@ -561,7 +566,7 @@ export struct Home {
                 .linearGradient({
                   colors: [[0x88B5F6, 0.0], [0xACCEFF, 1.0]]
                 })
-                .borderRadius('20vp')
+                .borderRadius($r('sys.float.account_list_corner_radius'))
                 .width(354)
                 .padding({ left: '15vp' })
                 .height(92)

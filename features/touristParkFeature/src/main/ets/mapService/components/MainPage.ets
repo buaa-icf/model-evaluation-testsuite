@@ -24,8 +24,8 @@ export struct CustomDialogExample2 {
   confirm: () => void = () => {
   }
   @State distinction: string = '';
-  @State distinclat: number = 0;
-  @State distinclon: number = 0;
+  @State destinationLatitude: number = 0;
+  @State destinationLongitude: number = 0;
   build() {
     Column() {
       Text('导航去' + this.distinction)
@@ -37,15 +37,17 @@ export struct CustomDialogExample2 {
             bundleName: 'com.huawei.hmos.maps.app',
             uri: 'maps://navigation',
             parameters: {
-              linkSource: 'com.example.touristparkdemo',
-              destinationLatitude: this.distinclat,
-              destinationLongitude: this.distinclon,
+              linkSource: 'com.example.modelEvaluationSuite',
+              destinationLatitude: this.destinationLatitude,
+              destinationLongitude: this.destinationLongitude,
               destinationName: this.distinction,
               vehicleType: 0
             }
           }
           let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
-          context.startAbility(petalMapWant);
+          context.startAbility(petalMapWant).catch((error: BusinessError) => {
+            console.error('Failed to start navigation:', error);
+          });
         })
         .margin(20)
     }

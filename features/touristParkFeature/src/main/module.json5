@@ -17,9 +17,9 @@
       {
         "name": "TouristParkFeatureAbility",
         "srcEntry": "./ets/entryability/EntryAbility.ets",
-        "description": "$string:touristParkFeatureAbility_desc",
+        "description": "$string:tourist_park_feature_ability_desc",
         "icon": "$media:icon",
-        "label": "$string:touristParkFeatureAbility_label",
+        "label": "$string:tourist_park_feature_ability_label",
         "startWindowIcon": "$media:icon",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,

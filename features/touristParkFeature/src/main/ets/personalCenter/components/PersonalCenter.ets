@@ -33,16 +33,16 @@ class SettingMenu {
 }
 @Component
 export struct SettingItemView {
-  private image: string | Resource = ''; // 功能菜单图标
-  private text: string | Resource = ''; // 功能菜单文本
-  private content: string = '';
-  private type: number = 0; // 功能菜单文本
+  image: string | Resource = ''; // 功能菜单图标
+  text: string | Resource = ''; // 功能菜单文本
+  content: string = '';
+  type: number = 0; // 功能菜单文本
   build() {
     Row() {
       Row() {
         Text(this.text)
           .fontSize(16)
-          .fontColor("#99182431")
+          .fontColor($r('sys.color.font_secondary'))
           .margin({ left: 12 })
           .layoutWeight(LAYOUT_WEIGHT)
           .lineHeight(22)
@@ -56,7 +56,7 @@ export struct SettingItemView {
         } else if (this.type == 2) {
           Text(this.content)
             .fontSize(14)
-            .fontColor("#99182431")
+            .fontColor($r('sys.color.font_secondary'))
             .layoutWeight(LAYOUT_WEIGHT)
             .margin({ left: 70 })
             .lineHeight(22)
@@ -145,7 +145,7 @@ struct PersonalCenter {
               .alignItems(VerticalAlign.Center)
               .margin({ bottom: 12 })
               .borderRadius(24)
-              .backgroundColor("#FFFFFF")
+              .backgroundColor($r('sys.color.white'))
             }
 
             ListItem() {
@@ -158,7 +158,7 @@ struct PersonalCenter {
                     }
                     .height(56)
                     .borderRadius(24)
-                    .backgroundColor("#FFFFFF")
+                    .backgroundColor($r('sys.color.white'))
                   },
                   (item: SettingMenu) => item.id.toString())
               }

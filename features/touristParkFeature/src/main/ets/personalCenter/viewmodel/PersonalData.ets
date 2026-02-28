@@ -14,7 +14,7 @@
  *
  */
 
-import { MemberShipData } from '../../common/viewmodel/MemberShipData';
+import { MemberShipData } from '../../common';
 import { MineListModel } from './MineListModel';
 
 const memberShip: MemberShipData[] = [
@@ -45,12 +45,12 @@ const memberShipPaper: MemberShipData[] = [
 
   {
     index: 4,
-    img: $r('app.media.youhui'),
+    img: $r('app.media.discount'),
     title: '优惠券'
   },
   {
     index: 5,
-    img: $r('app.media.lingquan'),
+    img: $r('app.media.get_discount'),
     title: '领券中心'
   }
 ]
@@ -59,17 +59,17 @@ const memberShipInter: MemberShipData[] = [
 
   {
     index: 1,
-    img: $r('app.media.order_yunpaidui'),
+    img: $r('app.media.order_queue'),
     title: '云排队码'
   },
   {
     index: 2,
-    img: $r('app.media.order_zunxiang'),
+    img: $r('app.media.order_vip_service'),
     title: '尊享服务'
   },
   {
     index: 3,
-    img: $r('app.media.order_yuyue'),
+    img: $r('app.media.order_reservation'),
     title: '入园预约码'
   }
 ]
@@ -98,7 +98,7 @@ const moreFunction: MemberShipData[] = [
   },
   {
     index: 4,
-    img: $r('app.media.order_kefu'),
+    img: $r('app.media.order_customer_service'),
     title: '客服中心'
   },
   {
@@ -108,7 +108,7 @@ const moreFunction: MemberShipData[] = [
   },
   {
     index: 6,
-    img: $r('app.media.order_shoukuan'),
+    img: $r('app.media.order_bill'),
     title: '收款账单'
   }
 ]

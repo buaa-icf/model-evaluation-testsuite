@@ -35,7 +35,7 @@ export struct LocalList {
       Image(info.advImg)
         .width('100%')
         .layoutWeight(1)
-        .borderRadius('10vp')
+        .borderRadius($r('sys.float.corner_radius_level5'))
         .onError((message) => {
           Logger.info('image error ' + JSON.stringify(message));
         })
@@ -43,7 +43,7 @@ export struct LocalList {
     .padding('6vp')
     .width(StyleConstants.FULL_WIDTH)
     .height(info.height)
-    .borderRadius('8vp')
+    .borderRadius($r('sys.float.popup_border_radius'))
   }
 
   build() {

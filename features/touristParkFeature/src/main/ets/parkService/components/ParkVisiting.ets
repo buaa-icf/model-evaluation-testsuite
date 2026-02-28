@@ -14,11 +14,8 @@
  *
  */
 
-import { BreakpointConstants } from '../../common/constants/BreakpointConstants';
-import { ILocalData } from '../../common/viewmodel/LocalDataModel';
-import { MemberShipData } from '../../common/viewmodel/MemberShipData';
-import { StyleConstants } from '../../common/constants/StyleConstants';
-import { parkVisitingData, swiperImage2 } from '../../home/viewmodel/HomeData';
+import { BreakpointConstants, ILocalData, MemberShipData, StyleConstants } from '../../common';
+import { parkVisitingData, swiperImage2 } from '../../home';
 import { playItems, relaxingShopping } from '../viewmodel/ParkingVisitingData';
 
 @Entry
@@ -75,7 +72,7 @@ export struct ParkVisiting {
         Image(item)
           .width(StyleConstants.FULL_WIDTH)
           .objectFit(ImageFit.Fill)
-          .borderRadius('16vp')
+          .borderRadius($r('sys.float.account_list_corner_radius'))
           .backgroundColor(Color.White)
           .height('100%')
       }, (item: Resource) => JSON.stringify(item))
@@ -125,7 +122,7 @@ export struct ParkVisiting {
         .width('100%')
 
       Flex({ direction: FlexDirection.Column, justifyContent: FlexAlign.Start }) {
-        Text('xxxxxxxxxxxxxx演出')
+        Text('某某演出')
           .fontColor(Color.Black)
           .fontSize(14)
           .fontWeight(FontWeight.Bold)
@@ -140,8 +137,7 @@ export struct ParkVisiting {
           .alignSelf(ItemAlign.Start)
       }
       .height('50vp')
-      .borderRadius('20vp')
-
+      .borderRadius($r('sys.float.account_list_corner_radius'))
     }
     .height('250vp')
     .margin({ top: '15vp', left: '17vp', right: '17vp' })
@@ -311,7 +307,7 @@ export struct ParkVisiting {
               }
             }
             .backgroundColor('#F1F3F5')
-            .borderRadius('20vp')
+            .borderRadius($r('sys.float.account_list_corner_radius'))
             .width('350vp')
             .padding({ left: '25vp' })
             .height(86)

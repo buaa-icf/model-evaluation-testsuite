@@ -70,12 +70,18 @@ export class AccountTable {
             phone: '',
             password: ''
           };
-          tmp.id = resultSet.getDouble(resultSet.getColumnIndex('id'));
-          tmp.account = resultSet.getString(resultSet.getColumnIndex('account'));
-          tmp.phone = resultSet.getString(resultSet.getColumnIndex('phone'));
-          tmp.password = resultSet.getString(resultSet.getColumnIndex('password'));
-          result[i] = tmp;
-          resultSet.goToNextRow();
+          try {
+            tmp.id = resultSet.getDouble(resultSet.getColumnIndex('id'));
+            tmp.account = resultSet.getString(resultSet.getColumnIndex('account'));
+            tmp.phone = resultSet.getString(resultSet.getColumnIndex('phone'));
+            tmp.password = resultSet.getString(resultSet.getColumnIndex('password'));
+            result[i] = tmp;
+            resultSet.goToNextRow();
+          } catch (error) {
+            Logger.error(`Query error: ${error}`);
+            callback([]);
+            return;
+          }
         }
         callback(result);
       }

@@ -17,7 +17,7 @@
 import { MapComponent, mapCommon, map, navi } from '@kit.MapKit';
 import { AsyncCallback } from '@kit.BasicServicesKit';
 import { Permissions } from '@kit.AbilityKit';
-import Logger from '../../common/utils/Logger';
+import { Logger } from '../../common';
 import { common, Want } from '@kit.AbilityKit';
 import { CustomDialogExample2 } from './MainPage';
 
@@ -39,8 +39,8 @@ class routeObj {
 @Component
 export struct MapPage {
   @State distinction: string = '';
-  @State distinclat: number = 0;
-  @State distinclon: number = 0;
+  @State destinationLatitude: number = 0;
+  @State destinationLongitude: number = 0;
   @State dialogController: CustomDialogController | null = new CustomDialogController({
     builder: CustomDialogExample2({
       cancel: () => {
@@ -50,8 +50,8 @@ export struct MapPage {
         this.onAccept()
       },
       distinction: this.distinction,
-      distinclat: this.distinclat,
-      distinclon: this.distinclon
+      destinationLatitude: this.destinationLatitude,
+      destinationLongitude: this.destinationLongitude
     }),
     cancel: this.existApp,
     autoCancel: true,
@@ -196,8 +196,8 @@ export struct MapPage {
         this.mapController.on("markerClick", (marker) => {
           Logger.info(`on-markerClick marker = ${marker.getId()}`);
           this.distinction = marker.getTitle()
-          this.distinclat = marker.getPosition().latitude
-          this.distinclon = marker.getPosition().longitude
+          this.destinationLatitude = marker.getPosition().latitude
+          this.destinationLongitude = marker.getPosition().longitude
           if (this.dialogController != null) {
             this.dialogController.open()
           }
@@ -387,7 +387,7 @@ export struct MapPage {
               bundleName: 'com.huawei.hmos.maps.app',
               uri: 'maps://navigation',
               parameters: {
-                linkSource: 'com.example.touristparkdemo',
+                linkSource: 'com.example.modelEvaluationSuite',
                 destinationLatitude: 31.904083,
                 destinationLongitude: 118.88457,
                 destinationName: '方山国家地址公园地质科普馆',
@@ -395,7 +395,9 @@ export struct MapPage {
               }
             }
             let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
-            context.startAbility(petalMapWant);
+            context.startAbility(petalMapWant).catch((error: BusinessError) => {
+              console.error('Failed to start navigation:', error);
+            });
           })
       }
       .height('20vp')

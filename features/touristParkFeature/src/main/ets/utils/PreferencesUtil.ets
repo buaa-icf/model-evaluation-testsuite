@@ -21,7 +21,7 @@
 
 import dataPreferences from '@ohos.data.preferences';
 import common from '@ohos.app.ability.common';
-import Logger from '../common/utils/Logger';
+import { Logger } from '../common';
 
 class PreferencesUtil{
   preMap:Map<string,dataPreferences.Preferences> = new Map()
@@ -75,7 +75,7 @@ class PreferencesUtil{
   }
 
   //判断是否包含key
-  hasPreferenceskey(name:string,key:string):boolean | undefined{
+  hasPreferencesKey(name:string,key:string):boolean | undefined{
     if(!this.preMap.has(name)){
       Logger.info('dataPreferences',`dataPreferences【${name}】实例未创建`)
       return
@@ -86,7 +86,7 @@ class PreferencesUtil{
   }
 
   //删除指定key
-  async deletePreferenceskey(name:string,key:string){
+  async deletePreferencesKey(name:string,key:string){
     if(!this.preMap.has(name)){
       Logger.info('dataPreferences',`dataPreferences【${name}】实例未创建`)
       return
