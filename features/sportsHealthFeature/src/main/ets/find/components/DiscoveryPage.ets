@@ -73,7 +73,7 @@ export struct DiscoveryPage {
                   Column({ space: 5 }) {
                     Row() {
                       Row({ space: 5 }) {
-                        Image($r('app.media.touxiang1'))
+                        Image($r('app.media.avatar_1'))
                           .width('40vp')
                           .height('40vp')
                           .borderRadius('24vp');
@@ -94,11 +94,11 @@ export struct DiscoveryPage {
                         .width('100vp')
                         .height('100vp')
                         .borderRadius(10);
-                      Image($r('app.media.bilik'))
+                      Image($r('app.media.bike'))
                         .width('100vp')
                         .height('100vp')
                         .borderRadius(10);
-                      Image($r('app.media.figer'))
+                      Image($r('app.media.fit'))
                         .width('100vp')
                         .height('100vp')
                         .borderRadius(10);

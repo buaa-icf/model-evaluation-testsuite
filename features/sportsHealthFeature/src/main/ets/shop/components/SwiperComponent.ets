@@ -14,7 +14,7 @@
  */
 
 @Component
-export struct SwiperDemo01 {
+export struct SwiperComponent {
   @StorageLink('topRectHeight') topRectHeight: number = 0;
   @StorageLink('bottomRectHeight') bottomRectHeight: number = 0;
   private swiperController: SwiperController = new SwiperController();

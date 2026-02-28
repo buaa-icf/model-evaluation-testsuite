@@ -14,17 +14,14 @@
  */
 
 import { notificationManager } from '@kit.NotificationKit';
-import { CommonConstants as Const } from '../common/components/CommonConstants';
-import { ITaskItem } from '../common/model/TaskInitList';
-import { navList as NavList, TabId } from '../common/model/NavItemModel';
-import { MineIndex } from '../mine/pages/MinePage';
-import { ListDemoOne } from '../run/pages/ListDemoOne';
+import { CommonConstants as Const, ITaskItem, NAV_LIST, TabId, Logger } from '../common';
+import { MineIndex } from '../mine';
+import { ListDemoOne } from '../run';
 import PermissionsUtil from '../utils/PermissionsUtil';
-import { HomePageDemoOne } from '../first/view/HomePageDemoOne';
-import { DiscoveryPage } from '../find/components/DiscoveryPage';
-import { SwiperDemo01 } from '../shop/components/SwiperDemo01';
+import { HomePageDemoOne } from '../first';
+import { DiscoveryPage } from '../find';
+import { SwiperComponent } from '../shop';
 import common from '@ohos.app.ability.common';
-import { Logger } from '../common/utils/Logger';
 
 
 @Styles
@@ -59,11 +56,11 @@ struct MainPage {
   @Builder
   TabBuilder(index: number) {
     Column() {
-      Image(index === this.currentPage ? NavList[index].iconSelected : NavList[index].icon)
+      Image(index === this.currentPage ? NAV_LIST[index].iconSelected : NAV_LIST[index].icon)
         .width($r('app.float.default_24'))
         .height($r('app.float.default_24'))
         .objectFit(ImageFit.Contain);
-      Text(NavList[index].text)
+      Text(NAV_LIST[index].text)
         .fontSize($r('app.float.default_10'))
         .fontWeight(Const.FONT_WEIGHT_500)
         .fontColor(this.currentPage === index ? $r('app.color.blueColor') : $r('app.color.tabTitleColor'))
@@ -95,7 +92,7 @@ struct MainPage {
         .tabBar(this.TabBuilder(TabId.HEALTHY_FOOT));
 
         TabContent() {
-          SwiperDemo01()
+          SwiperComponent()
             .borderWidth({ bottom: 1 })
             .borderColor($r('app.color.primaryBgColor'));
         }

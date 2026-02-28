@@ -28,7 +28,7 @@ export enum TabId {
   MINE
 }
 
-export const navList: NavItem[] = [
+export const NAV_LIST: NavItem[] = [
   {
     icon: $r('app.media.ic_tabs_home_normal'),
     iconSelected: $r('app.media.ic_tabs_home_sel'),

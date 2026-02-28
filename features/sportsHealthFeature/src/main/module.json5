@@ -16,9 +16,9 @@
       {
         "name": "SportsHealthFeatureAbility",
         "srcEntry": "./ets/entryability/EntryAbility.ets",
-        "description": "$string:sportsHealthFeatureAbility_desc",
+        "description": "$string:sports_health_feature_ability_desc",
         "icon": "$media:icon",
-        "label": "$string:sportsHealthFeatureAbility_label",
+        "label": "$string:sports_health_feature_ability_label",
         "startWindowIcon": "$media:icon",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,
@@ -43,7 +43,7 @@
     "requestPermissions": [
       {
         "name": "ohos.permission.ACCESS_BLUETOOTH",
-        "reason": "$string:EntryAbility_desc",
+        "reason": "$string:entry_ability_desc",
         "usedScene": {
           "abilities": [
             "EntryAbility"
@@ -53,7 +53,7 @@
       },
       {
         "name": "ohos.permission.KEEP_BACKGROUND_RUNNING",
-        "reason": "$string:EntryAbility_desc",
+        "reason": "$string:entry_ability_desc",
         "usedScene": {
           "abilities": [
             "EntryAbility"
@@ -63,7 +63,7 @@
       },
       {
         "name": "ohos.permission.ACTIVITY_MOTION",
-        "reason": "$string:EntryAbility_desc",
+        "reason": "$string:entry_ability_desc",
         "usedScene": {
           "abilities": [
             "EntryAbility"

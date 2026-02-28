@@ -5,11 +5,11 @@
       "value": "module description"
     },
     {
-      "name": "EntryAbility_desc",
+      "name": "entry_ability_desc",
       "value": "description"
     },
     {
-      "name": "EntryAbility_label",
+      "name": "entry_ability_label",
       "value": "label"
     },
     {
@@ -49,7 +49,7 @@
       "value": "用户隐私数据清单"
     },
     {
-      "name": "lanyan_style",
+      "name": "bluetooth_style",
       "value": "连接蓝牙"
     },
     {
@@ -597,11 +597,11 @@
       "value": "应用需要您的网络权限，请求数据"
     },
     {
-      "name": "sportsHealthFeatureAbility_desc",
+      "name": "sports_health_feature_ability_desc",
       "value": "SportshealthFeatureAbility Description"
     },
     {
-      "name": "sportsHealthFeatureAbility_label",
+      "name": "sports_health_feature_ability_label",
       "value": "sportshealth"
     }
   ]

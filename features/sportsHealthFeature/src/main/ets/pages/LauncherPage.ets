@@ -15,23 +15,15 @@
 
 import { common } from '@kit.AbilityKit';
 import dataPreferences from '@ohos.data.preferences';
-import { AddDeviceDemoOne } from '../common/page/AddDeviceDemoOne';
-import { CommonConstants } from '../common/components/CommonConstants';
-import { MyDeviceOne } from '../common/page/MyDeviceOne';
-import { GlobalContext } from '../common/utils/GlobalContext';
+import { AddDeviceDemoOne, CommonConstants, MyDeviceOne, GlobalContext } from '../common';
 
 import { LoginPage } from './LoginPage';
 import { PhonePage } from './PhonePage';
 import { MainPage } from './MainPage';
-import { HealthReport } from '../mine/pages/HealthReport';
-import { HeartMonitoring } from '../mine/pages/HeartMonitoring';
-import { MessagePage } from '../mine/pages/MessagePage';
-import { SetPage } from '../mine/pages/SetPage';
-import { MyselfPage } from '../mine/pages/MyselfPage';
-import { CommonNew } from '../mine/pages/CommonNew';
+import { HealthReport, HeartMonitoring, MessagePage, SetPage, MyselfPage, CommonNew } from '../mine';
 import { SecretPage } from './SecretPage';
-import { DeviceListPageOne } from '../weightScale/view/DeviceListPageOne';
-import { CustomDialogComponent } from '../first/view/CustomDialogComponent';
+import { DeviceListPageOne } from '../weightScale';
+import { CustomDialogComponent } from '../first';
 import { ChangeIphone } from './ChangeIphone';
 import { VerifyPage } from './VerifyPage';
 import preferencesUtil from '../utils/PreferencesUtil';

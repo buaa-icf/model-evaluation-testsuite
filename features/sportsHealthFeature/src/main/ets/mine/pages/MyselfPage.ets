@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { CommonConstants as Const } from '../../common/components/CommonConstants';
+import { CommonConstants as Const } from '../../common';
 import { MyselfInfo } from '../view/MyselfInfo';
 
 @Component

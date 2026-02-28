@@ -13,8 +13,7 @@
  * limitations under the License.
  */
 
-import { CommonConstants } from '../../common/components/CommonConstants';
-import { GlobalContext } from '../../common/utils/GlobalContext';
+import { CommonConstants, GlobalContext } from '../../common';
 
 @CustomDialog
 export struct CustomDialogComponent {

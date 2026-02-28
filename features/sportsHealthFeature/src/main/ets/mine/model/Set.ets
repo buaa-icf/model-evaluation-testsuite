@@ -26,7 +26,7 @@ export const setInfoList: InfoItem[] = [
   },
   {
     id: '3',
-    title: $r('app.string.lanyan_style')
+    title: $r('app.string.bluetooth_style')
   },
   {
     id: '5',
