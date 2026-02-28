@@ -13,33 +13,16 @@
 
 
 
-import { BreakpointConstants } from '../common/constants/BreakpointConstants';
-import { BreakpointSystem } from '../common/utils/BreakpointSystem';
-import { Logger } from '../common/utils/Logger';
-import { StyleConstants } from '../common/constants/StyleConstants';
-import { Home } from '../home/components/Home';
-import { Notice } from '../home/components/Notice';
-import { AboutApp } from '../personal/components/AboutApp';
-import { ChangePhone } from '../personal/components/ChangePhone';
-import { ChangePsd } from '../personal/components/ChangePsd';
-import { MyCardCase } from '../personal/components/MyCardCase';
-import { Personal } from '../personal/components/Personal';
-import { PersonCenter } from '../personal/components/PersonCenter';
-import { PrivacyDataInventory } from '../personal/components/PrivacyDataInventory';
-import { PrivacyPolicy } from '../personal/components/PrivacyPolicy';
-import { ThirdPartSharing } from '../personal/components/ThirdPartSharing';
-import { TransactionRecord } from '../personal/components/TransactionRecord';
-import { TravelRecord } from '../personal/components/TravelRecord';
-import { UserAgreements } from '../personal/components/UserAgreements';
+import { BreakpointConstants, BreakpointSystem, Logger, StyleConstants } from '../common';
+import { Home, Notice } from '../home';
+import { AboutApp, ChangePhone, ChangePsd, MyCardCase, Personal, PersonCenter, PrivacyDataInventory, PrivacyPolicy, ThirdPartSharing, TransactionRecord, TravelRecord, UserAgreements } from '../personal';
 import { BUTTON_INFO, ButtonInfoModel } from '../viewmodel/MainPageData';
 import { Reservation } from './Reservation';
 import { AppointmentHistory } from './AppointmentHistory';
 import { AppSettingPage } from './AppSettingPage';
 import DrivingPage from './DrivingPage';
-import { HuaweiMap } from '../travel/components/MapPage';
-import { RouterPlan } from '../travel/components/RouterPlan';
-import { LoginPage } from '../account/components/LoginPage';
-import { VerifyPage } from '../account/components/VerifyPage';
+import { HuaweiMap, RouterPlan } from '../travel';
+import { LoginPage, VerifyPage } from '../account';
 import window from '@ohos.window';
 
 const ARC_MARGIN_TOP: number = -44;
@@ -60,7 +43,9 @@ struct MainPage {
         return;
       }
       if (mWindow) {
-        mWindow.setWindowSystemBarProperties({ statusBarContentColor: '#FFFFFF' });
+        mWindow.setWindowSystemBarProperties({ statusBarContentColor: '#FFFFFF' }).catch(() => {
+          Logger.error('setWindowSystemBarProperties error');
+        });
       }
     });
   }

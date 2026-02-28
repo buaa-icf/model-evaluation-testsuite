@@ -27,7 +27,7 @@ export  class CommonConstants {
   static readonly SPLASH_PAGE_TAG: string = 'SplashPage';
 
   /**
-   * The advertsing page tag.
+   * The advertising page tag.
    */
   static readonly ADVERTISING_PAGE_TAG: string = 'AdvertisingPage';
 

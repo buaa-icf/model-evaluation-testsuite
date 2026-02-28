@@ -12,8 +12,8 @@
  */
 
 import { emitter } from '@kit.BasicServicesKit';
-import { PageCode } from '../../cityCode/pages/PageCode';
-import { OtherCode } from '../../otherCityCode/pages/OtherCode';
+import { PageCode } from '../../cityCode';
+import { OtherCode } from '../../otherCityCode';
 
 interface CityParam {
   cityName: string;

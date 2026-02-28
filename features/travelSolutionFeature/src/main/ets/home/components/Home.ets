@@ -20,11 +20,7 @@ import {
   MIDDLE_SWIPER_IMAGE,
   SWIPER_IMAGE
 } from '../viewmodel/HomeData';
-import { Logger } from '../../common/utils/Logger';
-import { RouterParamsLatLng } from '../../common/viewmodel/RouterClass';
-import { BreakpointConstants } from '../../common/constants/BreakpointConstants';
-import { LocalList } from '../../common/components/LocalList';
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { Logger, RouterParamsLatLng, BreakpointConstants, LocalList, StyleConstants } from '../../common';
 import { scanBarcode, scanCore } from '@kit.ScanKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { BusinessError, emitter } from '@kit.BasicServicesKit';
@@ -157,17 +153,22 @@ export struct Home {
       enableAlbum: true
     };
     // 启动扫码，拉起扫码界面
-    try {
-      scanBarcode.startScanForResult(this.getUIContext().getHostContext(), options)
-        .then((result: scanBarcode.ScanResult) => {
-          // 收到扫码结果后返回
-          hilog.info(0x0001, '[Scan CPSample]', 'Promise scan result: %{public}s', JSON.stringify(result));
-        })
-        .catch((error: BusinessError) => {
-          hilog.error(0x0001, '[Scan CPSample]', 'Promise error: %{public}s', JSON.stringify(error));
-        });
-    } catch (error) {
-      hilog.error(0x0001, '[Scan CPSample]', 'failReason: %{public}s', JSON.stringify(error));
+    if (canIUse("SystemCapability.Multimedia.Scan.ScanBarcode")) {
+      try {
+        scanBarcode.startScanForResult(this.getUIContext().getHostContext(), options)
+          .then((result: scanBarcode.ScanResult) => {
+            // 收到扫码结果后返回
+            hilog.info(0x0001, '[Scan CPSample]', 'Promise scan result: %{public}s', JSON.stringify(result));
+          })
+          .catch((error: BusinessError) => {
+            hilog.error(0x0001, '[Scan CPSample]', 'Promise error: %{public}s', JSON.stringify(error));
+          });
+      } catch (error) {
+        hilog.error(0x0001, '[Scan CPSample]', 'failReason: %{public}s', JSON.stringify(error));
+      }
+    } else {
+      // 在不支持扫码功能的设备上，显示提示信息
+      Logger.warn('Scan', '当前设备不支持扫码功能');
     }
   }
 

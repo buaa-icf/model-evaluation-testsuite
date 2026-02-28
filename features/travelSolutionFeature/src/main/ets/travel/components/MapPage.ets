@@ -13,7 +13,7 @@
 
 import { map, mapCommon, MapComponent } from '@kit.MapKit';
 import { AsyncCallback } from '@kit.BasicServicesKit';
-import { RouterParamsLatLng } from '../../common/viewmodel/RouterClass';
+import { RouterParamsLatLng } from '../../common';
 
 @Component
 export struct HuaweiMap {

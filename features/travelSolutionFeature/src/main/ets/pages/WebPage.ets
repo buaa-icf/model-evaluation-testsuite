@@ -10,7 +10,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-import { WebViewComponent } from '../common/components/CommonWeb';
+import { WebViewComponent } from '../common';
 
 
 interface IWebPage {
@@ -39,7 +39,7 @@ struct WebPage {
               .fontSize('20vp')
               .width('82.2%')
               .height('50%')
-              .fontColor('#000000')
+              .fontColor($r('sys.color.black'))
               .margin({ left: '5%' })
           }.height('7.2%')
 

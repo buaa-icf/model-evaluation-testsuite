@@ -12,7 +12,7 @@
  */
 
 import { relationalStore } from '@kit.ArkData';
-import { CommonConstants } from '../../common/constants/CommonConstants';
+import { CommonConstants } from '../../common';
 
 export default class Rdb {
   private rdbStore: relationalStore.RdbStore | null = null;

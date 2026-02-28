@@ -47,7 +47,7 @@ export struct PersonCenter {
               .width('50.00%')
               .margin({ left: 20 })
 
-            Text('sadfssfd')
+            Text('sadness')
               .width('100.00vp')
               .height(30)
               .margin({ right: 20 })

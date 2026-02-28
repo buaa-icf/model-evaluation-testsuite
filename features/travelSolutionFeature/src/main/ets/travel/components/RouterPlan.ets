@@ -12,8 +12,7 @@
  */
 
 import { map, mapCommon, MapComponent, navi, site } from '@kit.MapKit';
-import { RouterParamsLatLng } from '../../common/viewmodel/RouterClass';
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { RouterParamsLatLng, StyleConstants } from '../../common';
 import { AsyncCallback } from '@kit.BasicServicesKit';
 
 class RouteObj {

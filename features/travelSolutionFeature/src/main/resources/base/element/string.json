@@ -6,15 +6,15 @@
     },
     {
       "name": "module_desc",
-      "value": "travelsolution Feature Module"
+      "value": "travel solution Feature Module"
     },
     {
-      "name": "travelSolutionFeatureAbility_desc",
-      "value": "TravelsolutionFeatureAbility Description"
+      "name": "travel_solution_feature_ability_desc",
+      "value": "Travel solution feature ability Description"
     },
     {
-      "name": "travelSolutionFeatureAbility_label",
-      "value": "travelsolution"
+      "name": "travel_solution_feature_ability_label",
+      "value": "travel solution"
     },
     {
       "name": "page_show",
@@ -57,7 +57,7 @@
       "value": "终点"
     },
     {
-      "name": "EntryAbility_label",
+      "name": "entry_ability_label",
       "value": "出行"
     },
     {

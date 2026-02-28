@@ -12,7 +12,7 @@
  */
 
 import { image } from '@kit.ImageKit';
-import { CodeModel } from '../../common/viewmodel/CodeModel';
+import { CodeModel } from '../../common';
 
 @Entry
 @Component

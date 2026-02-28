@@ -13,7 +13,7 @@
 
 import { relationalStore } from '@kit.ArkData';
 import AccountInfo from '../../viewmodel/AccountInfo';
-import { CommonConstants } from '../../../common/constants/CommonConstants';
+import { CommonConstants } from '../../../common';
 import Rdb from '../Rdb';
 
 export default class AccountTable {
@@ -69,12 +69,16 @@ export default class AccountTable {
             phone: '',
             password: ''
           };
-          tmp.id = resultSet.getDouble(resultSet.getColumnIndex('id'));
-          tmp.account = resultSet.getString(resultSet.getColumnIndex('account'));
-          tmp.phone = resultSet.getString(resultSet.getColumnIndex('phone'));
-          tmp.password = resultSet.getString(resultSet.getColumnIndex('password'));
-          RESULT[i] = tmp;
-          resultSet.goToNextRow();
+          try {
+            tmp.id = resultSet.getDouble(resultSet.getColumnIndex('id'));
+            tmp.account = resultSet.getString(resultSet.getColumnIndex('account'));
+            tmp.phone = resultSet.getString(resultSet.getColumnIndex('phone'));
+            tmp.password = resultSet.getString(resultSet.getColumnIndex('password'));
+            RESULT[i] = tmp;
+            resultSet.goToNextRow();
+          } catch (error) {
+            console.error('Error processing row data:', error);
+          }
         }
         callback(RESULT);
       }

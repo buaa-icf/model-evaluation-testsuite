@@ -33,10 +33,10 @@ const SWIPER_IMAGE: Resource[] = [
 ];
 
 const MIDDLE_SWIPER_IMAGE: Resource[] = [
-  $r('app.media.ic_qianggou'),
-  $r('app.media.ic_qianggou_01'),
-  $r('app.media.ic_qianggou_02'),
-  $r('app.media.ic_qianggou_03')
+  $r('app.media.ic_purchase'),
+  $r('app.media.ic_purchase_01'),
+  $r('app.media.ic_purchase_02'),
+  $r('app.media.ic_purchase_03')
 ];
 
 class ActivityTitleModel {
@@ -68,9 +68,9 @@ const ACTIVITY_TITLE: ActivityTitleModel[] = [
   },
 ];
 const ADS_LIST: Resource[] = [
-  $r('app.media.ic_saoma_01'),
-  $r('app.media.ic_saoma_02'),
-  $r('app.media.ic_saoma')
+  $r('app.media.ic_scan_01'),
+  $r('app.media.ic_scan_02'),
+  $r('app.media.ic_scan_03')
 ];
 
 export { HOME_HEAD_TEXT,

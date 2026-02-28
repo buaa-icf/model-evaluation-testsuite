@@ -11,7 +11,7 @@
  * limitations under the License.
  */
 
-import { Logger } from '../common/utils/Logger';
+import { Logger } from '../common';
 import { CommonConstants } from '../constants/CommonConstants';
 import { GlobalContext } from '../utils/GlobalContext';
 

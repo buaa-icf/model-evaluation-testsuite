@@ -11,8 +11,7 @@
  * limitations under the License.
  */
 
-import { CommonConstants } from '../../common/constants/CommonConstants';
-import { Logger } from '../../common/utils/Logger';
+import { CommonConstants, Logger } from '../../common';
 import AccountInfo, { RouterParams } from '../viewmodel/AccountInfo';
 import AccountTable from '../database/tables/AccountTable';
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';

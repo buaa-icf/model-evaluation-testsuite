@@ -11,9 +11,8 @@
  * limitations under the License.
  */
 
-import { httpRequestGet, ResponseResult } from '../../common/utils/HttpUtil';
+import { httpRequestGet, ResponseResult } from '../../common';
 import { ILocalData, LOCAL_DATA } from './MockData';
-
 
 class LocalLifeViewModel {
   constructor() {

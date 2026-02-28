@@ -11,7 +11,7 @@
  * limitations under the License.
  */
 
-import { QuitLoginDialog } from '../personal/viewmodel/QuitLoginDialog';
+import { QuitLoginDialog } from '../personal';
 
 @Builder
 export function GlobalTitle(tex: string, pageStack: NavPathStack) {
@@ -161,7 +161,7 @@ export struct AppSettingPage {
               .width('90%')
               .height(40)
               .fontSize(20)
-              .backgroundColor('#ffffff')
+              .backgroundColor($r('sys.color.white'))
               .fontWeight(FontWeight.Medium)
               .backgroundColor('#ff20a3fa')
               .margin({ bottom: 55 })

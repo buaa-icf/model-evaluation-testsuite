@@ -26,7 +26,7 @@ export struct LocalList {
 
   @Builder
   LocalListItem() {
-    Image($r('app.media.ic_bendi')).width('180vp').height('140vp')
+    Image($r('app.media.ic_advertising_bg')).width('180vp').height('140vp')
       .margin({ bottom: '6vp' })
   }
 

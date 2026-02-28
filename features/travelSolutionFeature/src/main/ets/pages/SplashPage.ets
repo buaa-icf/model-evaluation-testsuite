@@ -12,8 +12,7 @@
  */
 import { common } from '@kit.AbilityKit';
 import dataPreferences from '@ohos.data.preferences';
-import { BreakpointSystem } from '../common/utils/BreakpointSystem';
-import { StyleConstants } from '../common/constants/StyleConstants';
+import { BreakpointSystem, StyleConstants } from '../common';
 import { PageConstants } from '../constants/PageConstants';
 import { CommonConstants } from '../constants/CommonConstants';
 import CustomDialogComponent from '../view/CustomDialogComponent';

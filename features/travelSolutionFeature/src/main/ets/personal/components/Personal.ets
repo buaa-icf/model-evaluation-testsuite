@@ -11,7 +11,7 @@
  * limitations under the License.
  */
 
-import { StyleConstants } from '../../common/constants/StyleConstants';
+import { StyleConstants } from '../../common';
 import { MoreFunction } from '../viewmodel/IconButtonModel';
 import { QuitLoginDialog } from '../viewmodel/QuitLoginDialog';
 import { MORE_FUNC_ITEMS } from '../viewmodel/PersonalData';

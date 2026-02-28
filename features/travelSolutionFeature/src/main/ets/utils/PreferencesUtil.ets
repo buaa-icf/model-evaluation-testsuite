@@ -20,7 +20,7 @@
 
 import dataPreferences from '@ohos.data.preferences';
 import common from '@ohos.app.ability.common';
-import { Logger } from '../common/utils/Logger';
+import { Logger } from '../common';
 import { BusinessError } from '@kit.BasicServicesKit';
 
 const TAG = 'PreferencesService';
@@ -70,7 +70,7 @@ class PreferencesUtil {
   }
 
   //删除指定key
-  async deletePreferenceskey(name: string, key: string) {
+  async deletePreferencesKey(name: string, key: string) {
     if (!this.preMap.has(name)) {
       return;
     }
