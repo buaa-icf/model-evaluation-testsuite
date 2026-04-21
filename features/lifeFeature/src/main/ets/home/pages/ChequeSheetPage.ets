@@ -16,7 +16,7 @@
 import BillsModel from '../viewmodel/BillsModel'
 import BillsData from '../viewmodel/BillsData'
 import { CommonConstants } from '../../common'
-import { BuilderNameConstants, RouterModule } from '../../routerModule'
+import { BuilderNameConstants, RouterModule } from '../../RouterModule'
 
 @Builder
 export function ChequeSheetBuilder() {

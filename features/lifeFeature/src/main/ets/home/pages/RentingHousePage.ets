@@ -17,7 +17,7 @@ import { CommonConstants } from '../../common'
 import RentingHouseModel from '../viewmodel/RentingHouseModel'
 import RentingHouseData from '../viewmodel/RentingHouseData'
 import { ArrayList } from '@kit.ArkTS'
-import { BuilderNameConstants, RouterModule } from '../../routerModule'
+import { BuilderNameConstants, RouterModule } from '../../RouterModule'
 import { ButtonOne, ButtonTwo, ButtonThree } from '../viewmodel/ButtonData'
 
 @Builder

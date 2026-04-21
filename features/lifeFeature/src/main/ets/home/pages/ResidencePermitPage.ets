@@ -14,7 +14,7 @@
  */
 
 import { webview } from '@kit.ArkWeb'
-import { BuilderNameConstants, RouterModule } from '../../routerModule'
+import { BuilderNameConstants, RouterModule } from '../../RouterModule'
 
 @Builder
 export function ResidencePermitBuilder() {

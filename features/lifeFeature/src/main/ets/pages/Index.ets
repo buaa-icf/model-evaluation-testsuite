@@ -16,7 +16,7 @@
 import { TAB_INFO } from '../model/TabBarData';
 import { TabBarDataType } from '../model/DataType';
 import { HomePage } from '../home';
-import { BuilderNameConstants, RouterNameConstants, buildRouterModel, RouterModule } from '../routerModule';
+import { BuilderNameConstants, RouterNameConstants, buildRouterModel, RouterModule } from '../RouterModule';
 import { OfficePage } from '../office';
 import { MessagePage } from '../message';
 import { MyPage } from '../mine';

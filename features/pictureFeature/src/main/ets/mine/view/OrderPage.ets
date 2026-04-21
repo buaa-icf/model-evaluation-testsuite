@@ -14,7 +14,7 @@
  */
 
 import { ORDER_DATA } from '../mock/OrderData';
-import { Order, Status } from '../viewmodel/Order';
+import { Order, Status } from '../viewmodel/order';
 
 @Builder
 export function OrderPageBuilder(name: string, param: Object) {

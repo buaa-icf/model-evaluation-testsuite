@@ -14,7 +14,7 @@
  */
 
 import { webview } from '@kit.ArkWeb';
-import { BuilderNameConstants, RouterNameConstants, RouterModule } from '../../../routerModule';
+import { BuilderNameConstants, RouterNameConstants, RouterModule } from '../../../RouterModule';
 
 @Builder
 export function webPageBuilder() {

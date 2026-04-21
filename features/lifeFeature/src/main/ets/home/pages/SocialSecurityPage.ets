@@ -16,7 +16,7 @@
 import { CommonConstants } from '../../common'
 import SocialSecurityData, { Category } from '../viewmodel/SocialSecurityData'
 import SocialSecurityModel from '../viewmodel/SocialSecurityModel'
-import { BuilderNameConstants, RouterModule } from '../../routerModule'
+import { BuilderNameConstants, RouterModule } from '../../RouterModule'
 
 @Builder
 export function SocialSecurityBuilder() {

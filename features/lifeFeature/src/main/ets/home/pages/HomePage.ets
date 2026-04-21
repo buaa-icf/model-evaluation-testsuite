@@ -16,13 +16,13 @@
 import { CommonConstants } from '../../common'
 import mainViewModel from '../viewmodel/MainViewModel'
 import ItemData from '../viewmodel/ItemData'
-import { UtilTools } from '../util/UtilTools'
-import { GlobalContext } from '../util/GlobalContext'
+import { UtilTools } from '../Util/UtilTools'
+import { GlobalContext } from '../Util/GlobalContext'
 import { scanBarcode, scanCore } from '@kit.ScanKit';
 import { image } from '@kit.ImageKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { BusinessError } from '@kit.BasicServicesKit';
-import { BuilderNameConstants, RouterNameConstants, buildRouterModel, RouterModule } from '../../routerModule'
+import { BuilderNameConstants, RouterNameConstants, buildRouterModel, RouterModule } from '../../RouterModule'
 
 let context = getContext(this)
 

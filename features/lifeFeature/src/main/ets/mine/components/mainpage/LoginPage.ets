@@ -15,7 +15,7 @@
 
 import { AegAesCbc } from '@hw-agconnect/petal-aegis';
 import { webview } from '@kit.ArkWeb';
-import { BuilderNameConstants, RouterNameConstants, RouterModule } from '../../../routerModule';
+import { BuilderNameConstants, RouterNameConstants, RouterModule } from '../../../RouterModule';
 import { BusinessError } from '@kit.BasicServicesKit';
 
 @Extend(Text)

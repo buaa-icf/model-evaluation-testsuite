@@ -13,7 +13,7 @@
  * limitations under the License.
  */
 
-import { Order,Status } from '../viewmodel/Order'
+import { Order,Status } from '../viewmodel/order'
 
 export const ORDER_DATA: Array<Order> = [
   {

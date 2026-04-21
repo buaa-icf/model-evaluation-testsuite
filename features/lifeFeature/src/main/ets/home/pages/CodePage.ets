@@ -14,8 +14,8 @@
  */
 
 import { image } from '@kit.ImageKit';
-import { GlobalContext } from '../util/GlobalContext';
-import { BuilderNameConstants, RouterModule } from '../../routerModule';
+import { GlobalContext } from '../Util/GlobalContext';
+import { BuilderNameConstants, RouterModule } from '../../RouterModule';
 
 @Builder
 export function CodeBuilder() {

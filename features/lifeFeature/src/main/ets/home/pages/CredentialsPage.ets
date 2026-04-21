@@ -16,7 +16,7 @@
 import { image } from '@kit.ImageKit';
 import { CallbackParam, CardRecognition, CardType } from '@kit.VisionKit'
 import fs from '@ohos.file.fs';
-import { BuilderNameConstants, RouterModule } from '../../routerModule';
+import { BuilderNameConstants, RouterModule } from '../../RouterModule';
 
 @Builder
 export function CredentialsBuilder() {

@@ -47,7 +47,7 @@ export struct TopPage {
   @Builder
   InfoBuilder() {
     Row({ space: 10 }) {
-      Image($rawfile('avatar.png')).width(60)
+      Image($r('app.media.avatar')).width(60)
       Column() {
         Row() {
           Text($r('app.string.my_name')).fontSize(20).fontColor(Color.White).fontWeight(FontWeight.Bold)
