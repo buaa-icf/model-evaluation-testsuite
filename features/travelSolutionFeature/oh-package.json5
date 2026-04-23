@@ -6,6 +6,7 @@
   "author": "",
   "license": "",
   "dependencies": {
+    "@ohos/hypium": "1.0.25",
     "dayjs": "^1.11.11"
   }
 }
